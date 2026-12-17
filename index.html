@@ -2,14 +2,14 @@
 <html lang="fr" data-theme="papier">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Devis Sans Oubli — Relance de devis pour artisans</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Devis sans oubli — Relance de devis pour artisans</title>
 <meta name="description" content="Accusé de réception, relances des devis après 3 et 7 jours, résumé le matin. Installé dans votre Gmail et votre Google Sheets. 190 € une fois. Île-de-France.">
 <meta name="theme-color" content="#1b1f26">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20512%20512%22%3E%3Crect%20width=%22512%22%20height=%22512%22%20rx=%22110%22%20fill=%22%23c9764f%22/%3E%3Cg%20fill=%22%23f1ece3%22%3E%3Cpath%20transform=%22translate%2847.1%20324.1%29%20scale%280.25850%20-0.25850%29%22%20d=%22M110%20747Q188%20747%20280.5%20715.0Q373%20683%20452.5%20631.0Q532%20579%20585.5%20506.0Q639%20433%20639%20358Q639%20302%20548.5%20218.5Q458%20135%20339.0%2074.0Q220%2013%20144%2013Q127%2013%2089.5%2057.5Q52%20102%2052%20123Q52%20164%20106.5%20351.5Q161%20539%20174%20609Q138%20633%20114.0%20666.5Q90%20700%2090.0%20723.5Q90%20747%20110%20747ZM495%20386Q495%20418%20436.0%20470.5Q377%20523%20299%20558Q293%20483%20214%20237Q210%20224%20201.5%20194.5Q193%20165%20189%20155Q287%20188%20391.0%20266.5Q495%20345%20495%20386Z%22/%3E%3Cpath%20transform=%22translate%28219.3%20324.1%29%20scale%280.25850%20-0.25850%29%22%20d=%22M344%20527Q382%20527%20419.0%20482.0Q456%20437%20456%20401Q456%20377%20435%20377Q423%20377%20400.0%20386.5Q377%20396%20353.5%20396.0Q330%20396%20284.5%20380.0Q239%20364%20239%20338Q239%20328%20266.0%20309.0Q293%20290%20325.0%20270.0Q357%20250%20384.0%20214.5Q411%20179%20411.0%20137.5Q411%2096%20350.5%2054.0Q290%2012%20208.5%2012.0Q127%2012%2069.0%2049.0Q11%2086%2011.0%20125.0Q11%20164%2043%20164Q56%20164%2074%20154Q124%20125%20198.5%20125.0Q273%20125%20273.0%20145.0Q273%20165%20244.5%20189.5Q216%20214%20182.5%20235.0Q149%20256%20120.5%20286.5Q92%20317%2092%20346Q92%20400%20190.0%20463.5Q288%20527%20344%20527Z%22/%3E%3Cpath%20transform=%22translate%28340.0%20324.1%29%20scale%280.25850%20-0.25850%29%22%20d=%22M282%20436Q239%20411%20196.5%20331.0Q154%20251%20154.0%20190.5Q154%20130%20166%20114Q220%20138%20260.0%20211.0Q300%20284%20300.0%20348.0Q300%20412%20282%20436ZM155%2012Q100%2012%2060.0%2061.0Q20%20110%2020%20180Q20%20305%2097.5%20417.0Q175%20529%20251.0%20529.0Q327%20529%20379.0%20475.5Q431%20422%20431.0%20346.5Q431%20271%20395.0%20193.0Q359%20115%20294.0%2063.5Q229%2012%20155%2012Z%22/%3E%3C/g%3E%3Cpath%20d=%22M84%20388C190%20408%20330%20408%20410%20388%22%20stroke=%22%23f1ece3%22%20stroke-width=%2220%22%20fill=%22none%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22440%22%20cy=%22388%22%20r=%2222%22%20fill=%22%23f1ece3%22/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="img/logo-dso.png">
-<meta property="og:image" content="https://devis-sans-oubli.github.io/img/logo-dso.png">
-<meta property="og:type" content="website">
+<meta property="og:image" content="https://devis-sans-oubli.github.io/img/og-dso.png">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:title" content="Devis Sans Oubli — Vos devis relancés, sans y penser">
 <meta property="og:description" content="Accusé de réception, relances après 3 et 7 jours, résumé le matin. Dans votre Gmail et votre Google Sheets.">
 <meta property="og:url" content="https://devis-sans-oubli.github.io/">
@@ -235,7 +235,7 @@ details[open] summary::after { transform: rotate(45deg); }
   .anim .rv.pending { transform: translateY(18px); }
   .anim .film.pending { transform: translateY(28px) scale(.96); }
   .anim .key:hover { transform: translateY(-2px); }
-  .anim .film .play::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid var(--accent); animation: onde 2.4s var(--ease-out) infinite; }
+  .anim .film .play::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid var(--accent); animation: onde 2.4s var(--ease-out) 3; }
   @keyframes onde { from { opacity: .8; transform: scale(1); } 70%, to { opacity: 0; transform: scale(1.25, 1.6); } }
   @supports (animation-timeline: scroll()) {
     .anim .hero .stage { animation: glisse linear both; animation-timeline: scroll(root); animation-range: 0 600px; }
@@ -460,7 +460,7 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 .cards .offre-prix { margin-top: auto; }
 @media (min-width: 961px) { .cards .offre-corps > p { min-height: 4.7em; } }
 </style>
-<style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Devis sans oubli","provider":{"@type":"Organization","name":"Devis sans oubli"},"areaServed":"Île-de-France","serviceType":"Automatisation Gmail pour artisans du bâtiment","offers":{"@type":"Offer","price":"190","priceCurrency":"EUR"}}</script><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Devis sans oubli"><meta name="twitter:title" content="Devis sans oubli"><noscript><style>.dd-bar,.replay,#pause{display:none!important}</style></noscript><meta property="og:image:alt" content="Devis sans oubli : relances de devis automatiques dans Gmail"><meta name="twitter:image" content="https://devis-sans-oubli.github.io/img/og-dso.png"><style>
 .offres .wrap{max-width:1080px}
 .nm{font-family:var(--font-num);font-variant-numeric:tabular-nums}
 .dd-price .nm,.tl-price .nm,.dd-total .nm{font-family:var(--font-display);font-weight:600!important;letter-spacing:-.03em}
@@ -473,7 +473,7 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 .offres .mini-body{padding-bottom:6px}
 .offres .pour{margin:10px 0 0;color:var(--muted);font-size:15px}
 .offres .prom{margin:8px 0 0;color:var(--ink-2);font-size:18px;max-width:30em}
-.offres{--paper:oklch(95.5% .014 85);--paper-2:oklch(98.4% .008 85);--paper-3:oklch(92% .017 85);--ink:oklch(24% .02 150);--ink-2:oklch(33% .02 150);--muted:oklch(45% .02 120);--line:oklch(24% .02 150/.4);--rule:oklch(85% .02 85);--accent:oklch(40% .075 160);--accent-ink:oklch(98% .01 85);--shadow:0 1px 2px oklch(24% .02 150/.08),0 22px 40px -26px oklch(24% .02 150/.35);background:var(--paper)}
+.offres{--paper:oklch(99.3% .002 250);--paper-2:oklch(100% 0 0);--paper-3:oklch(96.5% .004 250);--rule:oklch(91% .004 250);--bar-bg:oklch(100% 0 0);background:var(--paper)}
 .dd{border:1px solid var(--line);border-radius:var(--radius-card);background:var(--paper-2);margin-top:36px;box-shadow:var(--shadow)}
 .dd-head{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding:14px 28px;background:var(--paper-3);border-bottom:1px solid var(--line);border-radius:var(--radius-card) var(--radius-card) 0 0}
 .dd-head p{margin:0;color:var(--muted);font-size:15px}.dd-head p:first-child{color:var(--ink);font:600 20px/1.2 var(--font-display)}
@@ -510,6 +510,94 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 [data-theme="ardoise"] .offres{--paper:oklch(23% .012 250);--paper-2:oklch(27.5% .013 250);--paper-3:oklch(32% .014 250);--ink:oklch(94% .008 85);--ink-2:oklch(88% .01 85);--muted:oklch(78% .012 85);--line:oklch(94% .008 85/.55);--rule:oklch(37% .014 250);--accent:oklch(76% .12 70);--accent-text:oklch(80% .12 70);--accent-ink:oklch(22% .012 250);--shadow:0 1px 2px oklch(10% .01 250/.4),0 26px 44px -22px oklch(8% .01 250/.8)}
 [data-theme="ardoise"] .dd-when span{background:oklch(34% .045 70);color:var(--accent-text)}
 
+[data-theme="ardoise"]{--bar-bg:oklch(27.5% .013 250)}
+
+.film:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* R8 17.12 */
+@media(max-width:960px){.facts-band li,.facts-band li:first-child{margin-left:20px!important;padding-top:16px!important;padding-bottom:16px!important}.facts-band ul{padding-left:0!important}}
+h1{text-wrap:balance}
+@media(max-width:760px){.dd-row{grid-template-columns:34px minmax(0,1fr)!important;column-gap:12px!important}}
+.dd-bar p{white-space:nowrap}.dd-bar .key{white-space:nowrap}
+@media(max-width:520px){.dd-bar .key{font-size:14.5px!important;padding:0 12px!important}.dd-bar strong{font-size:24px!important}.dd-bar p{gap:8px}.dd-bar-in{gap:10px}}
+.replay{margin-top:12px}
+@media(min-width:961px){.dd-body .mw{max-width:none}.dd-body p{max-width:62ch}}
+.cartouche>div:nth-child(2) b,.cartouche>div:nth-child(2) a{line-height:1.3}
+
+/* раунд 7 */
+.dd-main h3,.dd-row:not(.dd-main) h3{font-size:28px!important;letter-spacing:-.02em!important;line-height:1.1}
+.dd-main .dd-price strong,.dd-price strong{font-size:34px!important}
+.cartouche{border-left:0!important}
+.cartouche>div:first-child{padding-left:0!important}
+@media(max-width:560px){.facts-band li{padding-left:0}.facts-band ul{padding-left:0;margin-left:0}}
+
+/* раунд 6 */
+.guar,.terms{max-width:none!important}
+.pilot .alt{font-size:16px!important;color:var(--ink)!important;font-weight:600}
+@media (max-width:960px){.hero{padding-bottom:28px!important}}
+[data-theme="ardoise"] .pilot{box-shadow:inset 0 0 0 1px var(--accent)!important;background:var(--paper-3)!important}
+
+/* раунд 5 */
+@media(min-width:961px){.hero{padding-bottom:72px!important}}
+.stage .replay{display:block;margin-left:auto!important}
+.guar{max-width:46em;margin:18px 0 6px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--paper-2);font-size:17px;line-height:1.55;color:var(--ink)}
+.terms{font-size:14px;color:var(--ink-2)}
+.pilot .alt{font-size:15px;color:var(--ink-2);margin-top:10px}
+
+/* раунд 4 критиков 17.12 */
+.replay{min-height:32px!important;margin:6px 0 0!important;font-size:13px}
+.offres{padding-bottom:calc(var(--space-section) + 40px)!important}
+.terms{max-width:42em;font-size:16px;color:var(--ink)}
+.terms b{color:var(--ink);font-weight:650}
+summary{color:var(--ink)}
+.faq .wrap>div:first-child{position:sticky;top:96px;align-self:start}
+@media (max-width:860px){.faq .wrap>div:first-child{position:static}}
+
+[data-theme="ardoise"] .pilot{background:var(--paper-3);box-shadow:inset 0 0 0 1px var(--accent)}
+[data-theme="ardoise"] .pilot h3{color:var(--accent)}
+.after-click{margin:10px 0 16px}
+
+/* раунд 2 критиков 17.12: сетка, контраст, пилот в тёмной, отступ под полосу */
+.offres .wrap{max-width:1180px}
+:root{--muted:oklch(40% 0.008 260)}
+[data-theme="ardoise"]{--muted:oklch(80% 0.012 85)}
+details p{color:var(--ink-2);font-size:17px}
+.who{font-size:15px;color:var(--ink-2)}
+.who b,.gmail-note{color:var(--ink)}
+[data-theme="ardoise"] .pilot{background:var(--paper-3);box-shadow:inset 0 0 0 1px var(--rule)}
+.offres{padding-bottom:calc(var(--space-section) + 72px)}
+.terms{font-size:15px;color:var(--ink-2)}
+.terms b{color:var(--ink)}
+.dd-bar-in .key{min-height:44px}
+.after-click{font-size:14px;color:var(--muted);margin:10px 0 0}
+
+.dd-pick .box{transition:background .15s,border-color .15s,transform .18s cubic-bezier(.3,1.6,.5,1)}
+.dd-pick input:checked+.box{transform:scale(1.08)}
+.key.is-off{opacity:.45;pointer-events:none}.facts-band b{font-variant-numeric:tabular-nums}section[id],article[id]{scroll-margin-top:96px}.dd-bar-in{max-width:760px!important;justify-content:space-between}.dd-row{position:relative}
+.dd-row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent);transform:scaleY(0);transform-origin:top;transition:transform .25s ease-out}
+.dd-row:not(.off)::before{transform:scaleY(1)}
+.dd-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--paper-2,#fff);border-top:1px solid var(--line);box-shadow:0 -10px 30px -18px rgba(0,0,0,.35);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));transition:transform .25s ease-out,opacity .2s}
+.dd-bar.is-hidden{transform:translateY(100%);opacity:0;pointer-events:none;visibility:hidden;transition:transform .25s ease-out,opacity .2s,visibility 0s .25s}
+.dd-bar-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.dd-bar p{margin:0;display:flex;align-items:baseline;gap:12px;color:var(--ink-2)}
+.dd-bar .nm{font-family:var(--font-display)}
+.dd-bar strong{font-size:28px;font-weight:600;color:var(--ink);line-height:1}
+.dd-bar{--paper-2:var(--bar-bg)}
+@media(max-width:520px){.dd-bar .key{padding:0 14px;font-size:15px}.dd-bar strong{font-size:26px}}
+.contact .wrap{align-items:start}.contact .facts{margin-top:28px}
+.cf-err{margin:0;color:var(--accent-text,var(--ink));font-weight:500}.cf-err:empty{display:none}
+@media(prefers-reduced-motion:reduce){.dd-bar,.dd-row::before,.dd-pick .box{transition:none}}
+/* форма */
+.cf{display:grid;gap:16px;margin-top:24px;max-width:520px}
+.cf label,.cf legend{font-size:15px;color:var(--ink-2);font-weight:500}
+.cf input[type=text],.cf input[type=tel],.cf select{display:block;width:100%;min-height:48px;margin-top:6px;padding:0 12px;font:16px var(--font-body);color:var(--ink);background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius-key)}
+.cf input:focus-visible,.cf select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.cf fieldset{border:0;margin:0;padding:0;display:grid;gap:4px}
+.cf .opt{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:400;color:var(--ink);cursor:pointer}
+.cf .opt input{width:22px;height:22px;accent-color:var(--accent);margin:0}
+.cf .opt em{font-style:normal;color:var(--muted);margin-left:auto;font-family:var(--font-num)}
+.cf [hidden]{display:none}
+.cf-alt{margin:4px 0 0;font-size:14.5px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -535,13 +623,13 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 <section class="hero">
   <div class="wrap">
     <div>
-      <h1>Vos devis relancés, sans y penser.</h1>
-      <p class="lead">Accusé de réception, relances après 3 et 7 jours, résumé le matin. Dans votre Gmail.</p>
+      <h1>Vos devis relancés, sans&nbsp;y&nbsp;penser.</h1>
+      <p class="lead">Accusé de réception, relances après 3 et 7 jours, résumé le matin. Dans votre Gmail. <b>190&nbsp;€ une fois</b>, net.</p>
       <div class="actions">
         <a class="key key--main" href="#demo">Voir la démo, 40 s</a>
-        <a class="key" href="#offres">Voir les trois outils</a>
+        <a class="key" href="#offres">Voir les prix</a>
       </div>
-      <p class="who">Pour électriciens, plombiers, chauffagistes et entreprises de rénovation en Île-de-France.</p>
+      <p class="who">Pour électriciens, plombiers, chauffagistes et entreprises de rénovation en Île-de-France. <b>Fonctionne avec Gmail uniquement</b> pour l'instant&nbsp;; d'autres messageries (Outlook, Orange) sont à l'étude.</p>
     </div>
     <div class="stage">
       <div class="sheet">
@@ -563,7 +651,7 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
           <p>Bonjour Claire, je reviens vers vous au sujet du devis du 05/12. Avez-vous pu le consulter&nbsp;?</p>
         </div>
       </div>
-      <button class="replay" id="pause" type="button" aria-pressed="false">Mettre l'animation en pause</button>
+      <button class="replay" id="pause" type="button">Mettre l'animation en pause</button>
     </div>
   </div>
 </section>
@@ -571,60 +659,12 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 <section class="facts-band" aria-label="En chiffres">
   <ul>
     <li><b>1&nbsp;min</b><span>pour l'accusé de réception d'une demande par formulaire, de jour comme de nuit</span></li>
-    <li><b>J+3 · J+7</b><span>deux relances, arrêtées dès que le client répond par e-mail</span></li>
+    <li><b>2 relances</b><span>à 3 et 7 jours, arrêtées dès que le client répond par e-mail</span></li>
     <li><b>07:30</b><span>le point du matin, quand il y a du nouveau</span></li>
-    <li><b>0</b><span>donnée chez nous : tout reste dans votre compte Google</span></li>
+    <li><b>0</b><span>e-mail stocké chez nous : tout reste dans votre compte Google</span></li>
   </ul>
 </section>
 
-<section class="offres" id="offres">
-  <div class="wrap">
-    <h2>Trois outils, dans votre Gmail.</h2>
-    <p class="sub">Chacun fait une tâche à votre place. Vous pouvez en prendre un seul ou les trois.</p>
-
-    <div class="dd" id="doc">
-<div class="dd-head"><p>Votre devis</p><p>Cochez ce qu'il vous faut&nbsp;: un seul outil, ou les trois.</p></div>
-<article class="dd-row dd-main" id="devis">
-  <label class="dd-pick"><input type="checkbox" data-p="190" checked><span class="box" aria-hidden="true"></span><span class="sr">Ajouter Devis sans oubli au devis</span></label>
-  <div class="dd-body"><h3>Devis sans oubli</h3><p class="dd-when"><span>Quand ça agit</span><b class="nm">Relance à J+3, puis à J+7</b></p><p class="prom">Chaque devis noté «&nbsp;envoyé&nbsp;» est relancé, tant que le client n'a pas répondu par e-mail.</p><div class="mw" aria-hidden="true"><div class="mini">
-  <div class="mini-bar"><span>Relance J+3</span><em class="chip chip-hot">Envoyée 07:30</em></div>
-  <div class="mini-body"><p class="mini-meta">À : Claire Rousseau</p>
-  <p><b>Votre devis du 05/12</b></p>
-  <p>Bonjour Claire, je reviens vers vous au sujet de ce devis. Avez-vous pu le consulter&nbsp;?</p></div>
-</div></div><p class="pour">Pour celui qui envoie des devis le soir et n'a pas le temps de rappeler chacun.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
-          <li>Une demande par le formulaire s'inscrit seule dans un tableau Google Sheets. Reçue par e-mail, il suffit de lui mettre un libellé Gmail, à la main ou par un filtre.</li>
-          <li>Le client reçoit un accusé de réception. Votre devis parti, vous le notez «&nbsp;envoyé&nbsp;» dans le tableau&nbsp;: sans réponse, le client est relancé après 3 jours, puis après 7 jours.</li>
-          <li>S'il répond par e-mail depuis la même adresse, les relances s'arrêtent&nbsp;; s'il appelle, vous changez le statut. Le matin vers 07:30, un résumé vous dit qui a répondu.</li>
-        </ol></details></div>
-  <p class="dd-price"><strong class="nm">190&nbsp;€</strong><span>une fois, suivi facultatif à 9&nbsp;€ par mois</span></p>
-</article><article class="dd-row" id="factures">
-  <label class="dd-pick"><input type="checkbox" data-p="150"><span class="box" aria-hidden="true"></span><span class="sr">Ajouter Factures → compta au devis</span></label>
-  <div class="dd-body"><h3>Factures → compta</h3><p class="dd-when"><span>Quand ça agit</span><b class="nm">Le 3 de chaque mois</b></p><p class="prom">Vos factures fournisseurs partent chez votre comptable, déjà rangées.</p><p class="pour">Pour celui qui ressort ses factures en fin de mois, ou que son comptable relance.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
-          <li>Les factures PDF portant un libellé Gmail (posé à la main ou par un filtre) sont reprises dans un tableau. Les montants, vous les saisissez, ou une IA de Google les lit&nbsp;: en option, avec votre clé Gemini payante.</li>
-          <li>Elle est classée dans votre Drive, mois par mois. Un doublon ou une anomalie est signalé.</li>
-          <li>Le 3 du mois, votre comptable reçoit les factures du mois précédent, avec un tableau récapitulatif. Sans lecture par IA, vérifiez les dates et saisissez les montants avant.</li>
-        </ol></details></div>
-  <p class="dd-price"><strong class="nm">150&nbsp;€</strong><span>une fois</span></p>
-</article><article class="dd-row" id="avis">
-  <label class="dd-pick"><input type="checkbox" data-p="120"><span class="box" aria-hidden="true"></span><span class="sr">Ajouter Avis après chantier au devis</span></label>
-  <div class="dd-body"><h3>Avis après chantier</h3><p class="dd-when"><span>Quand ça agit</span><b class="nm">Le jour ouvré après un chantier payé</b></p><p class="prom">Une demande d'avis part au client le jour ouvré qui suit le chantier terminé et payé.</p><p class="pour">Pour celui qui sait que les avis Google amènent des clients, mais oublie de les demander.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
-          <li>Vous indiquez dans votre tableau qu'un chantier est terminé et payé.</li>
-          <li>Le client reçoit, de votre adresse, un message court avec le lien direct vers votre fiche Google.</li>
-          <li>Le message part à chaque client dont le chantier est terminé et payé, au bon moment, sans y repenser. L'avis reste libre : aucun tri.</li>
-        </ol></details></div>
-  <p class="dd-price"><strong class="nm">120&nbsp;€</strong><span>une fois</span></p>
-</article>
-<div class="dd-foot"><p class="dd-total"><span>Total, net, payé une fois</span><strong class="nm" id="tot">190&nbsp;€</strong></p>
-<p class="dd-note" id="note">Suivi facultatif de «&nbsp;Devis sans oubli&nbsp;»&nbsp;: 9&nbsp;€ par mois. TVA non applicable, art. 293 B du CGI.</p>
-<a class="key key--main" href="#contact">Demander ce devis</a></div>
-</div>
-<script>(function(){var d=document.getElementById('doc'),b=d.querySelectorAll('input[type=checkbox]'),t=document.getElementById('tot'),n=document.getElementById('note');
-function u(){var s=0,c=0,dv=false;b.forEach(function(x){if(x.checked){s+=+x.dataset.p;c++;if(x.closest('#devis'))dv=true}x.closest('.dd-row').classList.toggle('off',!x.checked)});
-t.innerHTML=c?s+'&nbsp;€':'0&nbsp;€';n.style.visibility='visible';n.innerHTML=(dv?'Suivi facultatif de «&nbsp;Devis sans oubli&nbsp;»&nbsp;: 9&nbsp;€ par mois. ':'')+'TVA non applicable, art. 293 B du CGI.'}
-b.forEach(function(x){x.addEventListener('change',u)});u()})();</script>
-    <p class="fine">Les trois outils tournent dans votre compte Google et s'installent ensemble ou séparément. Prix nets, payés une fois. <a href="#demo">Voir la démo ↓</a></p>
-  </div>
-</section>
 
 <section class="demo" id="demo" data-theme="ardoise">
   <div class="wrap">
@@ -637,11 +677,11 @@ b.forEach(function(x){x.addEventListener('change',u)});u()})();</script>
         <button type="button" aria-pressed="false" data-video="b92Q-HXMevg" data-poster="img/poster-avis.jpg" data-titre="Avis après chantier"><b>Avis après chantier</b><span>La demande d'avis part au client.</span></button>
       </div>
     </div>
-    <button class="film" id="video" type="button" aria-label="Lire la vidéo de démonstration">
+    <div class="film" id="video" role="button" tabindex="0" aria-label="Voir la démo, 40 s">
       <img class="poster" src="img/poster-devis.jpg" alt="" width="1280" height="720" decoding="async">
-      <span class="play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M0 0l14 8-14 8z" fill="currentColor"/></svg>Lire la démo</span>
-      <span class="cap">40 s, texte à l’écran</span>
-    </button>
+      <span class="play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M0 0l14 8-14 8z" fill="currentColor"/></svg>Voir la démo</span>
+      <span class="cap">40&nbsp;s, texte à l'écran</span>
+    </div>
   </div>
 </section>
 
@@ -651,33 +691,95 @@ b.forEach(function(x){x.addEventListener('change',u)});u()})();</script>
     <ol class="how how-row">
       <li><span class="big">10<small>min</small></span><span><b>Un appel.</b> Vous nous dites comment vous gérez vos devis, nous vous montrons l'outil.</span></li>
       <li><span class="big">15<small>min</small></span><span><b>Installation.</b> Dans votre compte Google, guidée en visio ou sur place, avec vos textes et votre signature.</span></li>
-      <li><span class="big">2<small>semaines</small></span><span><b>Rodage</b> pour ajuster les textes et les délais.</span></li>
+      <li><span class="big">2<small>semaines</small></span><span><b>Réglages.</b> Nous ajustons les textes et les délais.</span></li>
     </ol>
     <div class="pilot">
       <div>
-        <h3>Deux entreprises pilotes en janvier</h3>
-        <p>« Devis sans oubli » à 90&nbsp;€ au lieu de 190&nbsp;€, en échange d'un retour détaillé après un mois d'utilisation.</p>
+        <h3>Deux entreprises pilotes en janvier&nbsp;: 90&nbsp;€ au lieu de 190&nbsp;€</h3>
+        <p>Vous testez « Devis sans oubli » avant tout le monde, pour moins de la moitié du prix. En échange, après un mois, un appel de 20&nbsp;minutes et quelques lignes écrites pour dire ce qui marche et ce qui manque. Offre limitée à deux entreprises, pour l'outil «&nbsp;Devis sans oubli&nbsp;» seul&nbsp;; les deux autres outils restent au tarif normal.</p><p class="alt">Pas de pilote&nbsp;? Le tarif normal est de 190&nbsp;€ pour «&nbsp;Devis sans oubli&nbsp;»&nbsp;: choisissez vos outils dans le tableau ci-dessous.</p>
       </div>
-      <a class="key key--main js-form" href="mailto:devissansoubli@gmail.com?subject=Offre%20pilote%20Devis%20sans%20oubli">Devenir entreprise pilote</a>
+      <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
     </div>
-    <p class="terms">Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027, facture émise après l'installation.</p>
+    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées, sans engagement.</p><p class="guar"><b>Garantie 14&nbsp;jours&nbsp;:</b> pendant 14&nbsp;jours après l'installation, nous corrigeons gratuitement tout ce qui ne fonctionne pas comme décrit. Si nous ne parvenons pas à installer les outils prévus, vous ne payez rien.</p><p class="terms">Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027, facture émise après l'installation.</p>
   </div>
 </section>
 
+<section class="offres" id="offres">
+  <div class="wrap">
+    <h2>Trois outils, dans votre Gmail.</h2>
+    <p class="sub">Chacun fait une tâche à votre place. Vous pouvez en prendre un seul ou les trois.</p>
+
+    <div class="dd" id="doc">
+<div class="dd-head"><p>Votre sélection</p><p>Cochez ce qu'il vous faut&nbsp;: un seul outil, ou les trois.</p></div>
+<article class="dd-row dd-main" id="devis">
+  <label class="dd-pick"><input type="checkbox" data-p="190" checked><span class="box" aria-hidden="true"></span><span class="sr">Ajouter Devis sans oubli à la sélection</span></label>
+  <div class="dd-body"><h3>Devis sans oubli</h3><p class="prom">Chaque devis noté «&nbsp;envoyé&nbsp;» est relancé, tant que le client n'a pas répondu par e-mail.</p><div class="mw" aria-hidden="true"><div class="mini">
+  <div class="mini-bar"><span>Relance J+3</span><em class="chip chip-hot">Envoyée 07:30</em></div>
+  <div class="mini-body"><p class="mini-meta">À : Claire Rousseau</p>
+  <p><b>Votre devis du 05/12</b></p>
+  <p>Bonjour Claire, je reviens vers vous au sujet de ce devis. Avez-vous pu le consulter&nbsp;?</p></div>
+</div></div><p class="pour">Pour celui qui envoie des devis le soir et n'a pas le temps de rappeler chacun.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
+          <li>Une demande par le formulaire s'inscrit seule dans un tableau Google Sheets. Si elle arrive par e-mail, il suffit de lui mettre un libellé Gmail, à la main ou par un filtre.</li>
+          <li>Le client reçoit un accusé de réception. Votre devis parti, vous le notez «&nbsp;envoyé&nbsp;» dans le tableau&nbsp;: sans réponse, le client est relancé après 3 jours, puis après 7 jours.</li>
+          <li>S'il répond par e-mail depuis la même adresse, les relances s'arrêtent&nbsp;; s'il appelle, vous changez le statut. Le matin vers 07:30, un résumé vous dit qui a répondu.</li>
+        </ol></details></div>
+  <p class="dd-price"><strong class="nm">190&nbsp;€</strong><span>une fois. Suivi facultatif&nbsp;: 9&nbsp;€/mois (retouches, aide en cas de panne)</span></p>
+</article><article class="dd-row" id="factures">
+  <label class="dd-pick"><input type="checkbox" data-p="150"><span class="box" aria-hidden="true"></span><span class="sr">Ajouter Factures → compta à la sélection</span></label>
+  <div class="dd-body"><h3>Factures → compta</h3><p class="prom">Vos factures fournisseurs partent chez votre comptable, déjà rangées.</p><p class="pour">Pour celui qui ressort ses factures en fin de mois, ou que son comptable relance.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
+          <li>Les factures PDF portant un libellé Gmail (posé à la main ou par un filtre) sont reprises dans un tableau. Les montants, vous les saisissez, ou, en option, un service d'IA de Google les lit à votre place, sur votre propre compte payant.</li>
+          <li>Chaque facture est classée dans votre Drive, mois par mois. Un doublon ou une anomalie est signalé.</li>
+          <li>Le 3 du mois, votre comptable reçoit les factures du mois précédent, avec un tableau récapitulatif. Sans lecture par IA, vérifiez les dates et saisissez les montants avant.</li>
+        </ol></details></div>
+  <p class="dd-price"><strong class="nm">150&nbsp;€</strong><span>une fois</span></p>
+</article><article class="dd-row" id="avis">
+  <label class="dd-pick"><input type="checkbox" data-p="120"><span class="box" aria-hidden="true"></span><span class="sr">Ajouter Avis après chantier à la sélection</span></label>
+  <div class="dd-body"><h3>Avis après chantier</h3><p class="prom">Une demande d'avis part au client le jour ouvré qui suit le chantier terminé et payé.</p><p class="pour">Pour celui qui sait que les avis Google amènent des clients, mais oublie de les demander.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
+          <li>Vous indiquez dans votre tableau qu'un chantier est terminé et payé.</li>
+          <li>Le client reçoit, de votre adresse, un message court avec le lien direct vers votre fiche Google.</li>
+          <li>Le message part à chaque client dont le chantier est terminé et payé, au bon moment, sans y repenser. L'avis reste libre : aucun tri.</li>
+        </ol></details></div>
+  <p class="dd-price"><strong class="nm">120&nbsp;€</strong><span>une fois</span></p>
+</article>
+<div class="dd-foot"><p class="dd-total"><span>Total, net, payé une fois</span><strong class="nm" id="tot" data-v="0">190&nbsp;€</strong></p>
+<p class="dd-note" id="note">Suivi facultatif de «&nbsp;Devis sans oubli&nbsp;»&nbsp;: 9&nbsp;€ par mois. TVA non applicable, art. 293 B du CGI.</p>
+<a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander l'installation</a></div>
+</div>
+<div class="dd-bar" id="bar" role="region" aria-label="Total de votre sélection"><div class="dd-bar-in"><p><span id="live" class="sr" aria-live="polite"></span><span>Total, net</span> <strong class="nm" id="bartot" data-v="0">190&nbsp;€</strong></p><a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander l'installation</a></div></div><script>(function(){
+var d=document.getElementById('doc'),bx=d.querySelectorAll('input[type=checkbox]'),t=document.getElementById('tot'),bt=document.getElementById('bartot'),n=document.getElementById('note'),bar=document.getElementById('bar');
+document.body.appendChild(bar);var live=document.getElementById('live');if('IntersectionObserver' in window)bar.classList.add('is-hidden');
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fmt(v){return Math.round(v)+'\u00a0€'}
+function count(el,to){var from=+el.dataset.v||0;el.dataset.v=to;if(rm||from===to){el.textContent=fmt(to);return}
+ var t0=performance.now(),id=(el._r=(el._r||0)+1);(function f(t){if(el._r!==id)return;var p=Math.min((t-t0)/400,1),e=1-Math.pow(1-p,3);el.textContent=fmt(from+(to-from)*e);if(p<1)requestAnimationFrame(f)})(t0)}
+function u(){var s=0,dv=false;bx.forEach(function(x){if(x.checked){s+=+x.dataset.p;if(x.closest('#devis'))dv=true}x.closest('.dd-row').classList.toggle('off',!x.checked)});
+ count(t,s);count(bt,s);document.querySelectorAll(".dd-foot .key,.dd-bar .key").forEach(function(a){a.classList.toggle("is-off",s===0);a.setAttribute("aria-disabled",s===0?"true":"false")});live.textContent='Total : '+s+' euros';
+ n.innerHTML=(dv?'Suivi facultatif de «\u00a0Devis sans oubli\u00a0»\u00a0: 9\u00a0€ par mois. ':'')+'TVA non applicable, art. 293 B du CGI.';
+ if(s===0)n.textContent='Choisissez au moins un outil pour demander l\'installation.';document.dispatchEvent(new CustomEvent('dd-change'))}
+bx.forEach(function(x){x.addEventListener('change',u)});u();
+document.addEventListener('dd-sync',function(e){bx.forEach(function(x,i){x.checked=!!e.detail[i]});u()});
+window.ddState=function(){return Array.prototype.map.call(bx,function(x){return x.checked})};
+addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in window){var vis={};function upd(){bar.classList.toggle('is-hidden',!(vis.doc&&!vis.foot&&!vis.contact))}
+ [['doc',d],['foot',d.querySelector('.dd-foot')],['contact',document.getElementById('contact')]].forEach(function(p){new IntersectionObserver(function(es){vis[p[0]]=es[0].isIntersecting;upd()},{threshold:0.01}).observe(p[1])})}});
+})();</script>
+    
+  </div>
+</section>
 <section class="faq" id="questions">
   <div class="wrap">
     <div>
       <h2>Questions</h2>
-      <aside>Une autre question&nbsp;? Appelez le <a href="tel:+33762232025">07 62 23 20 25</a> ou écrivez à <a href="mailto:devissansoubli@gmail.com">devissansoubli@gmail.com</a>. Réponse sous 48&nbsp;h ouvrées.</aside>
+      <aside>Une autre question&nbsp;? Voir la rubrique Contact ou écrivez à <a href="mailto:devissansoubli@gmail.com">devissansoubli@gmail.com</a>. Réponse sous 48&nbsp;h ouvrées.</aside>
     </div>
     <div class="faq-list">
-      <details><summary>Faut-il changer de logiciel ?</summary><p>Non. Les outils fonctionnent dans Gmail, Google Sheets et Google Drive, que vous utilisez déjà.</p></details>
-      <details><summary>Où sont stockées mes données ?</summary><p>Dans votre compte Google, jamais chez nous. Si vous avez besoin d'aide à l'installation, nous pouvons demander un accès temporaire en Éditeur à votre tableau Google Sheets, qui contient aussi le programme de l'outil&nbsp;; nous n'ouvrons pas votre boîte mail, et l'accès est retiré ensuite. L'outil, lui, tourne dans votre compte avec les autorisations que vous acceptez vous-même à l'installation ; nous n'ouvrons jamais votre Gmail. <a href="confidentialite.html">Détail sur la confidentialité</a>.</p></details>
-      <details><summary>Les messages partent-ils à mon nom ?</summary><p>Oui, depuis votre adresse, avec vos textes et votre signature.</p></details>
-      <details><summary>Que couvre le suivi facultatif ?</summary><p>Les modifications de textes et de délais, et l'aide si quelque chose ne marche plus. Il est facultatif et sans engagement : sans lui, l'outil continue de tourner dans votre compte.</p></details>
-      <details><summary>Mes e-mails sont-ils lus par une intelligence artificielle ?</summary><p>Pour « Devis sans oubli », non : aucun contenu de vos e-mails n'est envoyé à un service d'IA. L'outil enregistre la demande et envoie l'accusé de réception et les relances prévues, avec vos textes. Pour «&nbsp;Factures → compta&nbsp;», seulement si vous activez la lecture des montants&nbsp;: les PDF sont alors envoyés au service payant Gemini de Google, avec votre clé.</p></details>
-      <details><summary>Dois-je avoir un compte Google ?</summary><p>Oui, un compte Gmail ou Google Workspace, gratuit, car les outils s'installent dans Gmail, Google Sheets et Google Drive. Si vous n'en avez pas, on en crée un ensemble pendant l'appel.</p></details>
-      <details><summary>Quand pouvez-vous intervenir ?</summary><p>À partir de janvier 2027, en visio ou chez vous si vous préférez, sans arrêter vos chantiers.</p></details>
+      <details><summary>Et si ça ne me convient pas&nbsp;?</summary><p>Pendant 14&nbsp;jours après l'installation, nous corrigeons gratuitement tout ce qui ne fonctionne pas comme décrit. Si nous ne parvenons pas à installer les outils prévus, vous ne payez rien.</p></details>
+      <details><summary>Faut-il changer de logiciel&nbsp;?</summary><p>Non, si vous utilisez déjà Gmail : les outils fonctionnent dans Gmail, Google Sheets et Google Drive. Si votre adresse est chez Orange, Outlook ou un autre fournisseur, il faudra ouvrir une adresse Gmail gratuite pour ces outils : pour l'instant, aucune autre messagerie n'est prise en charge.</p></details>
+      <details open><summary>Où sont stockées mes données&nbsp;?</summary><p>L'outil tourne dans votre compte Google&nbsp;: nous n'en gardons aucune copie, ni de vos e-mails ni de vos devis. Pour vous aider à l'installer, nous vous demandons un accès temporaire à votre tableau Google Sheets (là où s'installe l'outil, et où peut figurer votre liste de demandes clients)&nbsp;: nous n'y accédons que pour l'installation ou l'aide, avec votre accord, et l'accès est retiré ensuite. Nous ne lisons pas vos e-mails. <a href="confidentialite.html">Détail sur la confidentialité</a>.</p></details>
+      <details><summary>Les messages partent-ils à mon nom&nbsp;?</summary><p>Oui, depuis votre adresse, avec vos textes et votre signature.</p></details>
+      <details><summary>Que couvre le suivi facultatif&nbsp;?</summary><p>Les modifications de textes et de délais, et l'aide si quelque chose ne marche plus. Il est facultatif et sans engagement : sans lui, l'outil continue de tourner dans votre compte.</p></details>
+      <details open><summary>Mes e-mails sont-ils lus par une intelligence artificielle&nbsp;?</summary><p>Pour « Devis sans oubli », non : aucun contenu de vos e-mails n'est envoyé à un service d'IA. L'outil enregistre la demande et envoie l'accusé de réception et les relances prévues, avec vos textes. Pour «&nbsp;Factures → compta&nbsp;», seulement si vous activez la lecture automatique des montants&nbsp;: les PDF de factures sont alors lus par un service d'intelligence artificielle de Google, sur votre propre compte. Vous pouvez laisser cette option désactivée.</p></details>
+      <details open><summary>Dois-je avoir un compte Google&nbsp;?</summary><p>Oui, un compte Gmail (gratuit), car les outils s'installent dans Gmail, Google Sheets et Google Drive. Si vous n'en avez pas, nous vous aidons à en ouvrir un, gratuitement. Attention : les messages partiront alors de cette nouvelle adresse Gmail, pas de votre ancienne adresse. Pour l'instant, seul Gmail est pris en charge&nbsp;; d'autres messageries (Outlook, Orange) sont à l'étude.</p></details>
+      <details open><summary>Quand pouvez-vous intervenir&nbsp;?</summary><p>À partir de janvier 2027, en visio ou chez vous si vous préférez, sans arrêter vos chantiers.</p></details>
     </div>
   </div>
 </section>
@@ -687,7 +789,7 @@ b.forEach(function(x){x.addEventListener('change',u)});u()})();</script>
     <div>
       <h2>Parlons de vos devis.</h2>
       <p class="sub">Nous concevons ces outils et nous les installons nous-mêmes, en Seine-et-Marne. Réponse sous 48&nbsp;h ouvrées.</p>
-      <p class="formlink"><a class="key key--main js-form" href="mailto:devissansoubli@gmail.com?subject=Demande%20de%20d%C3%A9monstration&amp;body=Bonjour%2C%0A%0AEntreprise%20%3A%20%0AM%C3%A9tier%20%3A%20%0AT%C3%A9l%C3%A9phone%20%3A%20%0AMeilleur%20moment%20pour%20un%20appel%20de%2010%20minutes%20%3A%20">Demander une démonstration</a></p>
+      <p class="formlink"><a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander l'installation</a></p>
     </div>
     <div>
       <dl class="facts">
@@ -705,8 +807,8 @@ b.forEach(function(x){x.addEventListener('change',u)});u()})();</script>
     <div class="cartouche">
       <div><small>Entreprise</small><b>Devis Sans Oubli</b></div>
       <div><small>Lieu</small><span>Champs-sur-Marne (77)</span></div>
-      <div><small>Début d'activité</small><span>Janvier 2027</span></div>
-      <div><small>Contact</small><span><a href="tel:+33762232025">07 62 23 20 25</a></span></div>
+      <div><small>Début d'activité</small><span>1er janvier 2027</span></div>
+      <div><small>Contact</small><span><a href="mailto:devissansoubli@gmail.com">devissansoubli@gmail.com</a></span></div>
     </div>
     <div class="legal">
       <p>© 2026 Devis Sans Oubli. Roman Halkin EI, SIRET 132&nbsp;902&nbsp;982&nbsp;00017.</p>
@@ -760,9 +862,10 @@ b.forEach(function(x){x.addEventListener('change',u)});u()})();</script>
       f.title = 'Démonstration ' + b.dataset.titre;
       f.allow = 'autoplay; encrypted-media; picture-in-picture';
       f.allowFullscreen = true;
-      film.innerHTML = ''; film.appendChild(f); film.style.cursor = 'default';
+      film.innerHTML = ''; film.removeAttribute('aria-label'); film.removeAttribute('tabindex'); film.setAttribute('role','group'); film.setAttribute('aria-label','Vidéo de démonstration'); film.appendChild(f); film.style.cursor = 'default'; f.focus();
       baisser(f);
     }
+    film.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && !film.querySelector('iframe')) { e.preventDefault(); lire(); } });
     film.addEventListener('click', lire, { once: true });
     choix.forEach(function (b) {
       b.addEventListener('click', function () {
@@ -820,7 +923,7 @@ b.forEach(function(x){x.addEventListener('change',u)});u()})();</script>
         }],
         [100, function () { tbody.classList.remove('reset'); }]
       ];
-      var step = 0, timer = null, stopped = false, visible = true;
+      var step = 0, timer = null, stopped = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, visible = true; if (stopped) pause.textContent = "Relancer l'animation";
       function next() {
         timer = setTimeout(function () { story[step][1](); step = (step + 1) % story.length; next(); }, story[step][0]);
       }
@@ -830,7 +933,7 @@ b.forEach(function(x){x.addEventListener('change',u)});u()})();</script>
       }
       focus(-1); status(1, 'st-idle', 'Accusé envoyé');
       pause.addEventListener('click', function () {
-        stopped = !stopped; pause.setAttribute('aria-pressed', stopped);
+        stopped = !stopped; 
         pause.textContent = stopped ? "Relancer l'animation" : "Mettre l'animation en pause"; run();
       });
       document.addEventListener('visibilitychange', run);
@@ -871,5 +974,5 @@ b.forEach(function(x){x.addEventListener('change',u)});u()})();</script>
     });
   })();
 </script>
-</body>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[aria-disabled=true]');if(a){e.preventDefault();}},true);</script><script>var FORM_ENTRY='';(function(){function pf(){if(!FORM_ENTRY)return;var u=new URLSearchParams();document.querySelectorAll('.dd-pick input:checked').forEach(function(i){var r=i.closest('.dd-row');if(r)u.append('entry.'+FORM_ENTRY,r.querySelector('h3').textContent.trim())});document.querySelectorAll('a.js-form').forEach(function(a){a.href='https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&'+u.toString()})}document.addEventListener('change',pf);pf()})();</script></body>
 </html>
