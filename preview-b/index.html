@@ -514,6 +514,10 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 
 [data-theme="ardoise"]{--bar-bg:oklch(27.5% .013 250)}
 
+[data-theme="ardoise"] .pilot{background:var(--paper-3);box-shadow:inset 0 0 0 1px var(--accent)}
+[data-theme="ardoise"] .pilot h3{color:var(--accent)}
+.after-click{margin:10px 0 16px}
+
 /* раунд 2 критиков 17.12: сетка, контраст, пилот в тёмной, отступ под полосу */
 .offres .wrap{max-width:1180px}
 :root{--muted:oklch(40% 0.008 260)}
@@ -657,7 +661,7 @@ details p{color:var(--ink-2);font-size:17px}
       </div>
       <a class="key key--main js-form" href="mailto:devissansoubli@gmail.com?subject=Offre%20pilote%20Devis%20sans%20oubli">Devenir entreprise pilote</a>
     </div>
-    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h, sans engagement.</p><p class="terms"><b>Satisfait ou corrigé&nbsp;:</b> pendant 14&nbsp;jours après l'installation, nous corrigeons gratuitement tout ce qui ne fonctionne pas comme décrit. Remboursement intégral si nous ne parvenons pas à installer les outils prévus.<br>Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027, facture émise après l'installation.</p>
+    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées, sans engagement.</p><p class="terms"><b>Garantie 14&nbsp;jours&nbsp;:</b> pendant 14&nbsp;jours après l'installation, nous corrigeons gratuitement tout ce qui ne fonctionne pas comme décrit. Remboursement intégral si nous ne parvenons pas à installer les outils prévus.<br>Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027, facture émise après l'installation.</p>
   </div>
 </section>
 
@@ -731,11 +735,11 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
     <div class="faq-list">
       <details><summary>Et si ça ne me convient pas ?</summary><p>Pendant 14&nbsp;jours après l'installation, nous corrigeons gratuitement tout ce qui ne fonctionne pas comme décrit. Si nous ne parvenons pas à installer les outils prévus, vous êtes intégralement remboursé.</p></details>
       <details><summary>Faut-il changer de logiciel ?</summary><p>Non. Les outils fonctionnent dans Gmail, Google Sheets et Google Drive, que vous utilisez déjà.</p></details>
-      <details open><summary>Où sont stockées mes données ?</summary><p>Dans votre compte Google, pas sur nos serveurs : nous ne stockons ni vos e-mails ni vos devis. Si vous avez besoin d'aide à l'installation, nous pouvons demander un accès temporaire en Éditeur à votre tableau Google Sheets, qui contient aussi le programme de l'outil&nbsp;; nous n'ouvrons pas votre boîte mail, et l'accès est retiré ensuite. L'outil, lui, tourne dans votre compte avec les autorisations que vous acceptez vous-même à l'installation ; nous n'ouvrons jamais votre Gmail. <a href="confidentialite.html">Détail sur la confidentialité</a>.</p></details>
+      <details open><summary>Où sont stockées mes données ?</summary><p>L'outil tourne dans votre compte Google&nbsp;: nous n'en gardons aucune copie, ni de vos e-mails ni de vos devis. Pour vous aider à l'installer, nous vous demandons un accès temporaire à votre tableau Google Sheets (le fichier qui contient le programme)&nbsp;; il est retiré ensuite. Nous ne lisons pas vos e-mails. <a href="confidentialite.html">Détail sur la confidentialité</a>.</p></details>
       <details><summary>Les messages partent-ils à mon nom ?</summary><p>Oui, depuis votre adresse, avec vos textes et votre signature.</p></details>
       <details><summary>Que couvre le suivi facultatif ?</summary><p>Les modifications de textes et de délais, et l'aide si quelque chose ne marche plus. Il est facultatif et sans engagement : sans lui, l'outil continue de tourner dans votre compte.</p></details>
       <details open><summary>Mes e-mails sont-ils lus par une intelligence artificielle ?</summary><p>Pour « Devis sans oubli », non : aucun contenu de vos e-mails n'est envoyé à un service d'IA. L'outil enregistre la demande et envoie l'accusé de réception et les relances prévues, avec vos textes. Pour «&nbsp;Factures → compta&nbsp;», seulement si vous activez la lecture des montants&nbsp;: les PDF sont alors envoyés au service payant Gemini de Google, avec votre clé.</p></details>
-      <details open><summary>Dois-je avoir un compte Google ?</summary><p>Oui, un compte Gmail ou Google Workspace, gratuit, car les outils s'installent dans Gmail, Google Sheets et Google Drive. Si vous n'en avez pas, on en crée un ensemble pendant l'appel. Pour l'instant, seul Gmail est pris en charge&nbsp;; nous travaillons sur d'autres messageries (Outlook, Orange).</p></details>
+      <details open><summary>Dois-je avoir un compte Google ?</summary><p>Oui, un compte Gmail ou Google Workspace, gratuit, car les outils s'installent dans Gmail, Google Sheets et Google Drive. Si vous n'en avez pas, nous en créons un ensemble pendant l'appel. Pour l'instant, seul Gmail est pris en charge&nbsp;; nous travaillons sur d'autres messageries (Outlook, Orange).</p></details>
       <details><summary>Quand pouvez-vous intervenir ?</summary><p>À partir de janvier 2027, en visio ou chez vous si vous préférez, sans arrêter vos chantiers.</p></details>
     </div>
   </div>
@@ -764,7 +768,7 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
     <div class="cartouche">
       <div><small>Entreprise</small><b>Devis Sans Oubli</b></div>
       <div><small>Lieu</small><span>Champs-sur-Marne (77)</span></div>
-      <div><small>Début d'activité</small><span>Janvier 2027</span></div>
+      <div><small>Début d'activité</small><span>1er janvier 2027</span></div>
       <div><small>Contact</small><span><a href="tel:+33762232025">07 62 23 20 25</a></span></div>
     </div>
     <div class="legal">
