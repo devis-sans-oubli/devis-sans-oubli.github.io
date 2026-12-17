@@ -658,7 +658,7 @@ details p{color:var(--ink-2);font-size:17px}
   <div class="wrap">
     <div>
       <h1>Vos devis relancés, sans&nbsp;y&nbsp;penser.</h1>
-      <p class="lead">Accusé de réception, relances après 3 et 7 jours, résumé le matin, dans votre Gmail. Vous notez seulement «&nbsp;envoyé&nbsp;» dans le tableau. Rien à installer sur votre ordinateur. <b>À partir de 99&nbsp;€ + 14&nbsp;€ par mois</b>, sans engagement.</p>
+      <p class="lead">Accusé de réception, relances après 3 et 7 jours, résumé le matin, dans votre Gmail. Vous notez seulement «&nbsp;envoyé&nbsp;» dans le tableau. Rien à installer sur votre ordinateur. <b>À partir de 99&nbsp;€ + 14&nbsp;€ par mois</b>, <b class="noeng">sans engagement</b>.</p>
       <div class="actions">
         <a class="key key--main" href="#demo">Voir la démo, 40 s</a>
         <a class="key" href="#offres">Voir les prix</a>
@@ -724,17 +724,17 @@ details p{color:var(--ink-2);font-size:17px}
     <h2>Un outil de base, deux en option.</h2>
     <p class="sub">Tout part de «&nbsp;Devis sans oubli&nbsp;», les relances de devis. Vous pouvez y ajouter un outil, ou les deux&nbsp;; les deux autres ne se prennent pas seuls.</p>
     <div class="tools">
-<article class="tool" id="devis"><h3>Devis sans oubli</h3><p class="prom">Chaque devis noté «&nbsp;envoyé&nbsp;» est relancé, tant que le client n'a pas répondu par e-mail.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
+<article class="tool tool--main" id="devis"><span class="tag">Outil de base · inclus dans toutes les formules</span><h3>Devis sans oubli</h3><p class="prom">Chaque devis noté «&nbsp;envoyé&nbsp;» est relancé, tant que le client n'a pas répondu par e-mail.</p><details class="steps-d" open><summary>Comment ça marche</summary><ol>
           <li>Une demande par le formulaire s'inscrit seule dans un tableau Google Sheets. Si elle arrive par e-mail, il suffit de lui mettre un libellé Gmail, à la main ou par un filtre.</li>
           <li>Le client reçoit un accusé de réception. Votre devis parti, vous le notez «&nbsp;envoyé&nbsp;» dans le tableau&nbsp;: sans réponse, le client est relancé après 3 jours, puis après 7 jours.</li>
           <li>S'il répond par e-mail depuis la même adresse, les relances s'arrêtent&nbsp;; s'il appelle, vous changez le statut. Le matin vers 07:30, un résumé vous dit qui a répondu.</li>
         </ol></details></article>
-<article class="tool" id="factures"><h3>Factures → compta</h3><p class="prom">Vos factures fournisseurs partent chez votre comptable, déjà rangées.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
+<article class="tool" id="factures"><span class="tag tag--opt">En option</span><h3>Factures → compta</h3><p class="prom">Vos factures fournisseurs partent chez votre comptable, déjà rangées.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
           <li>Les factures PDF portant un libellé Gmail (posé à la main ou par un filtre) sont reprises dans un tableau. Les montants, vous les saisissez, ou, en option, un service d'IA de Google les lit à votre place, sur votre propre compte Google, facturé par Google à l'usage, selon le nombre de factures lues (non inclus dans mon prix, estimation donnée avant l'installation).</li>
           <li>Chaque facture est classée dans votre Drive, mois par mois. Un doublon ou une anomalie est signalé.</li>
           <li>Le 3 du mois, votre comptable reçoit les factures du mois précédent, avec un tableau récapitulatif. Sans lecture par IA, vérifiez les dates et saisissez les montants avant.</li>
         </ol></details></article>
-<article class="tool" id="avis"><h3>Avis après chantier</h3><p class="prom">Une demande d'avis part au client le jour ouvré qui suit le chantier terminé et payé.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
+<article class="tool" id="avis"><span class="tag tag--opt">En option</span><h3>Avis après chantier</h3><p class="prom">Une demande d'avis part au client le jour ouvré qui suit le chantier terminé et payé.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
           <li>Vous indiquez dans votre tableau qu'un chantier est terminé et payé.</li>
           <li>Le client reçoit, de votre adresse, un message court avec le lien direct vers votre fiche Google.</li>
           <li>Le message part à chaque client dont le chantier est terminé et payé, au bon moment, sans y repenser. L'avis reste libre : aucun tri.</li>
@@ -975,7 +975,7 @@ f.addEventListener('change',u);u()})();</script>
     var fio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); fio.unobserve(e.target); } }); }, { threshold: .5 });
     figs.forEach(function (f) { fio.observe(f); });
     // apparition une seule fois, dans l'ordre, au défilement
-    var items = document.querySelectorAll('.steps li, .how li, #tarifs .row, section:not(.hero) h2, section:not(.hero) .sub, .film, .pilot, .terms, .facts div, .faq-list details, .phone');
+    var items = document.querySelectorAll('.steps li, .how li, #tarifs .row, section:not(.hero) h2, section:not(.hero) .sub, .film, .pilot, .terms, .facts div, .faq-list details, .phone, .tool, .plans-h, .plan, .plan-tot, .plans>.key, .acces-list details');
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         if (!e.isIntersecting) return;
@@ -1028,5 +1028,62 @@ h1{font-size:clamp(40px,4.5vw,60px)}
 @media(min-width:961px){.hero .stage{transform:translateY(-48px)}}
 @media(max-width:860px){.pick2{padding-left:16px}.pick2 legend{float:none;display:block;margin:0 0 8px}}
 </style>
+<style>
+/* v5: défilement sous la barre, carte principale, formules animées, apparitions */
+html{scroll-padding-top:0}
+section[id],article[id]{scroll-margin-top:68px}
+.tools{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px}
+.tool--main{grid-row:1/3;padding:32px 34px;border-color:color-mix(in oklab,var(--accent) 55%,var(--rule));background:linear-gradient(180deg,color-mix(in oklab,var(--accent) 7%,var(--paper-2)),var(--paper-2) 60%);box-shadow:0 24px 48px -34px color-mix(in oklab,var(--accent) 70%,transparent)}
+.tool--main h3{font-size:clamp(28px,3vw,38px);margin-bottom:12px}
+.tool--main .prom{font-size:19px;flex:0 0 auto}
+.tool--main .steps-d{margin-top:10px}
+.tool--main .steps-d li{font-size:16px}
+.tag{align-self:flex-start;display:inline-block;margin:0 0 14px;padding:6px 11px;border-radius:999px;font:600 12.5px/1 var(--font-body);letter-spacing:.01em;background:var(--accent);color:var(--accent-ink)}
+.tag--opt{background:var(--paper-3);color:var(--muted)}
+.tool:not(.tool--main) .prom{margin-bottom:6px}
+@media(max-width:860px){.tools{grid-template-columns:minmax(0,1fr)}.tool--main{grid-row:auto;padding:24px 22px}}
+/* formules */
+.plan input{appearance:none;-webkit-appearance:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--ink-2);display:grid;place-content:center;background:transparent;transition:border-color .25s,background-color .25s}
+.plan input::after,.pick2 input::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);transform:scale(0);transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.plan input:checked{border-color:var(--accent)}.plan input:checked::after,.pick2 input:checked::after{transform:scale(1)}
+.pick2 input{appearance:none;-webkit-appearance:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--ink-2);display:grid;place-content:center;margin:0;transition:border-color .25s}
+.pick2 input::after{width:8px;height:8px}.pick2 input:checked{border-color:var(--accent)}
+.plan input:focus-visible,.pick2 input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.plan{transition:border-color .3s,box-shadow .3s,background-color .3s,transform .25s cubic-bezier(.2,.7,.2,1)}
+.plan:has(input:checked){background:color-mix(in oklab,var(--accent) 6%,var(--paper-2))}
+.pick2{display:flex;max-height:120px;overflow:hidden;opacity:1;transition:max-height .45s cubic-bezier(.2,.7,.2,1),opacity .3s,padding .45s cubic-bezier(.2,.7,.2,1),margin .45s cubic-bezier(.2,.7,.2,1),visibility 0s}
+.pick2[disabled]{display:flex;max-height:0;opacity:0;padding-top:0;padding-bottom:0;margin-top:-10px;visibility:hidden;pointer-events:none;transition:max-height .35s cubic-bezier(.2,.7,.2,1),opacity .2s,padding .35s,margin .35s,visibility 0s .35s}
+.pick2 label{transition:border-color .25s,background-color .25s,transform .2s}
+.plan-tot strong{display:inline-block;font-variant-numeric:tabular-nums}
+.plan-tot strong.bump{animation:bump .4s cubic-bezier(.34,1.56,.64,1)}
+@keyframes bump{40%{transform:scale(1.08)}}
+@media(max-width:860px){.pick2{max-height:200px}}
+@media (prefers-reduced-motion: no-preference){
+  .plan:hover{transform:translateY(-2px)}
+  .tool{transition:box-shadow .35s,transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s}
+  .tool:hover{transform:translateY(-3px);box-shadow:0 20px 40px -28px oklch(25% .02 55/.35)}
+  .anim .rv{transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+  .anim .rv.pending{transform:translateY(26px)}
+  .anim .tool.rv{transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1),box-shadow .35s,border-color .3s}
+  .anim .tool.rv.pending{transform:translateY(34px) scale(.985)}
+  .anim .plan.rv{transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1),border-color .3s,box-shadow .3s,background-color .3s}
+  .anim .rv.pending.plan{transform:translateX(-18px)}
+  .nav::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;pointer-events:none}
+  @supports (animation-timeline: scroll()){
+    .nav::after{animation:prog linear both;animation-timeline:scroll(root)}
+    @keyframes prog{to{transform:scaleX(1)}}
+  }
+  .key{transition:transform .2s cubic-bezier(.2,.7,.2,1),background-color .2s,box-shadow .25s}
+  .key:active{transform:translateY(1px) scale(.985)}
+  .key--main:hover{box-shadow:0 10px 24px -12px color-mix(in oklab,var(--accent) 80%,transparent)}
+  .acces-list summary::after,.faq-list summary::after{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+}
+</style>
+<script>(function(){var t=document.getElementById('tot'),f=document.getElementById('plans');if(!t||!f||!t.animate)return;var prev=parseInt(t.textContent,10)||113,raf;
+f.addEventListener('plan-change',function(){var to=parseInt(t.textContent,10);if(isNaN(to)||to===prev)return;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){prev=to;return}
+var from=prev,t0=performance.now(),D=420;cancelAnimationFrame(raf);
+(function step(n){var k=Math.min(1,(n-t0)/D),e=1-Math.pow(1-k,3);t.textContent=Math.round(from+(to-from)*e)+'\u00a0€';if(k<1)raf=requestAnimationFrame(step);else{t.classList.remove('bump');void t.offsetWidth;t.classList.add('bump')}})(t0);prev=to});})();</script>
+<style>.hero .lead .noeng{color:var(--accent);font-weight:700;white-space:nowrap}</style>
 </body>
 </html>
