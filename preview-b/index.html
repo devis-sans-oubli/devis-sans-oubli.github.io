@@ -745,7 +745,7 @@ function count(el,to){var from=+el.dataset.v||0;el.dataset.v=to;if(rm||from===to
 function u(){var s=0,dv=false;bx.forEach(function(x){if(x.checked){s+=+x.dataset.p;if(x.closest('#devis'))dv=true}x.closest('.dd-row').classList.toggle('off',!x.checked)});
  count(t,s);count(bt,s);document.querySelectorAll(".dd-foot .key,.dd-bar .key").forEach(function(a){a.classList.toggle("is-off",s===0);a.setAttribute("aria-disabled",s===0?"true":"false")});live.textContent='Total : '+s+' euros';
  n.innerHTML=(dv?'Suivi facultatif de «\u00a0Devis sans oubli\u00a0»\u00a0: 9\u00a0€ par mois. ':'')+'TVA non applicable, art. 293 B du CGI.';
- if(s===0)n.textContent='Choisissez au moins un outil pour demander l'installation.';document.dispatchEvent(new CustomEvent('dd-change'))}
+ if(s===0)n.textContent='Choisissez au moins un outil pour demander l\'installation.';document.dispatchEvent(new CustomEvent('dd-change'))}
 bx.forEach(function(x){x.addEventListener('change',u)});u();
 document.addEventListener('dd-sync',function(e){bx.forEach(function(x,i){x.checked=!!e.detail[i]});u()});
 window.ddState=function(){return Array.prototype.map.call(bx,function(x){return x.checked})};
