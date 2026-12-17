@@ -437,7 +437,7 @@ footer { padding: 0; border-top: 1px solid var(--line); }
 .cartouche small { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
 .cartouche b { font: 600 17px/1.2 var(--font-display); color: var(--ink); }
 .cartouche span { color: var(--ink-2); font-size: 15px; }
-.cartouche a { min-height: 32px; color: var(--ink-2); }
+.cartouche a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-2); }
 footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; font-size: 13px; }
 @media (max-width: 960px) { .cartouche { grid-template-columns: 1fr 1fr; border: 0; } .cartouche > div { border-bottom: 1px solid var(--rule); padding: 14px 0; } .cartouche > div:nth-child(2n) { border-right: 0; padding-left: 18px; } }
 
@@ -459,6 +459,8 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 .cards .offre-tete { flex: 1; display: flex; flex-direction: column; }
 .cards .offre-prix { margin-top: auto; }
 @media (min-width: 961px) { .cards .offre-corps > p { min-height: 4.7em; } }
+
+.after-click a,aside a,dd a,.cartouche span a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Devis sans oubli","provider":{"@type":"Organization","name":"Devis sans oubli"},"areaServed":"Île-de-France","serviceType":"Automatisation Gmail pour artisans du bâtiment","offers":{"@type":"Offer","price":"190","priceCurrency":"EUR"}}</script><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Devis sans oubli"><meta name="twitter:title" content="Devis sans oubli"><noscript><style>.dd-bar,.replay,#pause{display:none!important}</style></noscript><meta property="og:image:alt" content="Devis sans oubli : relances de devis automatiques dans Gmail"><meta name="twitter:image" content="https://devis-sans-oubli.github.io/img/og-dso.png"><style>
 .offres .wrap{max-width:1080px}
@@ -545,7 +547,7 @@ h1{text-wrap:balance}
 .pilot .alt{font-size:15px;color:var(--ink-2);margin-top:10px}
 
 /* раунд 4 критиков 17.12 */
-.replay{min-height:32px!important;margin:6px 0 0!important;font-size:13px}
+.replay{min-height:44px!important;margin:6px 0 0!important;font-size:13px}
 .offres{padding-bottom:calc(var(--space-section) + 40px)!important}
 .terms{max-width:42em;font-size:16px;color:var(--ink)}
 .terms b{color:var(--ink);font-weight:650}
@@ -634,6 +636,7 @@ details p{color:var(--ink-2);font-size:17px}
       <a href="#offres">Outils</a>
       <a href="#demo">Démo</a>
       <a href="#questions">Questions</a>
+      <a href="#acces">Accès Google</a>
       <a class="key tel" href="tel:+33762232025">Appeler</a>
       <a class="key" href="#contact">Contact</a>
       <button class="key mode" id="mode" type="button" aria-label="Passer en thème clair" title="Thème clair ou sombre">
@@ -654,7 +657,7 @@ details p{color:var(--ink-2);font-size:17px}
         <a class="key key--main" href="#demo">Voir la démo, 40 s</a>
         <a class="key" href="#offres">Voir les prix</a>
       </div>
-      <p class="who">Pour électriciens, plombiers, chauffagistes et entreprises de rénovation en Île-de-France. <b>Fonctionne avec Gmail uniquement</b> pour l'instant&nbsp;; d'autres messageries (Outlook, Orange) sont à l'étude.</p>
+      <p class="who">Pour électriciens, plombiers, chauffagistes et entreprises de rénovation en Île-de-France. <b>Fonctionne avec Gmail uniquement</b> pour l'instant&nbsp;; d'autres messageries (Outlook, Orange) sont à l'étude. Adresse professionnelle gérée par Google (Workspace)&nbsp;? Dites-le dans le formulaire, je vérifie avant d'installer. Installations à partir de janvier 2027.</p>
     </div>
     <div class="stage">
       <div class="sheet">
@@ -721,11 +724,11 @@ details p{color:var(--ink-2);font-size:17px}
     <div class="pilot">
       <div>
         <h3>Deux entreprises pilotes en janvier&nbsp;: 90&nbsp;€ au lieu de 190&nbsp;€</h3>
-        <p>Vous testez « Devis sans oubli » avant tout le monde, pour moins de la moitié du prix. En échange, après un mois, un appel de 20&nbsp;minutes et quelques lignes écrites pour dire ce qui marche et ce qui manque. Offre limitée à deux entreprises, pour l'outil «&nbsp;Devis sans oubli&nbsp;» seul&nbsp;; les deux autres outils restent au tarif normal.</p><p class="alt">Pas de pilote&nbsp;? Le tarif normal est de 190&nbsp;€ pour «&nbsp;Devis sans oubli&nbsp;»&nbsp;: choisissez vos outils dans le tableau ci-dessous.</p>
+        <p>Vous testez « Devis sans oubli » avant tout le monde, pour moins de la moitié du prix. En échange, après un mois, un appel de 20&nbsp;minutes et quelques lignes écrites pour dire ce qui marche et ce qui manque. Offre limitée à deux entreprises, pour l'outil «&nbsp;Devis sans oubli&nbsp;» seul&nbsp;; les deux autres outils restent au tarif normal. <b>Total pilote&nbsp;: 90&nbsp;€ net.</b></p><p class="alt">Pas de pilote&nbsp;? Le tarif normal est de 190&nbsp;€ pour «&nbsp;Devis sans oubli&nbsp;»&nbsp;: choisissez vos outils dans le tableau ci-dessous.</p>
       </div>
       <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
     </div>
-    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées, sans engagement.</p><p class="guar"><b>Garantie 14&nbsp;jours&nbsp;:</b> pendant 14&nbsp;jours après l'installation, je corrige gratuitement tout ce qui ne fonctionne pas comme décrit. Si je ne parviens pas à installer les outils prévus, vous ne payez rien.</p><p class="terms">Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027, facture émise après l'installation.</p>
+    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées, sans engagement. Vous préférez parler&nbsp;? Appelez le <a href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a>. L'accès à votre compte se retire à tout moment (<a href="#acces">ce que Google vous demande</a>).</p><p class="guar"><b>Garantie 14&nbsp;jours&nbsp;:</b> pendant 14&nbsp;jours après l'installation, je corrige gratuitement tout ce qui ne fonctionne pas comme décrit. Si je ne parviens pas à installer les outils prévus, vous ne payez rien.</p><p class="terms">Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027, facture émise après l'installation.</p>
   </div>
 </section>
 
@@ -817,8 +820,7 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
       <p class="sub">Il s'installe dans votre compte Google, donc Google vous demande votre accord. Voici ce que vous verrez, sans détour.</p>
     </div>
     <div class="acces-list">
-      <details><summary>Ce que Google vous demande</summary><p>Un écran d'autorisation à l'installation&nbsp;: lire, rédiger et envoyer des e-mails, modifier le tableau Google Sheets où l'outil est installé, gérer le formulaire Google de l'outil, et travailler en votre absence (relances et résumé du matin). Google affiche aussi un avertissement «&nbsp;application non validée&nbsp;»&nbsp;: c'est normal pour un outil créé pour votre seul compte, sans publication. Le code ne contient aucune commande de suppression d'e-mails&nbsp;; il est dans votre compte et vous pouvez le lire.</p></details>
-      <details><summary>«&nbsp;Application non vérifiée&nbsp;»</summary><p>Google affiche cet avertissement pour tout outil personnel qui n'est pas publié dans sa boutique. Il apparaît une fois, pendant l'installation que nous faisons ensemble, et je vous montre pourquoi vous pouvez continuer.</p></details>
+      <details open><summary>Ce que Google vous demande</summary><p>Un écran d'autorisation à l'installation&nbsp;: lire, rédiger et envoyer des e-mails, modifier le tableau Google Sheets où l'outil est installé, gérer le formulaire Google de l'outil, et travailler en votre absence (relances, résumé du matin). Google affiche aussi l'avertissement «&nbsp;application non vérifiée&nbsp;»&nbsp;: l'outil n'est pas publié dans la boutique de Google, il est créé pour votre seul compte, donc Google ne l'a pas examiné. L'avertissement apparaît une fois, pendant l'installation que nous faisons ensemble&nbsp;: je vous guide clic par clic. Le code ne contient aucune commande de suppression d'e-mails, et vous pouvez retirer l'accès à tout moment depuis votre compte Google.</p></details>
       <details><summary>Ce que nous voyons</summary><p>Rien en continu&nbsp;: pas de serveur, pas de copie de vos e-mails ni de vos devis. Seulement votre tableau Google Sheets, et uniquement pendant l'installation ou un dépannage, avec votre accord&nbsp;; l'accès est retiré ensuite. Détail&nbsp;: <a href="confidentialite.html">confidentialité</a>.</p></details>
       <details><summary>Retirer l'accès</summary><p>À tout moment, depuis votre compte Google (Sécurité, applications et services tiers connectés)&nbsp;; l'outil s'arrête aussitôt. Vos e-mails et vos tableaux restent à vous, tels quels.</p></details>
       <details><summary>Quand l'outil bute</summary><p>Chaque matin, le point quotidien signale les lignes en erreur, les relances reportées (limite d'envois de Google) et les réponses qui arrivent d'une autre adresse&nbsp;: ces relances sont suspendues pour que vous décidiez, au lieu d'écrire à un client qui a déjà répondu.</p></details>
@@ -833,7 +835,7 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
       <aside>Une autre question&nbsp;? Voir la rubrique Contact ou écrivez à <a href="mailto:devissansoubli@gmail.com">devissansoubli@gmail.com</a>. Réponse sous 48&nbsp;h ouvrées.</aside>
     </div>
     <div class="faq-list">
-      <details><summary>Et si ça ne me convient pas&nbsp;?</summary><p>Pendant 14&nbsp;jours après l'installation, nous corrigeons gratuitement tout ce qui ne fonctionne pas comme décrit. Si nous ne parvenons pas à installer les outils prévus, vous ne payez rien.</p></details>
+      <details><summary>Et si ça ne me convient pas&nbsp;?</summary><p>Pendant 14&nbsp;jours après l'installation, je corrige gratuitement tout ce qui ne fonctionne pas comme décrit. Si je ne parviens pas à installer les outils prévus, vous ne payez rien.</p></details>
       <details><summary>Faut-il changer de logiciel&nbsp;?</summary><p>Non, si vous utilisez déjà Gmail : les outils fonctionnent dans Gmail, Google Sheets et Google Drive. Si votre adresse est chez Orange, Outlook ou un autre fournisseur, il faudra ouvrir une adresse Gmail gratuite pour ces outils : pour l'instant, aucune autre messagerie n'est prise en charge.</p></details>
       <details><summary>Où sont stockées mes données&nbsp;?</summary><p>L'outil tourne dans votre compte Google&nbsp;: nous n'en gardons aucune copie, ni de vos e-mails ni de vos devis. Pour vous aider à l'installer, nous vous demandons un accès temporaire à votre tableau Google Sheets (là où s'installe l'outil, et où peut figurer votre liste de demandes clients)&nbsp;: nous n'y accédons que pour l'installation ou l'aide, avec votre accord, et l'accès est retiré ensuite. Nous ne consultons pas vos e-mails&nbsp;: seul le script, dans votre compte, lit les réponses de vos clients pour arrêter les relances, et rien n'en sort. <a href="confidentialite.html">Détail sur la confidentialité</a>.</p></details>
       <details><summary>Les messages partent-ils à mon nom&nbsp;?</summary><p>Oui, depuis votre adresse, avec vos textes et votre signature.</p></details>
