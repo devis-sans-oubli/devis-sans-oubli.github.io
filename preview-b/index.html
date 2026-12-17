@@ -514,6 +514,16 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 
 [data-theme="ardoise"]{--bar-bg:oklch(27.5% .013 250)}
 
+/* R8 17.12 */
+@media(max-width:960px){.facts-band li,.facts-band li:first-child{margin-left:20px!important;padding-top:16px!important;padding-bottom:16px!important}.facts-band ul{padding-left:0!important}}
+h1{text-wrap:balance}
+@media(max-width:760px){.dd-row{grid-template-columns:34px minmax(0,1fr)!important;column-gap:12px!important}}
+.dd-bar p{white-space:nowrap}.dd-bar .key{white-space:nowrap}
+@media(max-width:520px){.dd-bar .key{font-size:14.5px!important;padding:0 12px!important}.dd-bar strong{font-size:24px!important}.dd-bar p{gap:8px}.dd-bar-in{gap:10px}}
+.replay{margin-top:12px}
+@media(min-width:961px){.dd-body .mw{max-width:none}.dd-body p{max-width:62ch}}
+.cartouche>div:nth-child(2) b,.cartouche>div:nth-child(2) a{line-height:1.3}
+
 /* раунд 7 */
 .dd-main h3,.dd-row:not(.dd-main) h3{font-size:28px!important;letter-spacing:-.02em!important;line-height:1.1}
 .dd-main .dd-price strong,.dd-price strong{font-size:34px!important}
@@ -613,7 +623,7 @@ details p{color:var(--ink-2);font-size:17px}
 <section class="hero">
   <div class="wrap">
     <div>
-      <h1>Vos devis relancés, sans y penser.</h1>
+      <h1>Vos devis relancés, sans&nbsp;y&nbsp;penser.</h1>
       <p class="lead">Accusé de réception, relances après 3 et 7 jours, résumé le matin. Dans votre Gmail. <b>190&nbsp;€ une fois</b>, net.</p>
       <div class="actions">
         <a class="key key--main" href="#demo">Voir la démo, 40 s</a>
@@ -649,7 +659,7 @@ details p{color:var(--ink-2);font-size:17px}
 <section class="facts-band" aria-label="En chiffres">
   <ul>
     <li><b>1&nbsp;min</b><span>pour l'accusé de réception d'une demande par formulaire, de jour comme de nuit</span></li>
-    <li><b>J+3 · J+7</b><span>deux relances, arrêtées dès que le client répond par e-mail</span></li>
+    <li><b>2 relances</b><span>à 3 et 7 jours, arrêtées dès que le client répond par e-mail</span></li>
     <li><b>07:30</b><span>le point du matin, quand il y a du nouveau</span></li>
     <li><b>0</b><span>e-mail stocké chez nous : tout reste dans votre compte Google</span></li>
   </ul>
@@ -763,13 +773,13 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
     </div>
     <div class="faq-list">
       <details><summary>Et si ça ne me convient pas&nbsp;?</summary><p>Pendant 14&nbsp;jours après l'installation, nous corrigeons gratuitement tout ce qui ne fonctionne pas comme décrit. Si nous ne parvenons pas à installer les outils prévus, vous ne payez rien.</p></details>
-      <details><summary>Faut-il changer de logiciel&nbsp;?</summary><p>Non, si vous utilisez déjà Gmail : les outils fonctionnent dans Gmail, Google Sheets et Google Drive. Pour l'instant, ils ne fonctionnent pas avec une autre messagerie.</p></details>
-      <details open><summary>Où sont stockées mes données&nbsp;?</summary><p>L'outil tourne dans votre compte Google&nbsp;: nous n'en gardons aucune copie, ni de vos e-mails ni de vos devis. Pour vous aider à l'installer, nous vous demandons un accès temporaire à votre tableau Google Sheets (le tableur qui contient le programme et, selon votre organisation, la liste de vos demandes clients)&nbsp;: nous n'y accédons que pour l'installation ou l'aide, avec votre accord, et l'accès est retiré ensuite. Nous ne lisons pas vos e-mails. <a href="confidentialite.html">Détail sur la confidentialité</a>.</p></details>
+      <details><summary>Faut-il changer de logiciel&nbsp;?</summary><p>Non, si vous utilisez déjà Gmail : les outils fonctionnent dans Gmail, Google Sheets et Google Drive. Si votre adresse est chez Orange, Outlook ou un autre fournisseur, il faudra ouvrir une adresse Gmail gratuite pour ces outils : pour l'instant, aucune autre messagerie n'est prise en charge.</p></details>
+      <details open><summary>Où sont stockées mes données&nbsp;?</summary><p>L'outil tourne dans votre compte Google&nbsp;: nous n'en gardons aucune copie, ni de vos e-mails ni de vos devis. Pour vous aider à l'installer, nous vous demandons un accès temporaire à votre tableau Google Sheets (là où s'installe l'outil, et où peut figurer votre liste de demandes clients)&nbsp;: nous n'y accédons que pour l'installation ou l'aide, avec votre accord, et l'accès est retiré ensuite. Nous ne lisons pas vos e-mails. <a href="confidentialite.html">Détail sur la confidentialité</a>.</p></details>
       <details><summary>Les messages partent-ils à mon nom&nbsp;?</summary><p>Oui, depuis votre adresse, avec vos textes et votre signature.</p></details>
       <details><summary>Que couvre le suivi facultatif&nbsp;?</summary><p>Les modifications de textes et de délais, et l'aide si quelque chose ne marche plus. Il est facultatif et sans engagement : sans lui, l'outil continue de tourner dans votre compte.</p></details>
       <details open><summary>Mes e-mails sont-ils lus par une intelligence artificielle&nbsp;?</summary><p>Pour « Devis sans oubli », non : aucun contenu de vos e-mails n'est envoyé à un service d'IA. L'outil enregistre la demande et envoie l'accusé de réception et les relances prévues, avec vos textes. Pour «&nbsp;Factures → compta&nbsp;», seulement si vous activez la lecture automatique des montants&nbsp;: les PDF de factures sont alors lus par un service d'intelligence artificielle de Google, sur votre propre compte. Vous pouvez laisser cette option désactivée.</p></details>
       <details open><summary>Dois-je avoir un compte Google&nbsp;?</summary><p>Oui, un compte Gmail (gratuit), car les outils s'installent dans Gmail, Google Sheets et Google Drive. Si vous n'en avez pas, nous en créons un ensemble pendant l'appel. Pour l'instant, seul Gmail est pris en charge&nbsp;; nous travaillons sur d'autres messageries (Outlook, Orange).</p></details>
-      <details><summary>Quand pouvez-vous intervenir&nbsp;?</summary><p>À partir de janvier 2027, en visio ou chez vous si vous préférez, sans arrêter vos chantiers.</p></details>
+      <details open><summary>Quand pouvez-vous intervenir&nbsp;?</summary><p>À partir de janvier 2027, en visio ou chez vous si vous préférez, sans arrêter vos chantiers.</p></details>
     </div>
   </div>
 </section>
