@@ -967,7 +967,7 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
       ];
       var step = 0, timer = null, stopped = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, visible = true; if (stopped) pause.textContent = "Relancer l'animation";
       function next() {
-        timer = setTimeout(function () { story[step][1](); step = (step + 1) % story.length; next(); }, story[step][0]);
+        timer = setTimeout(function () { story[step][1](); step = (step + 1) % story.length; next(); }, story[step][0] * 1.4);
       }
       function run() {
         clearTimeout(timer); timer = null;
@@ -990,12 +990,12 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
       es.forEach(function (e) {
         if (!e.isIntersecting) return;
         var el = e.target, sibs = Array.prototype.indexOf.call(el.parentNode.children, el);
-        el.style.transitionDelay = Math.min(sibs, 4) * 90 + 'ms';
+        el.style.transitionDelay = Math.min(sibs, 3) * 40 + 'ms';
         el.classList.remove('pending'); io.unobserve(el);
-        setTimeout(function () { el.style.transitionDelay = ''; }, 1200);
+        setTimeout(function () { el.style.transitionDelay = ''; }, 600);
       });
-    }, { rootMargin: '0px 0px -12% 0px' });
-    items.forEach(function (el) { if (el.getBoundingClientRect().top < innerHeight * .88) return; el.classList.add('rv', 'pending'); io.observe(el); });
+    }, { rootMargin: '0px 0px 20% 0px' });
+    items.forEach(function (el) { if (el.getBoundingClientRect().top < innerHeight * 1.15) return; el.classList.add('rv', 'pending'); io.observe(el); });
   })();
   /* ouverture fluide des questions fréquentes (tous navigateurs) */
   (function () {
@@ -1089,11 +1089,45 @@ section[id],article[id]{scroll-margin-top:68px}
   .acces-list summary::after,.faq-list summary::after{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
 }
 </style>
-<script>(function(){var t=document.getElementById('tot'),f=document.getElementById('plans');if(!t||!f||!t.animate)return;var prev=parseInt(t.textContent,10)||113,raf;
+<script>(function(){var t=document.getElementById('tot'),f=document.getElementById('plans');return;if(!t||!f||!t.animate)return;var prev=parseInt(t.textContent,10)||113,raf;
 f.addEventListener('plan-change',function(){var to=parseInt(t.textContent,10);if(isNaN(to)||to===prev)return;
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){prev=to;return}
 var from=prev,t0=performance.now(),D=420;cancelAnimationFrame(raf);
 (function step(n){var k=Math.min(1,(n-t0)/D),e=1-Math.pow(1-k,3);t.textContent=Math.round(from+(to-from)*e)+'\u00a0€';if(k<1)raf=requestAnimationFrame(step);else{t.classList.remove('bump');void t.offsetWidth;t.classList.add('bump')}})(t0);prev=to});})();</script>
 <style>.hero::before{opacity:.5!important}[data-theme=ardoise] .hero::before{opacity:.25!important}.prix{padding:56px 0 24px}.prix .sub{max-width:56ch}.hero .lead .noeng{color:var(--accent);font-weight:700;white-space:nowrap}</style>
+<style id="calm">
+/* 17.12 : mouvement calme. Texte lu = texte immobile. Une apparition, 8 px, 250 ms, ease-out. */
+@media (prefers-reduced-motion: no-preference){
+  .anim .rv,.anim .tool.rv,.anim .plan.rv,.anim .film.rv{transition:opacity .25s ease-out,transform .25s ease-out,box-shadow .25s,border-color .25s,background-color .25s}
+  .anim .rv.pending,.anim .tool.rv.pending,.anim .rv.pending.plan,.anim .film.pending{transform:translateY(8px)}
+  .anim .steps li,.anim .how li,.anim .row,.anim .mail{transition:opacity .25s ease-out,transform .25s ease-out}
+  .anim .steps li.pending,.anim .how li.pending,.anim .row.pending,.anim .mail.pending{transform:translateY(8px)}
+  .anim .hero h1,.anim .hero .lead,.anim .hero .actions,.anim .hero .who{animation:rise .3s ease-out both}
+  .anim .hero .lead{animation-delay:.04s}.anim .hero .actions{animation-delay:.08s}.anim .hero .who{animation-delay:.12s}
+  .anim .sheet tbody tr{animation:rise .3s ease-out both}
+  .anim .sheet tbody tr:nth-child(1){animation-delay:.05s}.anim .sheet tbody tr:nth-child(2){animation-delay:.1s}.anim .sheet tbody tr:nth-child(3){animation-delay:.15s}.anim .sheet tbody tr:nth-child(4){animation-delay:.2s}
+  @keyframes rise{from{opacity:0;transform:translateY(8px)}}
+  .anim .st.flip{animation:fade-only .5s ease-out}
+  .anim .hero .stage{animation:none}
+  .anim .film .play::after{animation:none;display:none}
+  .film:hover .play{transform:none}
+  .anim details p{animation:fade .25s ease-out}
+  @keyframes fade{from{opacity:0}}
+  .plan:hover,.tool:hover,.anim .key:hover{transform:none}
+  .anim .fig .pop{transform:none}
+  .anim .fig.in .pop:nth-of-type(n){transition-delay:0s}
+  .anim .fig .draw{transition:stroke-dashoffset .8s ease-out .1s}
+}
+/* sélecteur d'outil : pas de saut de hauteur, le choix reste visible, grisé tant qu'il ne sert pas */
+.pick2,.pick2[disabled]{max-height:none;margin-top:0;padding-top:revert;padding-bottom:revert;visibility:visible;pointer-events:auto;overflow:visible;transition:opacity .2s ease-out}
+.pick2[disabled]{opacity:.45;pointer-events:none}
+.plan-tot strong.bump{animation:none}
+.plan input::after,.pick2 input::after{transition:transform .15s ease-out}
+.dd-pick .box{transition:background .15s,border-color .15s}.dd-pick input:checked+.box{transform:none}
+.plan-tot{min-height:1.6em}
+/* petit texte : lisible sans effort */
+.replay,.sheet-head span,.mail-body .to,.cartouche small{color:var(--ink-2)}
+.tag--opt{color:var(--ink-2)}
+</style>
 </body>
 </html>
