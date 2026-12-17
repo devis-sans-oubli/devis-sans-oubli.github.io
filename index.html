@@ -658,7 +658,7 @@ details p{color:var(--ink-2);font-size:17px}
   <div class="wrap">
     <div>
       <h1>Vos devis relancés, sans&nbsp;y&nbsp;penser.</h1>
-      <p class="lead">Accusé de réception, relances après 3 et 7 jours, résumé le matin. Dans votre Gmail. De votre côté&nbsp;: noter «&nbsp;envoyé&nbsp;» dans le tableau quand le devis part. Aucun logiciel à installer sur votre ordinateur. <b>À partir de 99&nbsp;€ d'installation + 14&nbsp;€ par mois</b>, net, sans engagement.</p>
+      <p class="lead">Accusé de réception, relances après 3 et 7 jours, résumé le matin, dans votre Gmail. Vous notez seulement «&nbsp;envoyé&nbsp;» dans le tableau. Rien à installer sur votre ordinateur. <b>À partir de 99&nbsp;€ + 14&nbsp;€ par mois</b>, sans engagement.</p>
       <div class="actions">
         <a class="key key--main" href="#demo">Voir la démo, 40 s</a>
         <a class="key" href="#offres">Voir les prix</a>
@@ -772,7 +772,7 @@ f.addEventListener('change',u);u()})();</script>
     <div class="pilot">
       <div>
         <h3>Deux entreprises pilotes en janvier</h3>
-        <p>Formule de base (relances de devis seules)&nbsp;: vous réglez 49&nbsp;€ au départ (installation + premier mois). Ce n'est pas une remise&nbsp;: le prix reste 113&nbsp;€, une partie est reportée. Après un mois d'utilisation, nous faisons un appel de bilan de 20&nbsp;minutes. Si vous continuez, vous réglez alors 64&nbsp;€ de plus (au total 113&nbsp;€ pour le premier mois), puis 14&nbsp;€ à partir du deuxième mois&nbsp;; sinon, rien de plus. En échange, quelques lignes d'avis écrites, honnêtes, bonnes ou moins bonnes&nbsp;: je ne les publie qu'avec votre accord.</p>
+        <p>Formule de base (relances de devis seules)&nbsp;: vous réglez <b>49&nbsp;€ au départ</b> (installation + premier mois). Ce n'est pas une remise&nbsp;: le prix reste <b>113&nbsp;€</b>, une partie est reportée. Après un mois d'utilisation, nous faisons un <b>appel de bilan de 20&nbsp;minutes</b>. Si vous continuez, vous réglez alors <b>64&nbsp;€ de plus</b> (au total 113&nbsp;€ pour le premier mois), puis <b>14&nbsp;€ à partir du deuxième mois</b>&nbsp;; <b>sinon, rien de plus</b>. En échange, <b>quelques lignes d'avis</b> écrites, honnêtes, bonnes ou moins bonnes&nbsp;: je ne les publie qu'avec votre accord.</p>
       </div>
       <a class="key key--main js-form" data-pilot="1" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
     </div>
@@ -1007,5 +1007,26 @@ f.addEventListener('change',u);u()})();</script>
   })();
 </script>
 
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[aria-disabled=true]');if(a){e.preventDefault();}},true);</script><script>var FORM_ENTRY='77102043';(function(){function pf(){if(!FORM_ENTRY)return;var u=new URLSearchParams();var pl=document.getElementById('plans');if(pl){var k=+pl.plan.value;u.append('entry.'+FORM_ENTRY,'Devis sans oubli');if(k===1){var c=pl.querySelector('input[name=sec]:checked');if(c)u.append('entry.'+FORM_ENTRY,c.value)}if(k===2){u.append('entry.'+FORM_ENTRY,'Factures → compta');u.append('entry.'+FORM_ENTRY,'Avis après chantier')}}document.querySelectorAll('a.js-form').forEach(function(a){var q=new URLSearchParams(u);if(a.hasAttribute('data-pilot')){q=new URLSearchParams();q.append('entry.'+FORM_ENTRY,'Devis sans oubli');q.append('entry.169949492','Je candidate comme entreprise pilote, outil Devis sans oubli seul : 49 € (installation + 1er mois), le prix reste 113 € : 64 € de plus si je continue. 2 places. En échange : un appel de 20 min après 1 mois et quelques lignes d\'avis.')}a.href='https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&'+q.toString()})}document.addEventListener('change',pf);pf()})();</script></body>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[aria-disabled=true]');if(a){e.preventDefault();}},true);</script><script>var FORM_ENTRY='77102043';(function(){function pf(){if(!FORM_ENTRY)return;var u=new URLSearchParams();var pl=document.getElementById('plans');if(pl){var k=+pl.plan.value;u.append('entry.'+FORM_ENTRY,'Devis sans oubli');if(k===1){var c=pl.querySelector('input[name=sec]:checked');if(c)u.append('entry.'+FORM_ENTRY,c.value)}if(k===2){u.append('entry.'+FORM_ENTRY,'Factures → compta');u.append('entry.'+FORM_ENTRY,'Avis après chantier')}}document.querySelectorAll('a.js-form').forEach(function(a){var q=new URLSearchParams(u);if(a.hasAttribute('data-pilot')){q=new URLSearchParams();q.append('entry.'+FORM_ENTRY,'Devis sans oubli');q.append('entry.169949492','Je candidate comme entreprise pilote, outil Devis sans oubli seul : 49 € (installation + 1er mois), le prix reste 113 € : 64 € de plus si je continue. 2 places. En échange : un appel de 20 min après 1 mois et quelques lignes d\'avis.')}a.href='https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&'+q.toString()})}document.addEventListener('change',pf);pf()})();</script><style>
+/* v4: hero tient dans un écran, scène centrée; cartes alignées; pilote; formules */
+h1{font-size:clamp(40px,4.5vw,60px)}
+.hero{padding:20px 0 72px!important}
+.hero .lead{margin-bottom:24px}
+.hero .who{margin-top:14px}
+.tools{align-items:stretch}
+.tool{display:flex;flex-direction:column}
+.tool .prom{flex:1 1 auto}
+.tool .steps-d{margin-top:auto}
+.pilot p b{color:var(--ink);font-weight:700}
+.pilot .pilot-price{display:inline-block;background:var(--paper-2,#fff);border-radius:8px;padding:2px 10px;font-weight:700;color:var(--ink)}
+.pick2{border:0;padding:2px 18px 6px 56px;margin:-6px 0 0}
+.pick2[disabled]{display:none}
+.pick2 legend{float:left;margin-right:12px;padding:0;font-size:15px;color:var(--ink-2)}
+.pick2 label{background:var(--paper-2,#fff);border:1px solid var(--rule);border-radius:999px;padding:8px 16px;cursor:pointer}
+.pick2 label:has(input:checked){border-color:var(--accent);color:var(--ink);font-weight:600}
+.plan{align-items:center}
+@media(min-width:961px){.hero .stage{transform:translateY(-48px)}}
+@media(max-width:860px){.pick2{padding-left:16px}.pick2 legend{float:none;display:block;margin:0 0 8px}}
+</style>
+</body>
 </html>
