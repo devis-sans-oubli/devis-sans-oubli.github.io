@@ -514,6 +514,15 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 
 [data-theme="ardoise"]{--bar-bg:oklch(27.5% .013 250)}
 
+/* раунд 4 критиков 17.12 */
+.replay{min-height:32px!important;margin:6px 0 0!important;font-size:13px}
+.offres{padding-bottom:calc(var(--space-section) + 40px)!important}
+.terms{max-width:42em;font-size:16px;color:var(--ink)}
+.terms b{color:var(--ink);font-weight:650}
+summary{color:var(--ink)}
+.faq .wrap>div:first-child{position:sticky;top:96px;align-self:start}
+@media (max-width:860px){.faq .wrap>div:first-child{position:static}}
+
 [data-theme="ardoise"] .pilot{background:var(--paper-3);box-shadow:inset 0 0 0 1px var(--accent)}
 [data-theme="ardoise"] .pilot h3{color:var(--accent)}
 .after-click{margin:10px 0 16px}
@@ -612,7 +621,7 @@ details p{color:var(--ink-2);font-size:17px}
           <p>Bonjour Claire, je reviens vers vous au sujet du devis du 05/12. Avez-vous pu le consulter&nbsp;?</p>
         </div>
       </div>
-      <button class="replay" id="pause" type="button" aria-pressed="false">Mettre l'animation en pause</button>
+      <button class="replay" id="pause" type="button">Mettre l'animation en pause</button>
     </div>
   </div>
 </section>
@@ -659,7 +668,7 @@ details p{color:var(--ink-2);font-size:17px}
         <h3>Deux entreprises pilotes en janvier&nbsp;: 90&nbsp;€ au lieu de 190&nbsp;€</h3>
         <p>Vous testez « Devis sans oubli » avant tout le monde, à moitié prix. En échange, après un mois, un appel de 20&nbsp;minutes et quelques lignes écrites pour dire ce qui marche et ce qui manque. Offre limitée à deux entreprises.</p>
       </div>
-      <a class="key key--main js-form" href="mailto:devissansoubli@gmail.com?subject=Offre%20pilote%20Devis%20sans%20oubli">Devenir entreprise pilote</a>
+      <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
     </div>
     <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées, sans engagement.</p><p class="terms"><b>Garantie 14&nbsp;jours&nbsp;:</b> pendant 14&nbsp;jours après l'installation, nous corrigeons gratuitement tout ce qui ne fonctionne pas comme décrit. Remboursement intégral si nous ne parvenons pas à installer les outils prévus.<br>Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027, facture émise après l'installation.</p>
   </div>
@@ -684,7 +693,7 @@ details p{color:var(--ink-2);font-size:17px}
           <li>Le client reçoit un accusé de réception. Votre devis parti, vous le notez «&nbsp;envoyé&nbsp;» dans le tableau&nbsp;: sans réponse, le client est relancé après 3 jours, puis après 7 jours.</li>
           <li>S'il répond par e-mail depuis la même adresse, les relances s'arrêtent&nbsp;; s'il appelle, vous changez le statut. Le matin vers 07:30, un résumé vous dit qui a répondu.</li>
         </ol></details></div>
-  <p class="dd-price"><strong class="nm">190&nbsp;€</strong><span>une fois, suivi facultatif à 9&nbsp;€ par mois</span></p>
+  <p class="dd-price"><strong class="nm">190&nbsp;€</strong><span>une fois. Suivi facultatif&nbsp;: 9&nbsp;€ par mois (modifications de textes, aide en cas de panne)</span></p>
 </article><article class="dd-row" id="factures">
   <label class="dd-pick"><input type="checkbox" data-p="150"><span class="box" aria-hidden="true"></span><span class="sr">Ajouter Factures → compta au devis</span></label>
   <div class="dd-body"><h3>Factures → compta</h3><p class="prom">Vos factures fournisseurs partent chez votre comptable, déjà rangées.</p><p class="pour">Pour celui qui ressort ses factures en fin de mois, ou que son comptable relance.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
@@ -704,9 +713,9 @@ details p{color:var(--ink-2);font-size:17px}
 </article>
 <div class="dd-foot"><p class="dd-total"><span>Total, net, payé une fois</span><strong class="nm" id="tot" data-v="0">190&nbsp;€</strong></p>
 <p class="dd-note" id="note">Suivi facultatif de «&nbsp;Devis sans oubli&nbsp;»&nbsp;: 9&nbsp;€ par mois. TVA non applicable, art. 293 B du CGI.</p>
-<a class="key key--main js-form" href="#contact">Demander ce devis</a></div>
+<a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander ce devis</a></div>
 </div>
-<div class="dd-bar" id="bar" role="region" aria-label="Total de votre devis"><div class="dd-bar-in"><p><span id="live" class="sr" aria-live="polite"></span><span>Total, net</span> <strong class="nm" id="bartot" data-v="0">190&nbsp;€</strong></p><a class="key key--main js-form" href="#contact">Demander ce devis</a></div></div><script>(function(){
+<div class="dd-bar" id="bar" role="region" aria-label="Total de votre devis"><div class="dd-bar-in"><p><span id="live" class="sr" aria-live="polite"></span><span>Total, net</span> <strong class="nm" id="bartot" data-v="0">190&nbsp;€</strong></p><a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander ce devis</a></div></div><script>(function(){
 var d=document.getElementById('doc'),bx=d.querySelectorAll('input[type=checkbox]'),t=document.getElementById('tot'),bt=document.getElementById('bartot'),n=document.getElementById('note'),bar=document.getElementById('bar');
 document.body.appendChild(bar);var live=document.getElementById('live');if('IntersectionObserver' in window)bar.classList.add('is-hidden');
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -723,7 +732,7 @@ window.ddState=function(){return Array.prototype.map.call(bx,function(x){return 
 addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in window){var vis={};function upd(){bar.classList.toggle('is-hidden',!(vis.doc&&!vis.foot&&!vis.contact))}
  [['doc',d],['foot',d.querySelector('.dd-foot')],['contact',document.getElementById('contact')]].forEach(function(p){new IntersectionObserver(function(es){vis[p[0]]=es[0].isIntersecting;upd()},{threshold:0.01}).observe(p[1])})}});
 })();</script>
-    <p class="fine">Les trois outils tournent dans votre compte Google et s'installent ensemble ou séparément. Prix nets, payés une fois.</p>
+    
   </div>
 </section>
 <section class="faq" id="questions">
@@ -750,7 +759,7 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
     <div>
       <h2>Parlons de vos devis.</h2>
       <p class="sub">Nous concevons ces outils et nous les installons nous-mêmes, en Seine-et-Marne. Réponse sous 48&nbsp;h ouvrées.</p>
-      <p class="formlink"><a class="key key--main js-form" href="mailto:devissansoubli@gmail.com?subject=Demande%20de%20d%C3%A9monstration&amp;body=Bonjour%2C%0A%0AEntreprise%20%3A%20%0AM%C3%A9tier%20%3A%20%0AT%C3%A9l%C3%A9phone%20%3A%20%0AMeilleur%20moment%20pour%20un%20appel%20de%2010%20minutes%20%3A%20">Demander une démonstration</a></p>
+      <p class="formlink"><a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander une démonstration</a></p>
     </div>
     <div>
       <dl class="facts">
@@ -883,7 +892,7 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
         }],
         [100, function () { tbody.classList.remove('reset'); }]
       ];
-      var step = 0, timer = null, stopped = false, visible = true;
+      var step = 0, timer = null, stopped = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, visible = true;
       function next() {
         timer = setTimeout(function () { story[step][1](); step = (step + 1) % story.length; next(); }, story[step][0]);
       }
@@ -893,7 +902,7 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
       }
       focus(-1); status(1, 'st-idle', 'Accusé envoyé');
       pause.addEventListener('click', function () {
-        stopped = !stopped; pause.setAttribute('aria-pressed', stopped);
+        stopped = !stopped; 
         pause.textContent = stopped ? "Relancer l'animation" : "Mettre l'animation en pause"; run();
       });
       document.addEventListener('visibilitychange', run);
