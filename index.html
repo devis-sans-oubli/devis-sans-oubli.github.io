@@ -473,7 +473,7 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 .offres .mini-body{padding-bottom:6px}
 .offres .pour{margin:10px 0 0;color:var(--muted);font-size:15px}
 .offres .prom{margin:8px 0 0;color:var(--ink-2);font-size:18px;max-width:30em}
-.offres{--paper:oklch(99.3% .002 250);--paper-2:oklch(100% 0 0);--paper-3:oklch(96.5% .004 250);--rule:oklch(91% .004 250);--bar-bg:oklch(100% 0 0);background:var(--paper)}
+.offres{--paper:oklch(98.6% .006 85);--paper-2:oklch(100% 0 0);--paper-3:oklch(95% .01 85);--rule:oklch(90% .008 85);--bar-bg:oklch(100% 0 0);background:var(--paper)}
 .dd{border:1px solid var(--line);border-radius:var(--radius-card);background:var(--paper-2);margin-top:36px;box-shadow:var(--shadow)}
 .dd-head{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding:14px 28px;background:var(--paper-3);border-bottom:1px solid var(--line);border-radius:var(--radius-card) var(--radius-card) 0 0}
 .dd-head p{margin:0;color:var(--muted);font-size:15px}.dd-head p:first-child{color:var(--ink);font:600 20px/1.2 var(--font-display)}
@@ -598,6 +598,31 @@ details p{color:var(--ink-2);font-size:17px}
 .cf .opt em{font-style:normal;color:var(--muted);margin-left:auto;font-family:var(--font-num)}
 .cf [hidden]{display:none}
 .cf-alt{margin:4px 0 0;font-size:14.5px;color:var(--muted)}
+
+.calc,.acces{padding:var(--space-section) 0;border-top:1px solid var(--line)}
+.calc .wrap,.acces .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:56px}
+.calc .sub,.acces .sub{color:var(--muted);margin:12px 0 0;max-width:34ch}
+.calc-box{background:var(--paper-2);border:1px solid var(--rule);border-radius:var(--radius-card);padding:28px;box-shadow:var(--shadow)}
+.calc-form{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
+.calc-form label{display:flex;flex-direction:column;gap:8px;font-weight:600;color:var(--ink);font-size:15px;position:relative}
+.calc-form output{font:600 16px var(--font-num);color:var(--accent);order:2}
+.calc-form input[type=range]{order:3}
+.calc-form input[type=number]{height:46px;padding:0 12px;font:500 17px var(--font-num);background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:var(--radius-key)}
+.calc-form input[type=range]{width:100%;height:46px;accent-color:var(--accent);margin:0}
+.calc-out{margin:26px 0 8px;font-size:18px;color:var(--ink-2);padding-top:22px;border-top:1px solid var(--rule)}
+.calc-big{display:block;font:700 clamp(30px,4.4vw,44px)/1.1 var(--font-display);color:var(--ink);letter-spacing:-.02em;margin-bottom:6px}
+.calc-big b{box-shadow:inset 0 -.28em 0 var(--accent-soft)}
+.calc-det{margin:0 0 12px;max-width:62ch}
+.calc-fine{margin:0;font-size:14px;color:var(--muted)}
+.acces-list{border-top:1px solid var(--rule)}
+.acces-list details{border-bottom:1px solid var(--rule)}
+.acces-list summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:12px 0;font:700 18px/1.3 var(--font-display);color:var(--ink)}
+.acces-list summary::-webkit-details-marker{display:none}
+.acces-list summary::after{content:"+";font:400 26px/1 var(--font-body);color:var(--accent);flex:none}
+.acces-list details[open] summary::after{content:"−"}
+.acces-list details p{margin:0 0 18px;max-width:64ch;color:var(--ink-2)}
+@media(max-width:960px){.calc .wrap,.acces .wrap{grid-template-columns:1fr;gap:28px}.calc .sub,.acces .sub{max-width:none}}
+@media(max-width:620px){.calc-form{grid-template-columns:1fr}.calc-box{padding:20px}}
 </style>
 </head>
 <body>
@@ -685,6 +710,26 @@ details p{color:var(--ink-2);font-size:17px}
   </div>
 </section>
 
+<section class="calc" id="perte" aria-labelledby="perte-h">
+  <div class="wrap">
+    <div>
+      <h2 id="perte-h">Combien coûte un devis oublié&nbsp;?</h2>
+      <p class="sub">Un calcul avec vos chiffres, pas une promesse. Les valeurs sont un exemple&nbsp;: changez-les.</p>
+    </div>
+    <div class="calc-box">
+      <form class="calc-form" id="calc" onsubmit="return false" novalidate>
+        <label>Devis envoyés par mois<input type="number" id="c-n" inputmode="numeric" min="0" max="500" value="20"></label>
+        <label>Montant moyen d'un devis (€)<input type="number" id="c-m" inputmode="numeric" min="0" max="200000" step="50" value="2500"></label>
+        <label>Part des devis qui restent sans réponse <output id="c-pv">30&nbsp;%</output><input type="range" id="c-p" min="0" max="100" step="5" value="30"></label>
+        <label>Part de ceux-là qui signerait après une relance <output id="c-sv">10&nbsp;%</output><input type="range" id="c-s" min="0" max="50" step="1" value="10"></label>
+      </form>
+      <p class="calc-out" id="calc-out" aria-live="polite"><span class="calc-big"><b>1&nbsp;500&nbsp;€</b> par mois</span> de chiffre d'affaires qui dort dans vos devis sans réponse, soit <b>18&nbsp;000&nbsp;€</b> par an.</p>
+      <p class="calc-det" id="calc-det">6 devis par mois restent sans réponse&nbsp;; à 10&nbsp;% de signatures après relance, cela fait 0,6 devis de plus. Un seul devis récupéré (2&nbsp;500&nbsp;€) couvre les 190&nbsp;€ de «&nbsp;Devis sans oubli&nbsp;».</p>
+      <p class="calc-fine">Chiffre d'affaires, pas bénéfice&nbsp;: vos coûts ne sont pas déduits. Les deux parts sont vos estimations&nbsp;: nous ne promettons aucun résultat.</p>
+    </div>
+  </div>
+</section>
+
 <section id="tarifs" class="tarifs-band">
   <div class="wrap">
     <h2>Comment ça se passe</h2>
@@ -765,6 +810,22 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
     
   </div>
 </section>
+<section class="acces" id="acces" aria-labelledby="acces-h">
+  <div class="wrap">
+    <div>
+      <h2 id="acces-h">Ce que l'outil peut faire dans votre compte</h2>
+      <p class="sub">Il s'installe dans votre compte Google, donc Google vous demande votre accord. Voici ce que vous verrez, sans détour.</p>
+    </div>
+    <div class="acces-list">
+      <details><summary>Ce que Google vous demande</summary><p>Un écran d'autorisation à l'installation&nbsp;: lire et envoyer des e-mails, modifier votre tableau Google Sheets, gérer les déclencheurs de l'outil. Pour Gmail, l'intitulé de Google est large («&nbsp;lire, rédiger, envoyer et supprimer définitivement vos e-mails&nbsp;»)&nbsp;: Google le rattache à tout outil qui utilise Gmail ainsi. Cet outil n'efface aucun e-mail&nbsp;; le code est dans votre compte et vous pouvez le lire.</p></details>
+      <details><summary>«&nbsp;Application non vérifiée&nbsp;»</summary><p>Google affiche cet avertissement pour tout outil personnel qui n'est pas publié dans sa boutique. Il apparaît une fois, pendant l'installation que nous faisons avec vous, et nous vous montrons pourquoi vous pouvez continuer.</p></details>
+      <details><summary>Ce que nous voyons</summary><p>Rien en continu&nbsp;: pas de serveur, pas de copie de vos e-mails ni de vos devis. Un accès temporaire à votre tableau pour installer ou dépanner, avec votre accord, retiré ensuite. Détail&nbsp;: <a href="confidentialite.html">confidentialité</a>.</p></details>
+      <details><summary>Retirer l'accès</summary><p>À tout moment, depuis votre compte Google (Sécurité, applications et services tiers connectés)&nbsp;; l'outil s'arrête aussitôt. Vos e-mails et vos tableaux restent à vous, tels quels.</p></details>
+      <details><summary>Quand l'outil bute</summary><p>Chaque matin, le point quotidien signale les lignes en erreur, les relances reportées (limite d'envois de Google) et les réponses qui arrivent d'une autre adresse&nbsp;: ces relances sont suspendues pour que vous décidiez, au lieu d'écrire à un client qui a déjà répondu.</p></details>
+    </div>
+  </div>
+</section>
+
 <section class="faq" id="questions">
   <div class="wrap">
     <div>
@@ -974,5 +1035,17 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
     });
   })();
 </script>
+<script>(function(){var f=document.getElementById('calc');if(!f)return;
+var E=function(v){return Math.round(v).toLocaleString('fr-FR').replace(/\u202f|\s/g,'\u00a0')+'\u00a0\u20ac'};
+var N=function(v){return (Math.round(v*10)/10).toLocaleString('fr-FR')};
+function g(id,max){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?Math.min(v,max):0}
+function run(){var n=g('c-n',500),m=g('c-m',200000),p=g('c-p',100),s=g('c-s',50);
+document.getElementById('c-pv').textContent=p+'\u00a0%';document.getElementById('c-sv').textContent=s+'\u00a0%';
+var sans=n*p/100,plus=sans*s/100,mois=plus*m;
+document.getElementById('calc-out').innerHTML='<span class="calc-big"><b>'+E(mois)+'</b> par mois</span> de chiffre d\u2019affaires qui dort dans vos devis sans r\u00e9ponse, soit <b>'+E(mois*12)+'</b> par an.';
+var d=N(sans)+(sans>=2?' devis par mois restent':' devis par mois reste')+' sans r\u00e9ponse\u00a0; \u00e0 '+s+'\u00a0% de signatures apr\u00e8s relance, cela fait '+N(plus)+' devis de plus.';
+if(m>=190)d+=' Un seul devis r\u00e9cup\u00e9r\u00e9 ('+E(m)+') couvre les 190\u00a0\u20ac de \u00ab\u00a0Devis sans oubli\u00a0\u00bb.';
+document.getElementById('calc-det').textContent=d}
+f.addEventListener('input',run);run()})();</script>
 <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[aria-disabled=true]');if(a){e.preventDefault();}},true);</script><script>var FORM_ENTRY='';(function(){function pf(){if(!FORM_ENTRY)return;var u=new URLSearchParams();document.querySelectorAll('.dd-pick input:checked').forEach(function(i){var r=i.closest('.dd-row');if(r)u.append('entry.'+FORM_ENTRY,r.querySelector('h3').textContent.trim())});document.querySelectorAll('a.js-form').forEach(function(a){a.href='https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&'+u.toString()})}document.addEventListener('change',pf);pf()})();</script></body>
 </html>
