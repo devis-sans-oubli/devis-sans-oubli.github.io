@@ -460,6 +460,54 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 .cards .offre-prix { margin-top: auto; }
 @media (min-width: 961px) { .cards .offre-corps > p { min-height: 4.7em; } }
 </style>
+<style>
+.offres .wrap{max-width:1080px}
+.nm{font-family:var(--font-num);font-variant-numeric:tabular-nums}
+.dd-price .nm,.tl-price .nm,.dd-total .nm{font-family:var(--font-display);font-weight:600!important;letter-spacing:-.03em}
+.offres h3{margin:0}.offres details.steps-d{margin-top:14px}
+.offres .steps-d summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--ink);font-weight:500}
+.offres .steps-d ol{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:12px;counter-reset:o}
+.offres .steps-d li{counter-increment:o;display:grid;grid-template-columns:30px minmax(0,1fr);color:var(--ink-2);font-size:15.5px}
+.offres .steps-d li::before{content:counter(o);font:500 14px/26px var(--font-num);color:var(--accent)}
+.offres .mini{height:auto;box-shadow:0 0 0 1px var(--line)}
+.offres .mini-body{padding-bottom:6px}
+.offres .pour{margin:10px 0 0;color:var(--muted);font-size:15px}
+.offres .prom{margin:8px 0 0;color:var(--ink-2);font-size:18px;max-width:30em}
+.offres{--paper:oklch(95.5% .014 85);--paper-2:oklch(98.4% .008 85);--paper-3:oklch(92% .017 85);--ink:oklch(24% .02 150);--ink-2:oklch(33% .02 150);--muted:oklch(45% .02 120);--line:oklch(24% .02 150/.4);--rule:oklch(85% .02 85);--accent:oklch(40% .075 160);--accent-ink:oklch(98% .01 85);--shadow:0 1px 2px oklch(24% .02 150/.08),0 22px 40px -26px oklch(24% .02 150/.35);background:var(--paper)}
+.dd{border:1px solid var(--line);border-radius:var(--radius-card);background:var(--paper-2);margin-top:36px;box-shadow:var(--shadow)}
+.dd-head{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding:14px 28px;background:var(--paper-3);border-bottom:1px solid var(--line);border-radius:var(--radius-card) var(--radius-card) 0 0}
+.dd-head p{margin:0;color:var(--muted);font-size:15px}.dd-head p:first-child{color:var(--ink);font:600 20px/1.2 var(--font-display)}
+.dd-row{display:grid;grid-template-columns:48px minmax(0,1fr) 190px;gap:8px 24px;padding:28px;border-bottom:1px solid var(--rule);transition:opacity .2s}
+.dd-row.off .dd-body>*:not(h3),.dd-row.off .dd-price{opacity:.72}
+.dd-main{padding-block:36px}.dd-main h3{font-size:clamp(30px,3.6vw,44px);line-height:1.05;letter-spacing:-.03em}
+.dd-row:not(.dd-main) h3{font-size:24px;letter-spacing:-.02em}
+.dd-main .prom{font-size:20px}
+.dd-body .mw{margin-top:18px;max-width:520px}
+.dd-price{margin:0;text-align:right;display:flex;flex-direction:column;gap:6px;align-items:flex-end;color:var(--muted);font-size:14.5px}
+.dd-price strong{font-size:30px;line-height:1;color:var(--ink);font-weight:500}.dd-main .dd-price strong{font-size:44px}
+.dd-pick{position:relative;display:flex;width:44px;height:44px;cursor:pointer}
+.dd-pick input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;width:100%;height:100%}
+.dd-pick .box{width:28px;height:28px;margin:8px;border:2px solid var(--ink-2);border-radius:6px;background:var(--paper);display:grid;place-items:center;transition:background .12s,border-color .12s}
+.dd-pick input:checked+.box{background:var(--accent);border-color:var(--accent)}
+.dd-pick input:checked+.box::after{content:"";width:8px;height:14px;border:solid var(--accent-ink);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.dd-pick input:focus-visible+.box{outline:2px solid var(--accent);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.dd-foot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;align-items:center;padding:24px 28px 28px}
+.dd-total{margin:0;grid-column:1;display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;color:var(--ink-2)}
+.dd-total strong{font-size:clamp(34px,4vw,48px);font-weight:500;color:var(--ink);line-height:1}
+.dd-note{grid-column:1;margin:0;color:var(--muted);font-size:14.5px}.dd-foot .key{grid-column:2;grid-row:1/span 2}
+@media(max-width:760px){.dd-row{grid-template-columns:44px minmax(0,1fr);padding:22px 16px}.dd-price{grid-column:2;align-items:flex-start;text-align:left}
+.dd-head{padding:14px 16px}.dd-foot{grid-template-columns:minmax(0,1fr);padding:20px 16px 24px}.dd-foot .key{grid-column:1;grid-row:auto}}
+
+.offres{--ink:oklch(25% .02 55);--ink-2:oklch(30% .02 55);--muted:oklch(38% .02 55);--line:oklch(25% .02 55/.4);--accent:oklch(58% .15 42);--accent-text:oklch(47% .14 42);--accent-ink:oklch(99% .008 85);--shadow:0 1px 2px oklch(25% .02 55/.08),0 22px 40px -26px oklch(25% .02 55/.35)}
+.offres .steps-d li::before{color:var(--accent-text)}
+.dd-when{margin:10px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14.5px;color:var(--ink-2)}
+.dd-when span{padding:3px 10px;border-radius:999px;background:oklch(93% .05 60);color:var(--accent-text);font-weight:600;font-size:13px;letter-spacing:.01em}
+.dd-when b{font-weight:500;font-family:inherit}
+.dd-row.off .dd-body>*:not(h3),.dd-row.off .dd-price{opacity:.9}
+.offres .pour{font-size:15.5px}.dd-price{font-size:15px}.dd-head p{font-size:15.5px}.dd-note{font-size:15px}
+.offres .sub{color:var(--ink-2)}
+</style>
 </head>
 <body>
 
@@ -531,73 +579,46 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
     <h2>Trois outils, dans votre Gmail.</h2>
     <p class="sub">Chacun fait une tâche à votre place. Vous pouvez en prendre un seul ou les trois.</p>
 
-    <div class="cards">
-    <article class="offre" id="devis">
-      <div class="fig" aria-hidden="true"><div class="mini">
+    <div class="dd" id="doc">
+<div class="dd-head"><p>Votre devis</p><p>Cochez ce qu'il vous faut&nbsp;: un seul outil, ou les trois.</p></div>
+<article class="dd-row dd-main" id="devis">
+  <label class="dd-pick"><input type="checkbox" data-p="190" checked><span class="box" aria-hidden="true"></span><span class="sr">Ajouter Devis sans oubli au devis</span></label>
+  <div class="dd-body"><h3>Devis sans oubli</h3><p class="dd-when"><span>Quand ça agit</span><b class="nm">Relance à J+3, puis à J+7</b></p><p class="prom">Chaque devis noté «&nbsp;envoyé&nbsp;» est relancé, tant que le client n'a pas répondu par e-mail.</p><div class="mw" aria-hidden="true"><div class="mini">
   <div class="mini-bar"><span>Relance J+3</span><em class="chip chip-hot">Envoyée 07:30</em></div>
   <div class="mini-body"><p class="mini-meta">À : Claire Rousseau</p>
   <p><b>Votre devis du 05/12</b></p>
   <p>Bonjour Claire, je reviens vers vous au sujet de ce devis. Avez-vous pu le consulter&nbsp;?</p></div>
-</div></div>
-      <div class="offre-tete">
-        <h3>Devis sans oubli</h3>
-        <p class="offre-promesse">Chaque devis noté «&nbsp;envoyé&nbsp;» est relancé, tant que le client n'a pas répondu par e-mail.</p>
-        <p class="offre-prix"><strong>190&nbsp;€</strong> <span>une fois, suivi facultatif à 9&nbsp;€ par mois</span></p>
-      </div>
-      <div class="offre-corps">
-        <p>Pour celui qui envoie des devis le soir et n'a pas le temps de rappeler chacun.</p>
-        <details class="steps-d"><summary>Comment ça marche</summary><ol>
+</div></div><p class="pour">Pour celui qui envoie des devis le soir et n'a pas le temps de rappeler chacun.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
           <li>Une demande par le formulaire s'inscrit seule dans un tableau Google Sheets. Reçue par e-mail, il suffit de lui mettre un libellé Gmail, à la main ou par un filtre.</li>
           <li>Le client reçoit un accusé de réception. Votre devis parti, vous le notez «&nbsp;envoyé&nbsp;» dans le tableau&nbsp;: sans réponse, le client est relancé après 3 jours, puis après 7 jours.</li>
           <li>S'il répond par e-mail depuis la même adresse, les relances s'arrêtent&nbsp;; s'il appelle, vous changez le statut. Le matin vers 07:30, un résumé vous dit qui a répondu.</li>
-        </ol></details>
-      </div>
-    </article>
-
-    <article class="offre" id="factures">
-      <div class="fig" aria-hidden="true"><div class="mini">
-  <div class="mini-bar"><span>Factures de décembre</span><em class="chip chip-ok">Envoyé le 3</em></div>
-  <div class="mini-body"><p class="mini-meta">À : votre comptable</p>
-  <p>Bonjour, voici les 6 factures du mois, avec le tableau récapitulatif.</p>
-  <p class="files"><span class="file">facture-edf.pdf</span><span class="file">point-p.pdf</span><span class="file">+ 4</span></p></div>
-</div></div>
-      <div class="offre-tete">
-        <h3>Factures → compta</h3>
-        <p class="offre-promesse">Vos factures fournisseurs partent chez votre comptable, déjà rangées.</p>
-        <p class="offre-prix"><strong>150&nbsp;€</strong> <span>une fois</span></p>
-      </div>
-      <div class="offre-corps">
-        <p>Pour celui qui ressort ses factures en fin de mois, ou que son comptable relance.</p>
-        <details class="steps-d"><summary>Comment ça marche</summary><ol>
+        </ol></details></div>
+  <p class="dd-price"><strong class="nm">190&nbsp;€</strong><span>une fois, suivi facultatif à 9&nbsp;€ par mois</span></p>
+</article><article class="dd-row" id="factures">
+  <label class="dd-pick"><input type="checkbox" data-p="150"><span class="box" aria-hidden="true"></span><span class="sr">Ajouter Factures → compta au devis</span></label>
+  <div class="dd-body"><h3>Factures → compta</h3><p class="dd-when"><span>Quand ça agit</span><b class="nm">Le 3 de chaque mois</b></p><p class="prom">Vos factures fournisseurs partent chez votre comptable, déjà rangées.</p><p class="pour">Pour celui qui ressort ses factures en fin de mois, ou que son comptable relance.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
           <li>Les factures PDF portant un libellé Gmail (posé à la main ou par un filtre) sont reprises dans un tableau. Les montants, vous les saisissez, ou une IA de Google les lit&nbsp;: en option, avec votre clé Gemini payante.</li>
           <li>Elle est classée dans votre Drive, mois par mois. Un doublon ou une anomalie est signalé.</li>
           <li>Le 3 du mois, votre comptable reçoit les factures du mois précédent, avec un tableau récapitulatif. Sans lecture par IA, vérifiez les dates et saisissez les montants avant.</li>
-        </ol></details>
-      </div>
-    </article>
-
-    <article class="offre" id="avis">
-      <div class="fig" aria-hidden="true"><div class="mini">
-  <div class="mini-bar"><span>Votre avis nous aiderait</span><em class="chip chip-ok">Chantier payé</em></div>
-  <div class="mini-body"><p class="mini-meta">À : Julie Bernard</p>
-  <p>Bonjour Julie, merci pour votre confiance. Un avis sur Google nous aiderait beaucoup&nbsp;:</p>
-  <p class="stars-row"><span>★★★★★</span><span class="file">Laisser un avis</span></p></div>
-</div></div>
-      <div class="offre-tete">
-        <h3>Avis après chantier</h3>
-        <p class="offre-promesse">Une demande d'avis part au client le jour ouvré qui suit le chantier terminé et payé.</p>
-        <p class="offre-prix"><strong>120&nbsp;€</strong> <span>une fois</span></p>
-      </div>
-      <div class="offre-corps">
-        <p>Pour celui qui sait que les avis Google amènent des clients, mais oublie de les demander.</p>
-        <details class="steps-d"><summary>Comment ça marche</summary><ol>
+        </ol></details></div>
+  <p class="dd-price"><strong class="nm">150&nbsp;€</strong><span>une fois</span></p>
+</article><article class="dd-row" id="avis">
+  <label class="dd-pick"><input type="checkbox" data-p="120"><span class="box" aria-hidden="true"></span><span class="sr">Ajouter Avis après chantier au devis</span></label>
+  <div class="dd-body"><h3>Avis après chantier</h3><p class="dd-when"><span>Quand ça agit</span><b class="nm">Le jour ouvré après un chantier payé</b></p><p class="prom">Une demande d'avis part au client le jour ouvré qui suit le chantier terminé et payé.</p><p class="pour">Pour celui qui sait que les avis Google amènent des clients, mais oublie de les demander.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
           <li>Vous indiquez dans votre tableau qu'un chantier est terminé et payé.</li>
           <li>Le client reçoit, de votre adresse, un message court avec le lien direct vers votre fiche Google.</li>
           <li>Le message part à chaque client dont le chantier est terminé et payé, au bon moment, sans y repenser. L'avis reste libre : aucun tri.</li>
-        </ol></details>
-      </div>
-    </article>
-    </div>
+        </ol></details></div>
+  <p class="dd-price"><strong class="nm">120&nbsp;€</strong><span>une fois</span></p>
+</article>
+<div class="dd-foot"><p class="dd-total"><span>Total, net, payé une fois</span><strong class="nm" id="tot">190&nbsp;€</strong></p>
+<p class="dd-note" id="note">Suivi facultatif de «&nbsp;Devis sans oubli&nbsp;»&nbsp;: 9&nbsp;€ par mois. TVA non applicable, art. 293 B du CGI.</p>
+<a class="key key--main" href="#contact">Demander ce devis</a></div>
+</div>
+<script>(function(){var d=document.getElementById('doc'),b=d.querySelectorAll('input[type=checkbox]'),t=document.getElementById('tot'),n=document.getElementById('note');
+function u(){var s=0,c=0,dv=false;b.forEach(function(x){if(x.checked){s+=+x.dataset.p;c++;if(x.closest('#devis'))dv=true}x.closest('.dd-row').classList.toggle('off',!x.checked)});
+t.innerHTML=c?s+'&nbsp;€':'0&nbsp;€';n.style.visibility='visible';n.innerHTML=(dv?'Suivi facultatif de «&nbsp;Devis sans oubli&nbsp;»&nbsp;: 9&nbsp;€ par mois. ':'')+'TVA non applicable, art. 293 B du CGI.'}
+b.forEach(function(x){x.addEventListener('change',u)});u()})();</script>
     <p class="fine">Les trois outils tournent dans votre compte Google et s'installent ensemble ou séparément. Prix nets, payés une fois. <a href="#demo">Voir la démo ↓</a></p>
   </div>
 </section>
