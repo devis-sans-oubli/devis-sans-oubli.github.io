@@ -514,6 +514,13 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 
 [data-theme="ardoise"]{--bar-bg:oklch(27.5% .013 250)}
 
+/* раунд 5 */
+.hero{padding-bottom:72px!important}
+.stage .replay{display:block;margin-left:auto!important}
+.guar{max-width:46em;margin:18px 0 6px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--paper-2);font-size:17px;line-height:1.55;color:var(--ink)}
+.terms{font-size:14px;color:var(--ink-2)}
+.pilot .alt{font-size:15px;color:var(--ink-2);margin-top:10px}
+
 /* раунд 4 критиков 17.12 */
 .replay{min-height:32px!important;margin:6px 0 0!important;font-size:13px}
 .offres{padding-bottom:calc(var(--space-section) + 40px)!important}
@@ -666,11 +673,11 @@ details p{color:var(--ink-2);font-size:17px}
     <div class="pilot">
       <div>
         <h3>Deux entreprises pilotes en janvier&nbsp;: 90&nbsp;€ au lieu de 190&nbsp;€</h3>
-        <p>Vous testez « Devis sans oubli » avant tout le monde, à moitié prix. En échange, après un mois, un appel de 20&nbsp;minutes et quelques lignes écrites pour dire ce qui marche et ce qui manque. Offre limitée à deux entreprises.</p>
+        <p>Vous testez « Devis sans oubli » avant tout le monde, à moitié prix. En échange, après un mois, un appel de 20&nbsp;minutes et quelques lignes écrites pour dire ce qui marche et ce qui manque. Offre limitée à deux entreprises.</p><p class="alt">Tarif normal (190&nbsp;€)&nbsp;? Utilisez «&nbsp;Demander ce devis&nbsp;» ci-dessous.</p>
       </div>
       <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
     </div>
-    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées, sans engagement.</p><p class="terms"><b>Garantie 14&nbsp;jours&nbsp;:</b> pendant 14&nbsp;jours après l'installation, nous corrigeons gratuitement tout ce qui ne fonctionne pas comme décrit. Remboursement intégral si nous ne parvenons pas à installer les outils prévus.<br>Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027, facture émise après l'installation.</p>
+    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées, sans engagement.</p><p class="guar"><b>Garantie 14&nbsp;jours&nbsp;:</b> pendant 14&nbsp;jours après l'installation, nous corrigeons gratuitement tout ce qui ne fonctionne pas comme décrit. Remboursement intégral si nous ne parvenons pas à installer les outils prévus.</p><p class="terms">Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027, facture émise après l'installation.</p>
   </div>
 </section>
 
@@ -693,11 +700,11 @@ details p{color:var(--ink-2);font-size:17px}
           <li>Le client reçoit un accusé de réception. Votre devis parti, vous le notez «&nbsp;envoyé&nbsp;» dans le tableau&nbsp;: sans réponse, le client est relancé après 3 jours, puis après 7 jours.</li>
           <li>S'il répond par e-mail depuis la même adresse, les relances s'arrêtent&nbsp;; s'il appelle, vous changez le statut. Le matin vers 07:30, un résumé vous dit qui a répondu.</li>
         </ol></details></div>
-  <p class="dd-price"><strong class="nm">190&nbsp;€</strong><span>une fois. Suivi facultatif&nbsp;: 9&nbsp;€ par mois (modifications de textes, aide en cas de panne)</span></p>
+  <p class="dd-price"><strong class="nm">190&nbsp;€</strong><span>une fois. Suivi facultatif&nbsp;: 9&nbsp;€/mois (retouches, aide en cas de panne)</span></p>
 </article><article class="dd-row" id="factures">
   <label class="dd-pick"><input type="checkbox" data-p="150"><span class="box" aria-hidden="true"></span><span class="sr">Ajouter Factures → compta au devis</span></label>
   <div class="dd-body"><h3>Factures → compta</h3><p class="prom">Vos factures fournisseurs partent chez votre comptable, déjà rangées.</p><p class="pour">Pour celui qui ressort ses factures en fin de mois, ou que son comptable relance.</p><details class="steps-d"><summary>Comment ça marche</summary><ol>
-          <li>Les factures PDF portant un libellé Gmail (posé à la main ou par un filtre) sont reprises dans un tableau. Les montants, vous les saisissez, ou une IA de Google les lit&nbsp;: en option, avec votre clé Gemini payante.</li>
+          <li>Les factures PDF portant un libellé Gmail (posé à la main ou par un filtre) sont reprises dans un tableau. Les montants, vous les saisissez, ou, en option, un service d'IA de Google les lit à votre place, sur votre propre compte payant.</li>
           <li>Elle est classée dans votre Drive, mois par mois. Un doublon ou une anomalie est signalé.</li>
           <li>Le 3 du mois, votre comptable reçoit les factures du mois précédent, avec un tableau récapitulatif. Sans lecture par IA, vérifiez les dates et saisissez les montants avant.</li>
         </ol></details></div>
