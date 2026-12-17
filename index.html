@@ -361,6 +361,7 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
 @media (max-width: 960px) { .how-row { grid-template-columns: minmax(0, 1fr); gap: 8px; } }
 @media (max-width: 720px) {
   .nav nav a:not(.key), .nav nav a[href="#contact"] { display: none; }
+  .n-g { display: none; }
   .nav .wrap { flex-wrap: nowrap; }
   .nav nav { width: auto; padding: 0; flex: none; }
   .nav .wrap { gap: 10px; }
@@ -461,6 +462,7 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 @media (min-width: 961px) { .cards .offre-corps > p { min-height: 4.7em; } }
 
 .after-click a,aside a,dd a,.cartouche span a{display:inline-flex;align-items:center;min-height:44px}
+.who-acces{display:inline-flex;align-items:center;min-height:44px}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Devis sans oubli","provider":{"@type":"Organization","name":"Devis sans oubli"},"areaServed":"Île-de-France","serviceType":"Automatisation Gmail pour artisans du bâtiment","offers":{"@type":"Offer","price":"190","priceCurrency":"EUR"}}</script><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Devis sans oubli"><meta name="twitter:title" content="Devis sans oubli"><noscript><style>.dd-bar,.replay,#pause{display:none!important}</style></noscript><meta property="og:image:alt" content="Devis sans oubli : relances de devis automatiques dans Gmail"><meta name="twitter:image" content="https://devis-sans-oubli.github.io/img/og-dso.png"><style>
 .offres .wrap{max-width:1080px}
@@ -636,7 +638,7 @@ details p{color:var(--ink-2);font-size:17px}
       <a href="#offres">Outils</a>
       <a href="#demo">Démo</a>
       <a href="#questions">Questions</a>
-      <a href="#acces">Accès Google</a>
+      <a href="#acces" class="n-acces">Accès<span class="n-g"> Google</span></a>
       <a class="key tel" href="tel:+33762232025">Appeler</a>
       <a class="key" href="#contact">Contact</a>
       <button class="key mode" id="mode" type="button" aria-label="Passer en thème clair" title="Thème clair ou sombre">
@@ -657,7 +659,7 @@ details p{color:var(--ink-2);font-size:17px}
         <a class="key key--main" href="#demo">Voir la démo, 40 s</a>
         <a class="key" href="#offres">Voir les prix</a>
       </div>
-      <p class="who">Pour électriciens, plombiers, chauffagistes et entreprises de rénovation en Île-de-France. <b>Fonctionne avec Gmail uniquement</b> pour l'instant&nbsp;; d'autres messageries (Outlook, Orange) sont à l'étude. Adresse professionnelle gérée par Google (Workspace)&nbsp;? Dites-le dans le formulaire, je vérifie avant d'installer. Installations à partir de janvier 2027.</p>
+      <p class="who">Pour électriciens, plombiers, chauffagistes et rénovateurs en Île-de-France. <b>Gmail uniquement</b> pour l'instant (adresse pro gérée par Google&nbsp;? Précisez-le dans le formulaire). Dès janvier 2027. <a class="who-acces" href="#acces">Accès demandé à Google&nbsp;↓</a></p>
     </div>
     <div class="stage">
       <div class="sheet">
