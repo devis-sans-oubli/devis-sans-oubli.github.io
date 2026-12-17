@@ -514,6 +514,13 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 
 [data-theme="ardoise"]{--bar-bg:oklch(27.5% .013 250)}
 
+/* раунд 7 */
+.dd-main h3,.dd-row:not(.dd-main) h3{font-size:28px!important;letter-spacing:-.02em!important;line-height:1.1}
+.dd-main .dd-price strong,.dd-price strong{font-size:34px!important}
+.cartouche{border-left:0!important}
+.cartouche>div:first-child{padding-left:0!important}
+@media(max-width:560px){.facts-band li{padding-left:0}.facts-band ul{padding-left:0;margin-left:0}}
+
 /* раунд 6 */
 .guar,.terms{max-width:none!important}
 .pilot .alt{font-size:16px!important;color:var(--ink)!important;font-weight:600}
@@ -521,7 +528,7 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 [data-theme="ardoise"] .pilot{box-shadow:inset 0 0 0 1px var(--accent)!important;background:var(--paper-3)!important}
 
 /* раунд 5 */
-.hero{padding-bottom:72px!important}
+@media(min-width:961px){.hero{padding-bottom:72px!important}}
 .stage .replay{display:block;margin-left:auto!important}
 .guar{max-width:46em;margin:18px 0 6px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--paper-2);font-size:17px;line-height:1.55;color:var(--ink)}
 .terms{font-size:14px;color:var(--ink-2)}
@@ -674,12 +681,12 @@ details p{color:var(--ink-2);font-size:17px}
     <ol class="how how-row">
       <li><span class="big">10<small>min</small></span><span><b>Un appel.</b> Vous nous dites comment vous gérez vos devis, nous vous montrons l'outil.</span></li>
       <li><span class="big">15<small>min</small></span><span><b>Installation.</b> Dans votre compte Google, guidée en visio ou sur place, avec vos textes et votre signature.</span></li>
-      <li><span class="big">2<small>semaines</small></span><span><b>Rodage</b> pour ajuster les textes et les délais.</span></li>
+      <li><span class="big">2<small>semaines</small></span><span><b>Réglages.</b> Nous ajustons les textes et les délais.</span></li>
     </ol>
     <div class="pilot">
       <div>
         <h3>Deux entreprises pilotes en janvier&nbsp;: 90&nbsp;€ au lieu de 190&nbsp;€</h3>
-        <p>Vous testez « Devis sans oubli » avant tout le monde, pour presque moitié moins. En échange, après un mois, un appel de 20&nbsp;minutes et quelques lignes écrites pour dire ce qui marche et ce qui manque. Offre limitée à deux entreprises.</p><p class="alt">Pas de pilote&nbsp;? Le tarif normal est de 190&nbsp;€&nbsp;: choisissez vos outils plus bas.</p>
+        <p>Vous testez « Devis sans oubli » avant tout le monde, pour presque moitié moins. En échange, après un mois, un appel de 20&nbsp;minutes et quelques lignes écrites pour dire ce qui marche et ce qui manque. Offre limitée à deux entreprises, pour l'outil «&nbsp;Devis sans oubli&nbsp;» seul&nbsp;; les deux autres outils restent au tarif normal.</p><p class="alt">Pas de pilote&nbsp;? Le tarif normal est de 190&nbsp;€ pour «&nbsp;Devis sans oubli&nbsp;»&nbsp;: choisissez vos outils dans le tableau ci-dessous.</p>
       </div>
       <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
     </div>
@@ -757,10 +764,10 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
     <div class="faq-list">
       <details><summary>Et si ça ne me convient pas&nbsp;?</summary><p>Pendant 14&nbsp;jours après l'installation, nous corrigeons gratuitement tout ce qui ne fonctionne pas comme décrit. Si nous ne parvenons pas à installer les outils prévus, vous ne payez rien.</p></details>
       <details><summary>Faut-il changer de logiciel&nbsp;?</summary><p>Non, si vous utilisez déjà Gmail : les outils fonctionnent dans Gmail, Google Sheets et Google Drive. Pour l'instant, ils ne fonctionnent pas avec une autre messagerie.</p></details>
-      <details open><summary>Où sont stockées mes données&nbsp;?</summary><p>L'outil tourne dans votre compte Google&nbsp;: nous n'en gardons aucune copie, ni de vos e-mails ni de vos devis. Pour vous aider à l'installer, nous vous demandons un accès temporaire à votre tableau Google Sheets (le fichier qui contient le programme et, selon votre organisation, la liste de vos demandes clients)&nbsp;: nous n'y accédons que pour l'installation ou l'aide, avec votre accord, et l'accès est retiré ensuite. Nous ne lisons pas vos e-mails. <a href="confidentialite.html">Détail sur la confidentialité</a>.</p></details>
+      <details open><summary>Où sont stockées mes données&nbsp;?</summary><p>L'outil tourne dans votre compte Google&nbsp;: nous n'en gardons aucune copie, ni de vos e-mails ni de vos devis. Pour vous aider à l'installer, nous vous demandons un accès temporaire à votre tableau Google Sheets (le tableur qui contient le programme et, selon votre organisation, la liste de vos demandes clients)&nbsp;: nous n'y accédons que pour l'installation ou l'aide, avec votre accord, et l'accès est retiré ensuite. Nous ne lisons pas vos e-mails. <a href="confidentialite.html">Détail sur la confidentialité</a>.</p></details>
       <details><summary>Les messages partent-ils à mon nom&nbsp;?</summary><p>Oui, depuis votre adresse, avec vos textes et votre signature.</p></details>
       <details><summary>Que couvre le suivi facultatif&nbsp;?</summary><p>Les modifications de textes et de délais, et l'aide si quelque chose ne marche plus. Il est facultatif et sans engagement : sans lui, l'outil continue de tourner dans votre compte.</p></details>
-      <details open><summary>Mes e-mails sont-ils lus par une intelligence artificielle&nbsp;?</summary><p>Pour « Devis sans oubli », non : aucun contenu de vos e-mails n'est envoyé à un service d'IA. L'outil enregistre la demande et envoie l'accusé de réception et les relances prévues, avec vos textes. Pour «&nbsp;Factures → compta&nbsp;», seulement si vous activez la lecture des montants&nbsp;: les PDF sont alors envoyés au service payant Gemini de Google, avec votre clé.</p></details>
+      <details open><summary>Mes e-mails sont-ils lus par une intelligence artificielle&nbsp;?</summary><p>Pour « Devis sans oubli », non : aucun contenu de vos e-mails n'est envoyé à un service d'IA. L'outil enregistre la demande et envoie l'accusé de réception et les relances prévues, avec vos textes. Pour «&nbsp;Factures → compta&nbsp;», seulement si vous activez la lecture automatique des montants&nbsp;: les PDF de factures sont alors lus par un service d'intelligence artificielle de Google, sur votre propre compte. Vous pouvez laisser cette option désactivée.</p></details>
       <details open><summary>Dois-je avoir un compte Google&nbsp;?</summary><p>Oui, un compte Gmail (gratuit) ou Google Workspace, car les outils s'installent dans Gmail, Google Sheets et Google Drive. Si vous n'en avez pas, nous en créons un ensemble pendant l'appel. Pour l'instant, seul Gmail est pris en charge&nbsp;; nous travaillons sur d'autres messageries (Outlook, Orange).</p></details>
       <details><summary>Quand pouvez-vous intervenir&nbsp;?</summary><p>À partir de janvier 2027, en visio ou chez vous si vous préférez, sans arrêter vos chantiers.</p></details>
     </div>
@@ -772,7 +779,7 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
     <div>
       <h2>Parlons de vos devis.</h2>
       <p class="sub">Nous concevons ces outils et nous les installons nous-mêmes, en Seine-et-Marne. Réponse sous 48&nbsp;h ouvrées.</p>
-      <p class="formlink"><a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Faire une demande</a></p>
+      <p class="formlink"><a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander l'installation</a></p>
     </div>
     <div>
       <dl class="facts">
