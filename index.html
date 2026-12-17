@@ -639,10 +639,12 @@ details p{color:var(--ink-2);font-size:17px}
   <div class="wrap">
     <a class="word" href="#"><svg viewBox="0 0 512 512" aria-hidden="true"><rect class="tile" width="512" height="512" rx="110" fill="#c9764f"/><g fill="#f1ece3"><path transform="translate(47.1 324.1) scale(0.25850 -0.25850)" d="M110 747Q188 747 280.5 715.0Q373 683 452.5 631.0Q532 579 585.5 506.0Q639 433 639 358Q639 302 548.5 218.5Q458 135 339.0 74.0Q220 13 144 13Q127 13 89.5 57.5Q52 102 52 123Q52 164 106.5 351.5Q161 539 174 609Q138 633 114.0 666.5Q90 700 90.0 723.5Q90 747 110 747ZM495 386Q495 418 436.0 470.5Q377 523 299 558Q293 483 214 237Q210 224 201.5 194.5Q193 165 189 155Q287 188 391.0 266.5Q495 345 495 386Z"/><path transform="translate(219.3 324.1) scale(0.25850 -0.25850)" d="M344 527Q382 527 419.0 482.0Q456 437 456 401Q456 377 435 377Q423 377 400.0 386.5Q377 396 353.5 396.0Q330 396 284.5 380.0Q239 364 239 338Q239 328 266.0 309.0Q293 290 325.0 270.0Q357 250 384.0 214.5Q411 179 411.0 137.5Q411 96 350.5 54.0Q290 12 208.5 12.0Q127 12 69.0 49.0Q11 86 11.0 125.0Q11 164 43 164Q56 164 74 154Q124 125 198.5 125.0Q273 125 273.0 145.0Q273 165 244.5 189.5Q216 214 182.5 235.0Q149 256 120.5 286.5Q92 317 92 346Q92 400 190.0 463.5Q288 527 344 527Z"/><path transform="translate(340.0 324.1) scale(0.25850 -0.25850)" d="M282 436Q239 411 196.5 331.0Q154 251 154.0 190.5Q154 130 166 114Q220 138 260.0 211.0Q300 284 300.0 348.0Q300 412 282 436ZM155 12Q100 12 60.0 61.0Q20 110 20 180Q20 305 97.5 417.0Q175 529 251.0 529.0Q327 529 379.0 475.5Q431 422 431.0 346.5Q431 271 395.0 193.0Q359 115 294.0 63.5Q229 12 155 12Z"/></g><path d="M84 388C190 408 330 408 410 388" stroke="#f1ece3" stroke-width="20" fill="none" stroke-linecap="round"/><circle cx="440" cy="388" r="22" fill="#f1ece3"/></svg>Devis Sans Oubli</a>
     <nav aria-label="Navigation principale">
-      <a href="#offres">Outils</a>
       <a href="#demo">Démo</a>
-      <a href="#questions">Questions</a>
+      <a href="#offres">Outils</a>
+      <a href="#prix">Prix</a>
+      <a href="#tarifs">Pilote</a>
       <a href="#acces" class="n-acces">Accès<span class="n-g"> Google</span></a>
+      <a href="#questions">Questions</a>
       <a class="key tel" href="tel:+33762232025">Appeler</a>
       <a class="key" href="#contact">Contact</a>
       <button class="key mode" id="mode" type="button" aria-label="Passer en thème clair" title="Thème clair ou sombre">
@@ -661,20 +663,20 @@ details p{color:var(--ink-2);font-size:17px}
       <p class="lead">Accusé de réception, relances après 3 et 7 jours, résumé le matin, dans votre Gmail. Vous notez seulement «&nbsp;envoyé&nbsp;» dans le tableau. Rien à installer sur votre ordinateur. <b>À partir de 99&nbsp;€ + 14&nbsp;€ par mois</b>, <b class="noeng">sans engagement</b>.</p>
       <div class="actions">
         <a class="key key--main" href="#demo">Voir la démo, 40 s</a>
-        <a class="key" href="#offres">Voir les prix</a>
+        <a class="key" href="#prix">Voir les prix</a>
       </div>
       <p class="who">Pour électriciens, plombiers, chauffagistes et rénovateurs en Île-de-France. <b>Gmail uniquement</b> pour l'instant (adresse pro gérée par Google&nbsp;? Précisez-le dans le formulaire). Dès janvier 2027. <a class="who-acces" href="#acces">Accès demandé à Google&nbsp;↓</a></p>
     </div>
     <div class="stage">
       <div class="sheet">
-        <div class="sheet-head"><b>Suivi des devis</b><span>Google Sheets, compte de démonstration</span></div>
+        <div class="sheet-head"><b>Suivi des devis</b><span>Exemple · compte de démonstration</span></div>
         <table>
           <thead><tr><th>Client</th><th class="col-trav">Travaux</th><th>Envoyé le</th><th>Statut</th></tr></thead>
           <tbody>
-            <tr><td>Julie Bernard</td><td class="col-trav">Mise aux normes</td><td class="num">08/12</td><td><span class="st st-idle">Accusé envoyé</span></td></tr>
-            <tr class="now"><td>Claire Rousseau</td><td class="col-trav">Rénovation</td><td class="num">05/12</td><td><span class="st st-hot">Relance à 3 jours</span></td></tr>
-            <tr><td>Thomas Lefèvre</td><td class="col-trav">Installation</td><td class="num">01/12</td><td><span class="st st-wait">Relance à 7 jours</span></td></tr>
-            <tr><td>Nadia Haddad</td><td class="col-trav">Dépannage</td><td class="num">27/11</td><td><span class="st st-ok">Signé</span></td></tr>
+            <tr><td>Julie Bernard</td><td class="col-trav">Mise aux normes</td><td class="num">08/01</td><td><span class="st st-idle">Accusé envoyé</span></td></tr>
+            <tr class="now"><td>Claire Rousseau</td><td class="col-trav">Rénovation</td><td class="num">05/01</td><td><span class="st st-hot">Relance à 3 jours</span></td></tr>
+            <tr><td>Thomas Lefèvre</td><td class="col-trav">Installation</td><td class="num">01/01</td><td><span class="st st-wait">Relance à 7 jours</span></td></tr>
+            <tr><td>Nadia Haddad</td><td class="col-trav">Dépannage</td><td class="num">27/12</td><td><span class="st st-ok">Signé</span></td></tr>
           </tbody>
         </table>
       </div>
@@ -682,7 +684,7 @@ details p{color:var(--ink-2);font-size:17px}
         <div class="mail-head"><span>Relance envoyée</span><span class="num">07:30</span></div>
         <div class="mail-body">
           <p class="to">à Claire Rousseau</p>
-          <p>Bonjour Claire, je reviens vers vous au sujet du devis du 05/12. Avez-vous pu le consulter&nbsp;?</p>
+          <p>Bonjour Claire, je reviens vers vous au sujet du devis du 05/01. Avez-vous pu le consulter&nbsp;?</p>
         </div>
       </div>
       <button class="replay" id="pause" type="button">Mettre l'animation en pause</button>
@@ -740,7 +742,13 @@ details p{color:var(--ink-2);font-size:17px}
           <li>Le message part à chaque client dont le chantier est terminé et payé, au bon moment, sans y repenser. L'avis reste libre : aucun tri.</li>
         </ol></details></article>
     </div>
-    <form class="plans" id="plans" onsubmit="return false">
+    </div>
+</section>
+<section class="offres prix" id="prix">
+  <div class="wrap">
+    <h2>Prix</h2>
+    <p class="sub">Une installation une fois, puis un abonnement mensuel. Commencez par la formule de base&nbsp;; ajoutez un outil plus tard si besoin.</p>
+    <form class="plans" id="plans" autocomplete="off" onsubmit="return false">
       <h3 class="plans-h">Choisissez votre formule</h3>
       <label class="plan"><input type="radio" name="plan" value="0" checked><span class="pn">Relances de devis seules</span><span class="pp"><b>99&nbsp;€</b> d'installation + <b>14&nbsp;€</b>/mois</span></label>
       <label class="plan"><input type="radio" name="plan" value="1"><span class="pn">Relances de devis + 1 outil</span><span class="pp"><b>119&nbsp;€</b> d'installation + <b>19&nbsp;€</b>/mois</span></label>
@@ -750,7 +758,7 @@ details p{color:var(--ink-2);font-size:17px}
       <label class="plan"><input type="radio" name="plan" value="2"><span class="pn">Relances de devis + les 2 outils</span><span class="pp"><b>129&nbsp;€</b> d'installation + <b>24&nbsp;€</b>/mois</span></label>
       <noscript><p class="plan-tot">Premier paiement&nbsp;: 113&nbsp;€, 138&nbsp;€ ou 153&nbsp;€ selon la formule.</p><style>.plan-tot[data-js]{display:none}</style></noscript>
       <p class="plan-tot" data-js>Premier paiement&nbsp;: <strong id="tot">113&nbsp;€</strong> <span id="totd">(99&nbsp;€ d'installation + 14&nbsp;€ du premier mois)</span></p>
-      <p class="dd-note">Sans engagement&nbsp;: vous arrêtez à la fin du mois payé. Prix nets, TVA non applicable, art. 293 B du CGI.</p>
+      <p class="dd-note"><b>Sans engagement</b>&nbsp;: vous arrêtez à la fin du mois payé. Prix nets (TVA non applicable).</p>
       <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander l'installation</a>
     </form>
   </div>
@@ -760,7 +768,7 @@ function u(){var k=+f.plan.value,i=P[k];document.getElementById('pick2').disable
 document.getElementById('tot').textContent=(i[0]+i[1])+'\u00a0€';
 document.getElementById('totd').textContent='('+i[0]+'\u00a0€ d\'installation + '+i[1]+'\u00a0€ du premier mois)';
 f.dispatchEvent(new Event('plan-change',{bubbles:true}))}
-f.addEventListener('change',u);u()})();</script>
+f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',function(){f.reset();u()})})();</script>
 <section id="tarifs" class="tarifs-band">
   <div class="wrap">
     <h2>Comment ça se passe</h2>
@@ -771,12 +779,12 @@ f.addEventListener('change',u);u()})();</script>
     </ol>
     <div class="pilot">
       <div>
-        <h3>Deux entreprises pilotes en janvier</h3>
+        <h3>Deux entreprises pilotes en janvier 2027</h3>
         <p>Formule de base (relances de devis seules)&nbsp;: vous réglez <b>49&nbsp;€ au départ</b> (installation + premier mois). Ce n'est pas une remise&nbsp;: le prix reste <b>113&nbsp;€</b>, une partie est reportée. Après un mois d'utilisation, nous faisons un <b>appel de bilan de 20&nbsp;minutes</b>. Si vous continuez, vous réglez alors <b>64&nbsp;€ de plus</b> (au total 113&nbsp;€ pour le premier mois), puis <b>14&nbsp;€ à partir du deuxième mois</b>&nbsp;; <b>sinon, rien de plus</b>. En échange, <b>quelques lignes d'avis</b> écrites, honnêtes, bonnes ou moins bonnes&nbsp;: je ne les publie qu'avec votre accord.</p>
       </div>
       <a class="key key--main js-form" data-pilot="1" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
     </div>
-    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées, sans engagement. Vous préférez parler&nbsp;? Appelez le <a href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a>. L'accès à votre compte se retire à tout moment (<a href="#acces">ce que Google vous demande</a>).</p><p class="guar"><b>Garantie&nbsp;:</b> si je ne parviens pas à installer l'outil, je vous rembourse tout ce que vous avez réglé (installation et premier mois). Une fois l'outil installé, pendant 14&nbsp;jours je corrige gratuitement tout ce qui ne fonctionne pas comme décrit (des corrections, pas un remboursement). Sans engagement&nbsp;: vous arrêtez à la fin du mois payé, par simple e-mail.</p><p class="terms">Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027. Règlement avant l'installation (installation + premier mois), puis abonnement mensuel. Pilote&nbsp;: 49&nbsp;€ avant l'installation, puis 64&nbsp;€ seulement si vous continuez.</p>
+    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées. Vous préférez parler&nbsp;? Appelez le <a href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a>. L'accès à votre compte se retire à tout moment (<a href="#acces">ce que Google vous demande</a>).</p><p class="guar"><b>Garantie&nbsp;:</b> si je ne parviens pas à installer l'outil, je vous rembourse tout ce que vous avez réglé (installation et premier mois). Une fois l'outil installé, pendant 14&nbsp;jours je corrige gratuitement tout ce qui ne fonctionne pas comme décrit (des corrections, pas un remboursement).</p><p class="terms">Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027. Règlement avant l'installation (installation + premier mois), puis abonnement mensuel. Pilote&nbsp;: 49&nbsp;€ avant l'installation, puis 64&nbsp;€ seulement si vous continuez.</p>
   </div>
 </section>
 
@@ -820,12 +828,12 @@ f.addEventListener('change',u);u()})();</script>
   <div class="wrap">
     <div>
       <h2>Parlons de vos devis.</h2>
-      <p class="sub">Je conçois ces outils et je les installe moi-même, en Seine-et-Marne. Je travaille seul&nbsp;: c'est pourquoi je cherche deux entreprises pilotes en janvier&nbsp;: 49&nbsp;€ au départ, 64&nbsp;€ de plus si vous continuez après un mois (prix final 113&nbsp;€), en échange de votre avis. Réponse sous 48&nbsp;h ouvrées.</p>
+      <p class="sub">Moi, c'est Roman. Je conçois ces outils et je les installe moi-même dans votre compte Google, en visio ou chez vous, en Seine-et-Marne. Pas de standard, pas de sous-traitance&nbsp;: quand vous écrivez ou appelez, c'est moi qui réponds, sous 48&nbsp;h ouvrées. <a href="#tarifs">Conditions des entreprises pilotes</a>.</p>
       <p class="formlink"><a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander l'installation</a></p>
     </div>
     <div>
       <dl class="facts">
-        <div><dt>Téléphone</dt><dd><a href="tel:+33762232025">07 62 23 20 25</a></dd></div>
+        <div><dt>Téléphone</dt><dd><a href="tel:+33762232025">07 62 23 20 25</a></dd></div>
         <div><dt>E-mail</dt><dd><a href="mailto:devissansoubli@gmail.com">devissansoubli@gmail.com</a></dd></div>
         <div><dt>Zone</dt><dd>Seine-et-Marne et Île-de-France, à distance ou sur place</dd></div>
       </dl>
@@ -872,7 +880,7 @@ f.addEventListener('change',u);u()})();</script>
           liens.forEach(function (a) { a.removeAttribute('aria-current'); if (a.getAttribute('href') === '#' + e.target.id) a.setAttribute('aria-current', 'true'); });
         });
       }, { rootMargin: '-30% 0px -60% 0px' });
-      ['offres', 'demo', 'questions'].forEach(function (id) { var el = document.getElementById(id); if (el) obs.observe(el); });
+      ['demo', 'offres', 'prix', 'tarifs', 'acces', 'questions', 'contact'].forEach(function (id) { var el = document.getElementById(id); if (el) obs.observe(el); });
     }
   })();
   (function () {
@@ -946,7 +954,7 @@ f.addEventListener('change',u);u()})();</script>
       var story = [
         [600, function () { rows[0].classList.remove('off'); focus(0); status(0, 'st-hot', 'Nouvelle demande'); }],
         [1500, function () { status(0, 'st-idle', 'Accusé envoyé'); message('Accusé envoyé', '18:42', 'à Julie Bernard', 'Bonjour Julie, votre demande est bien arrivée. Je vous réponds rapidement.'); }],
-        [3600, function () { focus(1); status(1, 'st-hot', 'Relance à 3 jours'); message('Relance envoyée', '07:30', 'à Claire Rousseau', 'Bonjour Claire, je reviens vers vous au sujet du devis du 05/12. Avez-vous pu le consulter ?'); }],
+        [3600, function () { focus(1); status(1, 'st-hot', 'Relance à 3 jours'); message('Relance envoyée', '07:30', 'à Claire Rousseau', 'Bonjour Claire, je reviens vers vous au sujet du devis du 05/01. Avez-vous pu le consulter ?'); }],
         [3800, function () { focus(2); status(2, 'st-ok', 'A répondu'); message('Relances arrêtées', '11:15', 'de Thomas Lefèvre', "Bonjour, c'est d'accord pour le devis. Quand pouvez-vous commencer ?"); }],
         [4200, function () { mail.classList.add('pending'); tbody.classList.add('reset'); }],
         [550, function () {
@@ -1084,6 +1092,6 @@ f.addEventListener('plan-change',function(){var to=parseInt(t.textContent,10);if
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){prev=to;return}
 var from=prev,t0=performance.now(),D=420;cancelAnimationFrame(raf);
 (function step(n){var k=Math.min(1,(n-t0)/D),e=1-Math.pow(1-k,3);t.textContent=Math.round(from+(to-from)*e)+'\u00a0€';if(k<1)raf=requestAnimationFrame(step);else{t.classList.remove('bump');void t.offsetWidth;t.classList.add('bump')}})(t0);prev=to});})();</script>
-<style>.hero .lead .noeng{color:var(--accent);font-weight:700;white-space:nowrap}</style>
+<style>.hero::before{opacity:.5!important}[data-theme=ardoise] .hero::before{opacity:.25!important}.prix{padding:56px 0 24px}.prix .sub{max-width:56ch}.hero .lead .noeng{color:var(--accent);font-weight:700;white-space:nowrap}</style>
 </body>
 </html>
