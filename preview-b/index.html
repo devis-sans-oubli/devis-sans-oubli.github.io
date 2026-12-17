@@ -778,7 +778,7 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
       <details><summary>Les messages partent-ils à mon nom&nbsp;?</summary><p>Oui, depuis votre adresse, avec vos textes et votre signature.</p></details>
       <details><summary>Que couvre le suivi facultatif&nbsp;?</summary><p>Les modifications de textes et de délais, et l'aide si quelque chose ne marche plus. Il est facultatif et sans engagement : sans lui, l'outil continue de tourner dans votre compte.</p></details>
       <details open><summary>Mes e-mails sont-ils lus par une intelligence artificielle&nbsp;?</summary><p>Pour « Devis sans oubli », non : aucun contenu de vos e-mails n'est envoyé à un service d'IA. L'outil enregistre la demande et envoie l'accusé de réception et les relances prévues, avec vos textes. Pour «&nbsp;Factures → compta&nbsp;», seulement si vous activez la lecture automatique des montants&nbsp;: les PDF de factures sont alors lus par un service d'intelligence artificielle de Google, sur votre propre compte. Vous pouvez laisser cette option désactivée.</p></details>
-      <details open><summary>Dois-je avoir un compte Google&nbsp;?</summary><p>Oui, un compte Gmail (gratuit), car les outils s'installent dans Gmail, Google Sheets et Google Drive. Si vous n'en avez pas, nous en créons un ensemble pendant l'appel. Pour l'instant, seul Gmail est pris en charge&nbsp;; nous travaillons sur d'autres messageries (Outlook, Orange).</p></details>
+      <details open><summary>Dois-je avoir un compte Google&nbsp;?</summary><p>Oui, un compte Gmail (gratuit), car les outils s'installent dans Gmail, Google Sheets et Google Drive. Si vous n'en avez pas, nous vous aidons à en ouvrir un, gratuitement. Attention : les messages partiront alors de cette nouvelle adresse Gmail, pas de votre ancienne adresse. Pour l'instant, seul Gmail est pris en charge&nbsp;; d'autres messageries (Outlook, Orange) sont à l'étude.</p></details>
       <details open><summary>Quand pouvez-vous intervenir&nbsp;?</summary><p>À partir de janvier 2027, en visio ou chez vous si vous préférez, sans arrêter vos chantiers.</p></details>
     </div>
   </div>
@@ -973,5 +973,5 @@ addEventListener('DOMContentLoaded',function(){if('IntersectionObserver' in wind
     });
   })();
 </script>
-</body>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[aria-disabled=true]');if(a){e.preventDefault();}},true);</script></body>
 </html>
