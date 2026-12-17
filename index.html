@@ -995,7 +995,8 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
         setTimeout(function () { el.style.transitionDelay = ''; }, 600);
       });
     }, { rootMargin: '0px 0px 20% 0px' });
-    items.forEach(function (el) { if (el.getBoundingClientRect().top < innerHeight * 1.15) return; el.classList.add('rv', 'pending'); io.observe(el); });
+    var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!still) items.forEach(function (el) { if (el.getBoundingClientRect().top < innerHeight * 1.15) return; el.classList.add('rv', 'pending'); io.observe(el); });
   })();
   /* ouverture fluide des questions fréquentes (tous navigateurs) */
   (function () {
@@ -1120,7 +1121,7 @@ var from=prev,t0=performance.now(),D=420;cancelAnimationFrame(raf);
 }
 /* sélecteur d'outil : pas de saut de hauteur, le choix reste visible, grisé tant qu'il ne sert pas */
 .pick2,.pick2[disabled]{max-height:none;margin-top:0;padding-top:revert;padding-bottom:revert;visibility:visible;pointer-events:auto;overflow:visible;transition:opacity .2s ease-out}
-.pick2[disabled]{opacity:.45;pointer-events:none}
+.pick2[disabled]{opacity:.62;pointer-events:none}
 .plan-tot strong.bump{animation:none}
 .plan input::after,.pick2 input::after{transition:transform .15s ease-out}
 .dd-pick .box{transition:background .15s,border-color .15s}.dd-pick input:checked+.box{transform:none}
