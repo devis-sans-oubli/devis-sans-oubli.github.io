@@ -1156,7 +1156,7 @@ var from=prev,t0=performance.now(),D=420;cancelAnimationFrame(raf);
 .plan-tot strong{border-radius:4px}
 .after-click a{display:inline;min-height:0}
 </style>
-<script>(function(){var f=document.getElementById('plans'),t=document.getElementById('tot');if(!f||!t)return;f.addEventListener('change',function(){t.classList.remove('flash');void t.offsetWidth;t.classList.add('flash')})})();</script>
+<script>(function(){var f=document.getElementById('plans'),t=document.getElementById('tot');if(!f||!t)return;var prev=t.textContent;f.addEventListener('change',function(){if(t.textContent===prev)return;prev=t.textContent;t.classList.remove('flash');void t.offsetWidth;t.classList.add('flash')})})();</script>
 <style id="v22">
 /* 22.12 : hero, cadre de démonstration, prix */
 .nav .t-num{display:none}
@@ -1219,6 +1219,45 @@ p,li{text-wrap:pretty}
 .guar{border-left:0;background:var(--paper-3);border-radius:var(--radius-card)}
 .cf input[type=text],.cf input[type=tel],.cf select{border-color:var(--muted)}
 @media(min-width:1100px){p.after-click,p.guar,p.terms{max-width:54ch!important;margin-left:0;margin-right:auto;padding-left:0;padding-right:0}p.guar{padding:16px 24px;max-width:58ch!important}.pl-pick .dd-note,.apres p,ol li{max-width:54ch}}
+</style>
+<style id="v23">
+/* 22.12 : sous-choix intégré à la carte « + 1 outil » ; cartes outils compactes, sans zone vide */
+.plan:has(+ .pick2:not([disabled])){border:2px solid var(--accent);border-bottom:0;border-radius:var(--radius-card) var(--radius-card) 0 0;box-shadow:none}
+.pick2:not([disabled]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:-10px 0 0;padding:0 18px 16px 56px;border:2px solid var(--accent);border-top:0;border-radius:0 0 var(--radius-card) var(--radius-card);background:color-mix(in oklab,var(--accent) 6%,var(--paper-2));min-width:0;opacity:1}
+.pick2 legend{float:left;grid-column:1/-1;width:100%;margin:0;padding:12px 0 8px;border-top:1px solid var(--rule);font-size:14px;color:var(--muted)}
+.pick2 label,.pick2 label:has(input:checked){justify-content:center;min-height:44px;padding:8px 12px;border:1px solid var(--rule);border-radius:0;background:transparent;text-align:center}
+.pick2 label:first-of-type{border-radius:10px 0 0 10px}
+.pick2 label:last-of-type{border-radius:0 10px 10px 0;border-left:0}
+.pick2 label:has(input:checked){background:color-mix(in oklab,var(--accent) 18%,var(--paper-2));box-shadow:inset 0 0 0 1px var(--accent)}
+.pick2 input{position:absolute;opacity:0;width:1px;height:1px}
+.pick2 label:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:860px){.pick2:not([disabled]){padding:0 14px 14px}}
+@media(max-width:420px){.pick2 label{font-size:14px;padding:8px 6px}}
+.tools{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:16px}
+.tool--main{grid-column:1/-1;grid-row:auto;padding:24px 28px}
+.tool--main h3{font-size:clamp(26px,2.6vw,32px);margin-bottom:6px}
+.tool--main .prom{margin-bottom:0;font-size:17px}
+.tool--main .steps-d summary{display:none}
+.tool:not(.tool--main) h3{font-size:20px}
+.tool:not(.tool--main) .prom{font-size:16px}
+.tool .prom{flex:0 0 auto}
+.tool .steps-d{margin-top:8px}
+@media(min-width:861px){.offres .tool--main .steps-d ol{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:10px}.offres .tool--main .steps-d li{align-content:start}}
+@media(max-width:860px){.tools{grid-template-columns:minmax(0,1fr)}.tool--main{padding:22px 18px}}
+.tools .tool .steps-d{border-bottom:0}
+.pick2 label:first-of-type,.pick2 label:first-of-type:has(input:checked){border-radius:10px 0 0 10px}
+.pick2 label:last-of-type,.pick2 label:last-of-type:has(input:checked){border-radius:0 10px 10px 0}
+.tools{gap:12px}
+.tools .tool.tool{padding:16px 22px 8px}
+.tools .tool .tag{margin:0 0 6px}
+.tools .tool h3{margin:0 0 2px}
+.tools .tool .prom{margin:0;line-height:1.45}
+.tools .tool .steps-d{margin:4px 0 0;padding:0;border-top:0}
+.tools .tool .steps-d summary{padding:8px 0;min-height:44px}
+.tools .tool--main .steps-d{margin-top:12px}
+.tools .tool--main .steps-d ol{margin:0 0 8px;padding-top:0;line-height:1.5}
+header a:hover,header button:hover,header a:focus:not(:focus-visible),header button:focus:not(:focus-visible){border-color:var(--rule)!important;outline:0}
+header a:hover,header button:hover{border-color:var(--accent)!important}
 </style>
 </body>
 </html>
