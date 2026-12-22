@@ -441,7 +441,7 @@ footer { padding: 0; border-top: 1px solid var(--line); }
 .cartouche small { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
 .cartouche b { font: 600 17px/1.2 var(--font-display); color: var(--ink); }
 .cartouche span { color: var(--ink-2); font-size: 15px; }
-.cartouche a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-2); }
+.cartouche a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-2);  overflow-wrap: anywhere; }
 footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; font-size: 13px; }
 @media (max-width: 960px) { .cartouche { grid-template-columns: 1fr 1fr; border: 0; } .cartouche > div { border-bottom: 1px solid var(--rule); padding: 14px 0; } .cartouche > div:nth-child(2n) { border-right: 0; padding-left: 18px; } }
 
@@ -547,6 +547,7 @@ h1{text-wrap:balance}
 /* раунд 5 */
 @media(min-width:961px){.hero{padding-bottom:72px!important}}
 .stage .replay{display:block;margin-left:auto!important}
+@media(min-width:961px){.stage .replay{margin-left:0!important;margin-right:auto!important;position:relative;z-index:5}}
 .guar{max-width:46em;margin:18px 0 6px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--paper-2);font-size:17px;line-height:1.55;color:var(--ink)}
 .terms{font-size:14px;color:var(--ink-2)}
 .pilot .alt{font-size:15px;color:var(--ink-2);margin-top:10px}
@@ -760,6 +761,7 @@ details p{color:var(--ink-2);font-size:17px}
       <noscript><p class="plan-tot">Premier paiement&nbsp;: 113&nbsp;€, 138&nbsp;€ ou 153&nbsp;€ selon la formule.</p><style>.plan-tot[data-js]{display:none}</style></noscript>
       <p class="plan-tot" data-js>Premier paiement&nbsp;: <strong id="tot">113&nbsp;€</strong> <span id="totd">(99&nbsp;€ d'installation + 14&nbsp;€ du premier mois)</span></p>
       <p class="dd-note"><b>Sans engagement</b>&nbsp;: vous arrêtez à la fin du mois payé. Prix nets (TVA non applicable).</p>
+      <p class="dd-note"><b>Factures → compta, lecture des montants par IA (facultative)</b>&nbsp;: non comprise dans ces prix. Google vous la facture à l'usage, sur votre propre compte.</p>
       <p class="dd-note"><b>L'installation, c'est un service fait par moi, pas un fichier à télécharger&nbsp;:</b> je configure Gmail et Google Sheets dans votre compte, j'écris avec vous les textes des relances, je vérifie qu'un premier envoi part bien, et je vous montre en 15&nbsp;minutes comment l'utiliser.</p>
       <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander l'installation</a>
     </form>
@@ -776,7 +778,7 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
     <h2>Comment ça se passe</h2>
     <ol class="how how-row">
       <li><span class="big">10<small>min</small></span><span><b>Un premier appel.</b> Vous me dites comment vous gérez vos devis, je vous montre l'outil.</span></li>
-      <li><span class="big">15<small>min</small></span><span><b>Installation.</b> Dans votre compte Google, guidée en visio ou sur place, avec vos textes et votre signature.</span></li>
+      <li><span class="big">1<small>séance</small></span><span><b>Installation.</b> Dans votre compte Google, guidée en visio ou sur place, avec vos textes et votre signature. À la fin, 15&nbsp;minutes pour vous montrer comment l'utiliser.</span></li>
       <li><span class="big">2<small>semaines</small></span><span><b>Réglages.</b> J'ajuste les textes et les délais.</span></li>
     </ol>
     <div class="pilot">
@@ -786,7 +788,7 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
       </div>
       <a class="key key--main js-form" data-pilot="1" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
     </div>
-    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées. Vous préférez parler&nbsp;? Appelez le <a href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a>. L'accès à votre compte se retire à tout moment (<a href="#acces">ce que Google vous demande</a>).</p><p class="guar"><b>Garantie&nbsp;:</b> si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation et que le problème n'est pas corrigé dans les 7&nbsp;jours après votre signalement écrit, je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>). Sinon, je corrige gratuitement ce qui ne fonctionne pas comme décrit.</p><p class="terms">Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027. Règlement avant l'installation (installation + premier mois), puis abonnement mensuel.</p>
+    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées. Vous préférez parler&nbsp;? Appelez le <a href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a>. L'accès à votre compte se retire à tout moment (<a href="#acces">ce que Google vous demande</a>).</p><div class="apres" style="max-width:46em;margin:28px 0 6px"><h3>Après le formulaire</h3><ol style="padding-left:1.3em;line-height:1.6"><li>Je vous réponds sous 48&nbsp;h ouvrées, par le moyen que vous choisissez.</li><li>Un premier appel de 10&nbsp;minutes&nbsp;: vous me dites comment vous gérez vos devis, je vous montre l'outil.</li><li>Si cela vous convient, vous signez le bon de commande. Rien à payer avant.</li><li>Après la signature, vous réglez par Stripe (carte ou prélèvement)&nbsp;: 113&nbsp;€ pour la formule de base (installation + 1<sup>er</sup> mois), ou 49&nbsp;€ en offre pilote. Puis nous fixons la date d'installation, à partir de janvier 2027.</li><li>Ensuite, l'abonnement mensuel (14&nbsp;€ pour la base). Pilote&nbsp;: seulement si vous continuez après le premier mois, avec un solde de 64&nbsp;€.</li></ol><p style="font-size:15px">Cas particulier (5 salariés au plus, signature en ma présence, hors de mon établissement)&nbsp;: aucun paiement ni installation avant la fin du délai de rétractation, sauf demande expresse de votre part.</p></div><p class="guar"><b>Garantie&nbsp;:</b> si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation et que le problème n'est pas corrigé dans les 7&nbsp;jours après votre signalement écrit, je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>). Sinon, je corrige gratuitement ce qui ne fonctionne pas comme décrit.</p><p class="terms">Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027. Règlement avant l'installation (installation + premier mois), puis abonnement mensuel.</p>
   </div>
 </section>
 
@@ -800,7 +802,7 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
       <details><summary>Ce que Google vous demande</summary><p>Un écran d'autorisation à l'installation&nbsp;: lire, rédiger et envoyer des e-mails, modifier le tableau Google Sheets où l'outil est installé, gérer le formulaire Google de l'outil, et travailler en votre absence (relances, résumé du matin). Google affiche aussi l'avertissement «&nbsp;application non vérifiée&nbsp;»&nbsp;: l'outil n'est pas publié dans la boutique de Google, il est créé pour votre seul compte, donc Google ne l'a pas examiné. L'avertissement apparaît une fois, pendant l'installation que nous faisons ensemble&nbsp;: je vous guide clic par clic. Le code ne contient aucune commande de suppression d'e-mails, et vous pouvez retirer l'accès à tout moment depuis votre compte Google.</p></details>
       <details><summary>Ce que nous voyons</summary><p>Rien en continu&nbsp;: pas de serveur, pas de copie de vos e-mails ni de vos devis. Seulement votre tableau Google Sheets, et uniquement pendant l'installation ou un dépannage, avec votre accord&nbsp;; l'accès est retiré ensuite. Détail&nbsp;: <a href="confidentialite.html">confidentialité</a>.</p></details>
       <details><summary>Retirer l'accès</summary><p>À tout moment, depuis votre compte Google (Sécurité, applications et services tiers connectés)&nbsp;; l'outil s'arrête aussitôt. Vos e-mails et vos tableaux restent à vous, tels quels.</p></details>
-      <details><summary>Quand l'outil bute</summary><p>Chaque matin, le point quotidien signale les lignes en erreur, les relances reportées (limite d'envois de Google) et les réponses qui arrivent d'une autre adresse&nbsp;: ces relances sont suspendues pour que vous décidiez, au lieu d'écrire à un client qui a déjà répondu.</p></details>
+      <details><summary>Quand l'outil bute</summary><p>Chaque matin, le point quotidien signale les lignes en erreur, les relances reportées (limite d'envois de Google) et les nouveaux emails d'une autre adresse qui citent le nom complet du client&nbsp;: dans ce cas la relance est suspendue pour que vous décidiez.</p></details>
     </div>
   </div>
 </section>
@@ -822,7 +824,7 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
       <details><summary>Et si ça ne fonctionne pas&nbsp;?</summary><p>Si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation, écrivez-moi dans ce délai&nbsp;: je corrige sous 7&nbsp;jours. Si ce n'est toujours pas réglé, je rembourse l'installation et le premier mois, et j'arrête le service. Cette garantie ne couvre pas une autorisation Google refusée de votre côté, une panne de Google, ni un tableau ou des textes modifiés au point de casser l'outil. Détail&nbsp;: <a href="cgv.html#a7">article 7 des CGV</a>.</p></details>
       <details><summary>Que comprend l'abonnement&nbsp;?</summary><p>Les relances de la formule choisie, le suivi du bon fonctionnement dans la limite de ce que l'outil peut voir, les corrections et mises à jour quand Google change quelque chose, l'aide par e-mail aux heures ouvrées et une petite modification de texte par mois. Ne sont pas compris&nbsp;: la rédaction de vos devis, votre comptabilité, la facturation électronique, la prospection, la réparation de votre compte Google. Je ne peux pas garantir de réponses, de signatures ni de chantiers.</p></details>
       <details><summary>Le prix peut-il changer&nbsp;?</summary><p>Pour les nouveaux clients, oui. Si vous êtes déjà abonné, toute hausse du prix mensuel vous est annoncée au moins 30&nbsp;jours avant, et vous pouvez arrêter avant qu'elle s'applique. Le prix de votre installation ne change pas après paiement.</p></details>
-      <details><summary>Et si mon client répond&nbsp;?</summary><p>L'outil regarde dans votre Gmail si le client a répondu depuis l'envoi du devis. S'il trouve une réponse, la ligne passe sur «&nbsp;Réponse client&nbsp;» et les relances de ce devis s'arrêtent. Si la réponse arrive d'une autre adresse, le point du matin vous le signale et la relance est suspendue pour que vous décidiez. Si vous avez parlé au client au téléphone, passez simplement la ligne sur «&nbsp;Gagné&nbsp;», «&nbsp;Perdu&nbsp;» ou «&nbsp;Sans suite&nbsp;»&nbsp;: plus rien ne part. Un bouton «&nbsp;Mettre en pause&nbsp;» coupe aussi tous les envois d'un coup.</p></details>
+      <details><summary>Et si mon client répond&nbsp;?</summary><p>L'outil regarde dans votre Gmail si le client a répondu depuis l'envoi du devis. S'il trouve une réponse, la ligne passe sur «&nbsp;Réponse client&nbsp;» et les relances de ce devis s'arrêtent. Une réponse d'une autre adresse dans le même fil compte aussi. Un nouvel email d'une autre adresse qui cite le nom complet du client est signalé au point du matin, et la relance est suspendue pour que vous décidiez. Sans ce nom, l'outil ne peut pas faire le lien&nbsp;: changez alors le statut de la ligne. Si vous avez parlé au client au téléphone, passez simplement la ligne sur «&nbsp;Gagné&nbsp;», «&nbsp;Perdu&nbsp;» ou «&nbsp;Sans suite&nbsp;»&nbsp;: plus rien ne part. Un bouton «&nbsp;Mettre en pause&nbsp;» coupe aussi tous les envois d'un coup.</p></details>
       <details><summary>Et si mon devis n'est pas en PDF&nbsp;?</summary><p>Si le devis part en PDF depuis votre Gmail, l'outil peut le repérer et noter l'envoi, ou vous demander de confirmer. Sans PDF (devis écrit dans le message, ou fait avec un autre logiciel), il ne le devine pas&nbsp;: vous passez la ligne sur «&nbsp;Devis envoyé&nbsp;» dans le tableau, et les relances à 3 et 7&nbsp;jours se programment à partir de là.</p></details>
       <details><summary>Les messages partent-ils à mon nom&nbsp;?</summary><p>Oui, depuis votre adresse Gmail, avec votre signature et des textes que nous écrivons ensemble. Vous les relisez et vous les validez avant la mise en service.</p></details>
       <details><summary>Mes e-mails sont-ils lus par une intelligence artificielle&nbsp;?</summary><p>Pour «&nbsp;Devis sans oubli&nbsp;», non&nbsp;: aucun contenu de vos e-mails n'est envoyé à un service d'IA. L'outil enregistre la demande et envoie l'accusé de réception et les relances prévues, avec vos textes. Pour «&nbsp;Factures → compta&nbsp;», seulement si vous activez la lecture automatique des montants&nbsp;: les PDF de factures sont alors lus par un service d'intelligence artificielle de Google, sur votre propre compte. Vous pouvez laisser cette option désactivée.</p></details>
@@ -836,14 +838,14 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
   <div class="wrap">
     <div>
       <h2>Parlons de vos devis.</h2>
-      <p class="sub">Moi, c'est Roman. Je conçois ces outils et je les installe moi-même dans votre compte Google, en visio ou chez vous, en Seine-et-Marne. Pas de standard, pas de sous-traitance&nbsp;: quand vous écrivez ou appelez, c'est moi qui réponds, sous 48&nbsp;h ouvrées. <a href="#tarifs">Conditions des entreprises pilotes</a>.</p>
+      <p class="sub">Moi, c'est Roman. Je conçois ces outils et je les installe moi-même dans votre compte Google, en visio ou chez vous, en Île-de-France. Pas de standard, pas de sous-traitance&nbsp;: quand vous écrivez ou appelez, c'est moi qui réponds, sous 48&nbsp;h ouvrées. <a href="#tarifs">Conditions des entreprises pilotes</a>.</p>
       <p class="formlink"><a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander l'installation</a></p>
     </div>
     <div>
       <dl class="facts">
         <div><dt>Téléphone</dt><dd><a href="tel:+33762232025">07 62 23 20 25</a></dd></div>
         <div><dt>E-mail</dt><dd><a href="mailto:devissansoubli@gmail.com">devissansoubli@gmail.com</a></dd></div>
-        <div><dt>Zone</dt><dd>Seine-et-Marne et Île-de-France, à distance ou sur place</dd></div>
+        <div><dt>Zone</dt><dd>Île-de-France, sur place ou en visio&nbsp;; ailleurs, en visio</dd></div>
       </dl>
     </div>
   </div>
