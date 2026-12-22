@@ -13,7 +13,7 @@
   color-scheme: dark;
   --paper: oklch(23% 0.012 250); --paper-2: oklch(27.5% 0.013 250); --paper-3: oklch(32% 0.014 250);
   --ink: oklch(94% 0.008 85); --ink-2: oklch(86% 0.01 85); --muted: oklch(73% 0.012 85); --rule: oklch(37% 0.014 250);
-  --line: oklch(94% 0.008 85 / .55);
+  --line: oklch(94% 0.008 85 / .12);
   --accent: oklch(76% 0.12 70); --accent-ink: oklch(22% 0.012 250); --accent-soft: oklch(34% 0.045 70);
   --ok: oklch(80% 0.1 150); --ok-soft: oklch(33% 0.05 150);
   --wait: oklch(84% 0.08 90); --wait-soft: oklch(35% 0.04 90);
@@ -26,8 +26,8 @@
   color-scheme: light;
   --paper: oklch(99.3% 0.002 250); --paper-2: oklch(100% 0 0); --paper-3: oklch(96.5% 0.004 250);
   --ink: oklch(20% 0.006 260); --ink-2: oklch(30% 0.006 260); --muted: oklch(45% 0.008 260); --rule: oklch(91% 0.004 250);
-  --line: oklch(20% 0.006 260);
-  --accent: oklch(58% 0.15 42); --accent-ink: oklch(99% 0.002 250); --accent-soft: oklch(92% 0.04 50);
+  --line: oklch(20% 0.006 260 / .12);
+  --accent: oklch(55% 0.15 42); --accent-ink: oklch(99% 0.002 250); --accent-soft: oklch(92% 0.04 50);
   --ok: oklch(44% 0.1 150); --ok-soft: oklch(93% 0.04 150);
   --wait: oklch(47% 0.09 75); --wait-soft: oklch(93% 0.05 85);
   --grid: oklch(91% 0.004 250);
@@ -148,3 +148,6 @@ details p { margin: 0 0 22px; color: var(--ink-2); max-width: 44em; }
   .prix td { display: flex; justify-content: space-between; gap: 12px; }
   .prix td::before { content: attr(data-l); color: var(--muted); }
 }
+/* UI-проход 22.12 */
+p,li{text-wrap:pretty}
+.doc p,.doc li{max-width:54ch}
