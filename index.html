@@ -647,7 +647,7 @@ details p{color:var(--ink-2);font-size:17px}
       <a href="#prix">Prix</a>
       <a href="#acces" class="n-acces">Accès Google</a>
       <a href="#questions">Questions</a>
-      <a class="key tel" href="tel:+33762232025">Appeler</a>
+      <a class="key tel" href="tel:+33762232025" aria-label="Appeler le 07 62 23 20 25"><span class="t-mot">Appeler</span><span class="t-num">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</span></a>
       <a class="key" href="#contact">Contact</a>
       <button class="key mode" id="mode" type="button" aria-label="Passer en thème clair" title="Thème clair ou sombre">
         <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
@@ -662,13 +662,14 @@ details p{color:var(--ink-2);font-size:17px}
   <div class="wrap">
     <div>
       <h1>Vos devis relancés, sans&nbsp;y&nbsp;penser.</h1>
-      <p class="lead">Accusé de réception, relances après 3 et 7 jours, résumé le matin, dans votre Gmail. Vous notez seulement «&nbsp;envoyé&nbsp;» dans le tableau. Rien à installer sur votre ordinateur, et <b>vous gardez votre logiciel de devis actuel</b>&nbsp;(Excel, Word ou autre)&nbsp;: l'outil s'ajoute, il ne le remplace pas. <b>À partir de 99&nbsp;€ + 14&nbsp;€ par mois</b>, <b class="noeng">sans engagement</b>.</p>
+      <p class="lead">Accusé de réception, puis relances à 3 et 7 jours, depuis votre Gmail. Vous gardez votre logiciel de devis actuel.</p>
+      <p class="prix-hero"><b>À partir de 99&nbsp;€ + 14&nbsp;€ par mois</b>, <span class="noeng">sans engagement</span></p>
       <div class="actions">
         <a class="key key--main" href="#demo">Voir la démo, 40 s</a>
         <a class="key" href="#prix">Voir les prix</a>
       </div>
-      <p class="who"><a href="#tarifs">Offre pilote, 2 places en janvier 2027</a>&nbsp;: 49&nbsp;€ au départ, puis 64&nbsp;€ seulement si vous continuez.</p>
-      <p class="who">Pour électriciens, plombiers, chauffagistes et rénovateurs en Île-de-France. <b>Gmail uniquement</b> pour l'instant (adresse pro gérée par Google&nbsp;? Précisez-le dans le formulaire). Dès janvier 2027. <a class="who-acces" href="#acces">Accès demandé à Google&nbsp;↓</a></p>
+      <p class="who"><span class="w-art">Artisans en </span>Île-de-France · <b>Gmail uniquement</b> · dès janvier 2027</p>
+      <p class="who badge-l"><a class="badge" href="#tarifs">Offre pilote · 2 places en janvier&nbsp;2027</a></p>
     </div>
     <div class="stage">
       <div class="sheet">
@@ -682,6 +683,7 @@ details p{color:var(--ink-2);font-size:17px}
             <tr><td>Nadia Haddad</td><td class="col-trav">Dépannage</td><td class="num">27/12</td><td><span class="st st-ok">Signé</span></td></tr>
           </tbody>
         </table>
+        <div class="sheet-foot"><button class="replay" id="pause" type="button">Mettre l'animation en pause</button></div>
       </div>
       <div class="mail" aria-label="Exemple de relance envoyée">
         <div class="mail-head"><span>Relance envoyée</span><span class="num">07:30</span></div>
@@ -690,7 +692,6 @@ details p{color:var(--ink-2);font-size:17px}
           <p>Bonjour Claire, je reviens vers vous au sujet du devis du 05/01. Avez-vous pu le consulter&nbsp;?</p>
         </div>
       </div>
-      <button class="replay" id="pause" type="button">Mettre l'animation en pause</button>
     </div>
   </div>
 </section>
@@ -754,12 +755,12 @@ details p{color:var(--ink-2);font-size:17px}
     <form class="plans" id="plans" autocomplete="off" onsubmit="return false">
       <div class="pl-pick">
       <h3 class="plans-h">Choisissez votre formule</h3>
-      <label class="plan"><input type="radio" name="plan" value="0" checked><span class="pn">Relances de devis seules <em class="pl-base">Formule de base</em></span><span class="pp"><b>99&nbsp;€</b> d'installation + <b>14&nbsp;€</b>/mois</span></label>
-      <label class="plan"><input type="radio" name="plan" value="1"><span class="pn">Relances de devis + 1 outil</span><span class="pp"><b>119&nbsp;€</b> d'installation + <b>19&nbsp;€</b>/mois</span></label>
+      <label class="plan plan--reco"><input type="radio" name="plan" value="0" checked><span class="pn">Relances de devis seules <em class="pl-base">Recommandé</em></span><span class="pu">Relance vos devis sans réponse</span><span class="pp"><b>99&nbsp;€</b> d'installation + <b>14&nbsp;€</b>/mois</span></label>
+      <label class="plan"><input type="radio" name="plan" value="1"><span class="pn">Relances de devis + 1 outil</span><span class="pu">+ factures ou avis clients</span><span class="pp"><b>119&nbsp;€</b> d'installation + <b>19&nbsp;€</b>/mois</span></label>
       <fieldset class="pick2" id="pick2" disabled><legend>Quel outil ajouter&nbsp;?</legend>
         <label><input type="radio" name="sec" value="Factures → compta" checked> Factures → compta</label>
         <label><input type="radio" name="sec" value="Avis après chantier"> Avis après chantier</label></fieldset>
-      <label class="plan"><input type="radio" name="plan" value="2"><span class="pn">Relances de devis + les 2 outils</span><span class="pp"><b>129&nbsp;€</b> d'installation + <b>24&nbsp;€</b>/mois</span></label>
+      <label class="plan"><input type="radio" name="plan" value="2"><span class="pn">Relances de devis + les 2 outils</span><span class="pu">+ factures et avis clients</span><span class="pp"><b>129&nbsp;€</b> d'installation + <b>24&nbsp;€</b>/mois</span></label>
         <p class="dd-note"><b>Factures → compta, lecture des montants par IA (facultative)</b>&nbsp;: non comprise dans ces prix. Google vous la facture à l'usage, sur votre propre compte.</p>
         <p class="dd-note"><b>L'installation, c'est un service fait par moi, pas un fichier à télécharger&nbsp;:</b> je configure Gmail et Google Sheets dans votre compte, j'écris avec vous les textes des relances, je vérifie qu'un premier envoi part bien, et je vous montre en 15&nbsp;minutes comment l'utiliser.</p>
       </div>
@@ -804,7 +805,7 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
   <div class="wrap">
     <div>
       <h2 id="acces-h">Ce que l'outil peut faire dans votre compte</h2>
-      <p class="sub">Il s'installe dans votre compte Google, donc Google vous demande votre accord. Voici ce que vous verrez, sans détour.</p>
+      <p class="sub">Il s'installe dans votre compte Google, donc Google vous demande votre accord. Voici ce que vous verrez, sans détour. Gmail uniquement pour l'instant (adresse pro gérée par Google&nbsp;? Précisez-le dans le formulaire).</p>
     </div>
     <div class="acces-list">
       <details><summary>Ce que Google vous demande</summary><p>Un écran d'autorisation à l'installation&nbsp;: lire, rédiger et envoyer des e-mails, modifier le tableau Google Sheets où l'outil est installé, gérer le formulaire Google de l'outil, et travailler en votre absence (relances, résumé du matin). Google affiche aussi l'avertissement «&nbsp;application non vérifiée&nbsp;»&nbsp;: l'outil n'est pas publié dans la boutique de Google, il est créé pour votre seul compte, donc Google ne l'a pas examiné. L'avertissement apparaît une fois, pendant l'installation que nous faisons ensemble&nbsp;: je vous guide clic par clic. Le code ne contient aucune commande de suppression d'e-mails, et vous pouvez retirer l'accès à tout moment depuis votre compte Google.</p></details>
@@ -992,7 +993,7 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
         clearTimeout(timer); timer = null;
         if (!stopped && visible && !document.hidden) next();
       }
-      focus(-1); status(1, 'st-idle', 'Accusé envoyé');
+      if (!stopped) { focus(-1); status(1, 'st-idle', 'Accusé envoyé'); }
       pause.addEventListener('click', function () {
         stopped = !stopped; 
         pause.textContent = stopped ? "Relancer l'animation" : "Mettre l'animation en pause"; run();
@@ -1172,5 +1173,61 @@ var from=prev,t0=performance.now(),D=420;cancelAnimationFrame(raf);
 .after-click a{display:inline;min-height:0}
 </style>
 <script>(function(){var f=document.getElementById('plans'),t=document.getElementById('tot');if(!f||!t)return;f.addEventListener('change',function(){t.classList.remove('flash');void t.offsetWidth;t.classList.add('flash')})})();</script>
+<style id="v22">
+/* 22.12 : hero, cadre de démonstration, prix */
+.nav .t-num{display:none}
+@media(min-width:721px){.nav .tel{display:inline-flex;white-space:nowrap}}
+@media(min-width:721px) and (max-width:1099px){.nav nav{gap:14px}.nav .n-acces{display:none!important}}
+@media(min-width:1100px){.nav .t-mot{display:none}.nav .t-num{display:inline;font-variant-numeric:tabular-nums}}
+.hero .lead{margin:0 0 14px}
+.prix-hero{margin:0 0 22px;font-size:19px;color:var(--ink)}
+.prix-hero .noeng{color:var(--accent-text,var(--accent));font-weight:700;white-space:nowrap}
+.hero .who{margin:12px 0 0}
+.badge{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--accent);border-radius:999px;font-weight:600;color:var(--ink);text-decoration:none}
+.badge:hover{background:var(--accent-soft)}
+.badge::after{content:"→";margin-left:8px}
+.sheet-foot{display:flex;align-items:flex-start;padding:4px 12px;border-top:1px solid var(--rule)}
+.sheet-foot .replay{margin:0!important}
+.anim .mail.pending,.anim .mail{opacity:1!important;transform:none!important;transition:none}
+.anim .mail-head span{transition:opacity .25s}
+.anim .mail.pending .mail-head span,.anim .mail.pending .mail-body,.anim .mail.swap .mail-head span{opacity:0}
+@media(min-width:961px){
+  .hero{padding:32px 0 56px!important}
+  .hero .wrap{grid-template-columns:minmax(0,11fr) minmax(0,13fr);align-items:stretch;gap:48px}
+  .hero h1{margin-top:0}
+  .hero .badge-l .badge{margin-bottom:0}
+  .hero .badge-l{margin-bottom:0;line-height:1}
+  .hero .stage{transform:none;display:flex;flex-direction:column;padding-bottom:28px}
+  .stage .sheet{flex:1;display:flex;flex-direction:column}
+  .stage .sheet table{flex:1;height:100%}
+  .stage .sheet thead tr{height:36px}
+  .stage .sheet-foot{height:130px;flex:none}
+  .stage .mail{position:absolute;right:-20px;bottom:0;width:320px}
+}
+@media(max-width:960px){
+  .stage .sheet-foot{height:60px}
+  .stage .mail{position:relative;right:auto;bottom:auto;width:auto;max-width:340px;margin:-12px -6px 0 auto}
+}
+@media(max-width:420px){.stage .mail{margin-left:28px}.hero .who{font-size:13.5px}}
+/* prix */
+.sheet th{white-space:nowrap}
+@media(max-width:420px){.w-art{display:none}.stage .sheet-head{display:block}.stage .sheet-head b{display:block;margin-bottom:4px}}
+@media(min-width:961px){.offres .plans{grid-template-columns:minmax(0,1fr) 300px;gap:24px}}
+.plan--reco{position:relative;margin-top:10px}
+.plan--reco .pl-base{position:absolute;top:-12px;left:42px;margin:0}
+.plan .pu{text-wrap:balance}
+@media(min-width:721px) and (max-width:960px){.nav .wrap{flex-wrap:nowrap;gap:12px}.nav nav{gap:10px;flex-wrap:nowrap;font-size:14px}.nav nav a[href="#questions"]{display:none}.nav .key{padding:0 12px}.nav .mode{padding:0}.nav .word{font-size:17px;white-space:nowrap}}
+@media(min-width:961px) and (max-width:1199px){.stage .mail{width:260px}.w-art{display:none}.hero .who{font-size:13.5px}}
+@media(max-width:960px){.stage .sheet-foot{height:64px!important}}
+.plan{grid-template-columns:24px minmax(0,auto) minmax(0,1fr) auto}
+.pu{font-size:14.5px;line-height:1.4;color:var(--muted);text-align:center}
+.plan--reco{border:2px solid var(--accent);padding-block:20px}
+.pl-base{background:var(--accent);color:var(--accent-ink)}
+.pick2[disabled]{display:none!important}
+@media(max-width:1099px){.plan{grid-template-columns:24px minmax(0,1fr) auto}.pu{grid-column:2/-1;grid-row:2;text-align:left}.pp{grid-column:3;grid-row:1}}
+@media(max-width:860px){.plan{grid-template-columns:24px minmax(0,1fr)}.pp{grid-column:2;grid-row:auto;text-align:left}.pu{grid-column:2}}
+.anim .mail-body{height:122px}
+@media(min-width:961px){.hero .wrap>div:first-child{display:flex;flex-direction:column;align-items:flex-start;padding-bottom:28px}.hero .badge-l{margin-top:auto!important;padding-top:12px}}
+</style>
 </body>
 </html>
