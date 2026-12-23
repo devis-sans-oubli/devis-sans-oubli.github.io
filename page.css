@@ -19,13 +19,14 @@
 /* paper : page · paper-2 : surface claire posée dessus · paper-3 : sable, zones secondaires */
 [data-theme="papier"] {
   color-scheme: light;
-  --paper: oklch(94.5% .02 76); --paper-2: oklch(98.7% .009 82); --paper-3: oklch(88.5% .04 68);
+  --paper: oklch(94.5% .02 76); --paper-2: oklch(98.7% .009 82); --paper-3: oklch(91.5% .025 72);
   --ink: oklch(20% .03 42); --ink-2: oklch(29% .032 44); --muted: oklch(36% .035 48);
   --rule: oklch(24% .03 42 / .2);
-  --accent: oklch(50% .158 39); --accent-ink: oklch(98.5% .012 80);
+  --accent: oklch(47% .125 40); --accent-ink: oklch(98.5% .012 80);
   --ok: oklch(37% .09 147); --ok-soft: oklch(90.5% .05 142);
   --wait: oklch(37% .08 62); --wait-soft: oklch(89% .075 80);
-  --nuit: oklch(22% .028 42); --brique: oklch(41% .13 37);
+  --nuit: oklch(27% .025 45);
+  --head: oklch(93% .022 72); --now: oklch(94% .04 80); --tag: oklch(93% .035 50); --tag-ink: oklch(40% .11 40); --panel: oklch(92.5% .03 55);
   --ombre: 0 1px 2px oklch(24% .03 42 / .1), 0 18px 40px -18px oklch(24% .03 42 / .35);
 }
 [data-theme="ardoise"] {
@@ -36,14 +37,15 @@
   --accent: oklch(71% .155 47); --accent-ink: oklch(18% .025 45);
   --ok: oklch(82% .1 145); --ok-soft: oklch(35% .05 148);
   --wait: oklch(87% .085 82); --wait-soft: oklch(38% .055 72);
-  --nuit: oklch(12.5% .012 48); --brique: oklch(35% .1 37);
+  --nuit: oklch(12.5% .012 48);
+  --head: var(--paper-3); --now: oklch(32% .035 70); --tag: oklch(34% .05 45); --tag-ink: oklch(90% .06 65); --panel: oklch(25% .035 45);
   --ombre: 0 0 0 1px oklch(94% .024 80 / .1), 0 18px 40px -18px oklch(5% .01 42 / .8);
 }
 /* surface sombre dans les deux thèmes : démo, total, contact, pied de page */
 .nuit, footer {
   --ink: oklch(96% .02 80); --ink-2: oklch(88% .024 76); --muted: oklch(80% .028 70);
   --rule: oklch(94% .024 80 / .2); --paper-3: oklch(33% .03 46);
-  --accent: oklch(71% .155 47); --accent-ink: oklch(17% .03 42);
+  --accent: oklch(77% .1 55); --accent-ink: oklch(17% .03 42);
   background: var(--nuit); color: var(--ink-2);
 }
 
@@ -111,7 +113,7 @@ a:hover { color: var(--accent); }
 details { border-bottom: 1px solid var(--rule); }
 summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; padding: 12px 0; list-style: none; cursor: pointer; color: var(--ink); font-weight: 600; font-size: 18px; line-height: 1.35; }
 summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; flex: none; color: var(--accent); font: 500 28px/1 var(--font-body); transition: transform .2s var(--ease); }
+summary::after { content: "+"; flex: none; color: var(--ink-2); font: 500 28px/1 var(--font-body); transition: transform .2s var(--ease); }
 details[open] > summary::after { transform: rotate(45deg); }
 details p { margin: 0 0 20px; max-width: 62ch; }
 
