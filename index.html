@@ -652,10 +652,10 @@ details p{color:var(--ink-2);font-size:17px}
       <p class="prix-hero"><b>À partir de 99&nbsp;€ + 14&nbsp;€ par mois</b>, <span class="noeng">sans engagement</span></p>
       <div class="actions">
         <a class="key key--main" href="#demo">Voir la démo, 40 s</a>
-        <a class="key" href="#prix">Voir les prix</a>
+        <a class="lien2" href="#prix">Voir les prix</a>
       </div>
       <p class="who"><span class="w-art">Artisans en </span>Île-de-France · <b>Gmail uniquement</b> · dès janvier 2027</p>
-      <p class="who badge-l"><a class="badge" href="#tarifs">Offre pilote · 2 places en janvier&nbsp;2027</a></p>
+      <p class="who badge-l"><a class="pilot-line" href="#tarifs">Offre pilote, 2&nbsp;places en janvier&nbsp;: <b>49&nbsp;€, puis 64&nbsp;€ si vous continuez</b></a></p>
     </div>
     <div class="stage">
       <div class="sheet">
@@ -1258,6 +1258,16 @@ p,li{text-wrap:pretty}
 .tools .tool--main .steps-d ol{margin:0 0 8px;padding-top:0;line-height:1.5}
 header a:hover,header button:hover,header a:focus:not(:focus-visible),header button:focus:not(:focus-visible){border-color:var(--rule)!important;outline:0}
 header a:hover,header button:hover{border-color:var(--accent)!important}
+</style>
+<style id="v24">
+/* 23.12 : un seul bouton dans le héros, pilote en une ligne, petits textes lisibles */
+.lien2{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.pilot-line{display:inline-block;padding:11px 0;line-height:1.45;color:var(--ink-2);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px}
+.pilot-line b{color:var(--ink);white-space:nowrap}
+.dd-when span{font-size:14px}.after-click{font-size:15px}
+@media(max-width:420px){.hero .who{font-size:14px}}
+@media(min-width:961px) and (max-width:1199px){.hero .who{font-size:14px}}
+@media(min-width:721px){.nav nav a:not(.key){min-width:44px;justify-content:center}}
 </style>
 </body>
 </html>
