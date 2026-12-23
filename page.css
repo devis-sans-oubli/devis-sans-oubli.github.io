@@ -98,12 +98,12 @@ a:hover { color: var(--accent); }
   .word { font-size: 16px; }
   .word span { max-width: 5.6em; }
 }
-@media (min-width: 371px) and (max-width: 420px) { .word span { max-width: none; } header .word { white-space: nowrap; } }
+@media (min-width: 375px) and (max-width: 420px) { .word span { max-width: none; } header .word { white-space: nowrap; } }
 @media (max-width: 420px) {
   header .word { flex-shrink: 0; gap: 6px; font-size: 14.5px; letter-spacing: -.02em; }
   header nav { gap: 4px; }
   header nav a.n-prix { min-width: 0; margin: 0; padding-inline: 2px; }
-  header nav a.key:not(.mode) { padding-inline: 9px; }
+  header nav a.key:not(.mode) { padding-inline: 7px; }
 }
 @media (max-width: 350px) { .word span { position: absolute; left: -999px; } }
 
