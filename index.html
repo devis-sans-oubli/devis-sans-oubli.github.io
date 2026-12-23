@@ -184,7 +184,6 @@ details[open] summary::after { transform: rotate(45deg); }
 .anim .st.flip { animation: fade-only .5s var(--ease-out); }
 .anim .mail { transition: opacity .6s var(--ease-out); }
 .anim .mail.pending { opacity: 0; }
-.anim .steps li.pending, .anim .how li.pending, .anim .row.pending { opacity: 0; }
 .anim .steps li, .anim .how li, .anim .row { transition: opacity .6s var(--ease-out); }
 @keyframes fade-only { from { opacity: .2; } }
 @media (prefers-reduced-motion: no-preference) {
@@ -198,7 +197,7 @@ details[open] summary::after { transform: rotate(45deg); }
   .anim .st.flip { animation: flip .45s var(--ease-out); }
   .anim .mail { transition: opacity .6s var(--ease-out), transform .6s var(--ease-out); }
   .anim .mail.pending { opacity: 0; transform: translateY(16px); }
-  .anim .steps li.pending, .anim .how li.pending, .anim .row.pending { opacity: 0; transform: translateY(14px); }
+  .anim .steps li.pending, .anim .how li.pending, .anim .row.pending { transform: translateY(14px); }
   .anim .steps li, .anim .how li, .anim .row { transition: opacity .6s var(--ease-out), transform .6s var(--ease-out); }
   .anim details p { animation: fade .3s var(--ease-out); }
   @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
@@ -230,7 +229,7 @@ details[open] summary::after { transform: rotate(45deg); }
 }
 /* apparitions et petits gestes */
 .anim .rv { transition: opacity .6s var(--ease-out), transform .6s var(--ease-out); }
-.anim .rv.pending { opacity: 0; }
+
 .row { transition: background-color .25s; }
 .row:hover { background-color: color-mix(in oklab, var(--paper-2) 70%, transparent); }
 @media (prefers-reduced-motion: no-preference) {
@@ -463,7 +462,7 @@ footer .legal { padding: 16px 0 28px; display: flex; flex-wrap: wrap; justify-co
 .after-click a,aside a,dd a,.cartouche span a{display:inline-flex;align-items:center;min-height:44px}
 .who-acces{display:inline-flex;align-items:center;min-height:44px}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Devis sans oubli","provider":{"@type":"Organization","name":"Devis sans oubli"},"areaServed":"Île-de-France","serviceType":"Automatisation Gmail pour artisans du bâtiment","offers":{"@type":"Offer","price":"99","priceCurrency":"EUR","description":"Installation, puis abonnement de 14 € par mois, sans engagement"}}</script><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Devis sans oubli"><meta name="twitter:title" content="Devis sans oubli"><noscript><style>.dd-bar,.replay,#pause{display:none!important}</style></noscript><meta property="og:image:alt" content="Devis sans oubli : relances de devis automatiques dans Gmail"><meta name="twitter:image" content="https://devis-sans-oubli.github.io/img/og-dso.png"><style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Devis sans oubli","provider":{"@type":"Organization","name":"Devis sans oubli","url":"https://devis-sans-oubli.github.io/","telephone":"+33762232025"},"areaServed":"Île-de-France","serviceType":"Automatisation Gmail pour artisans du bâtiment","offers":{"@type":"Offer","price":"99","priceCurrency":"EUR","description":"Installation, puis abonnement de 14 € par mois, sans engagement"}}</script><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Devis sans oubli"><meta name="twitter:title" content="Devis sans oubli"><noscript><style>.dd-bar,.replay,#pause{display:none!important}</style></noscript><meta property="og:image:alt" content="Devis sans oubli : relances de devis automatiques dans Gmail"><meta name="twitter:image" content="https://devis-sans-oubli.github.io/img/og-dso.png"><style>
 .offres .wrap{max-width:1080px}
 .nm{font-family:var(--font-num);font-variant-numeric:tabular-nums}
 .dd-price .nm,.tl-price .nm,.dd-total .nm{font-family:var(--font-display);font-weight:600!important;letter-spacing:-.03em}
@@ -624,6 +623,7 @@ details p{color:var(--ink-2);font-size:17px}
 </style>
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
 
 <header class="nav">
   <div class="wrap">
@@ -643,19 +643,19 @@ details p{color:var(--ink-2);font-size:17px}
   </div>
 </header>
 
-<main>
+<main id="contenu" tabindex="-1">
 <section class="hero">
   <div class="wrap">
     <div>
       <h1>Vos devis relancés, sans&nbsp;y&nbsp;penser.</h1>
       <p class="lead">Accusé de réception, puis relances à 3 et 7 jours, depuis votre Gmail. Vous gardez votre logiciel de devis actuel.</p>
-      <p class="prix-hero"><b>À partir de 99&nbsp;€ + 14&nbsp;€ par mois</b>, <span class="noeng">sans engagement</span></p>
+      <p class="prix-hero"><b>99&nbsp;€ d'installation, puis 14&nbsp;€ par mois</b>, <span class="noeng">sans engagement</span></p>
       <div class="actions">
         <a class="key key--main" href="#demo">Voir la démo, 40 s</a>
         <a class="lien2" href="#prix">Voir les prix</a>
       </div>
       <p class="who"><span class="w-art">Artisans en </span>Île-de-France · <b>Gmail uniquement</b> · dès janvier 2027</p>
-      <p class="who badge-l"><a class="pilot-line" href="#tarifs">Offre pilote, 2&nbsp;places en janvier&nbsp;: <b>49&nbsp;€, puis 64&nbsp;€ si vous continuez</b></a></p>
+      <p class="who badge-l"><a class="pilot-line" href="#tarifs">Offre pilote, 2&nbsp;places en janvier&nbsp;: <b>49&nbsp;€, puis 64&nbsp;€ si vous continuez</b> (ensuite 14&nbsp;€/mois)</a></p>
     </div>
     <div class="stage">
       <div class="sheet">
@@ -666,7 +666,7 @@ details p{color:var(--ink-2);font-size:17px}
             <tr><td>Julie Bernard</td><td class="col-trav">Mise aux normes</td><td class="num">08/01</td><td><span class="st st-idle">Accusé envoyé</span></td></tr>
             <tr class="now"><td>Claire Rousseau</td><td class="col-trav">Rénovation</td><td class="num">05/01</td><td><span class="st st-hot">Relance à 3 jours</span></td></tr>
             <tr><td>Thomas Lefèvre</td><td class="col-trav">Installation</td><td class="num">01/01</td><td><span class="st st-wait">Relance à 7 jours</span></td></tr>
-            <tr><td>Nadia Haddad</td><td class="col-trav">Dépannage</td><td class="num">27/12</td><td><span class="st st-ok">Signé</span></td></tr>
+            <tr><td>Nadia Haddad</td><td class="col-trav">Dépannage</td><td class="num">27/12</td><td><span class="st st-ok">Gagné</span></td></tr>
           </tbody>
         </table>
         <div class="sheet-foot"><button class="replay" id="pause" type="button">Mettre l'animation en pause</button></div>
@@ -708,6 +708,7 @@ details p{color:var(--ink-2);font-size:17px}
       <span class="play"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M0 0l14 8-14 8z" fill="currentColor"/></svg>Voir la démo</span>
       <span class="cap">40&nbsp;s, texte à l'écran</span>
     </div>
+    <noscript><p><a href="https://youtu.be/Q6qPSpwcb4s">Voir la démonstration sur YouTube</a></p></noscript>
   </div>
 </section>
 
@@ -748,15 +749,16 @@ details p{color:var(--ink-2);font-size:17px}
         <label><input type="radio" name="sec" value="Avis après chantier"> Avis après chantier</label></fieldset>
       <label class="plan"><input type="radio" name="plan" value="2"><span class="pn">Relances de devis + les 2 outils</span><span class="pu">+ factures et avis clients</span><span class="pp"><b>129&nbsp;€</b> d'installation + <b>24&nbsp;€</b>/mois</span></label>
         <p class="dd-note"><b>Factures → compta, lecture des montants par IA (facultative)</b>&nbsp;: non comprise dans ces prix. Google vous la facture à l'usage, sur votre propre compte.</p>
-        <p class="dd-note"><b>L'installation, c'est un service fait par moi, pas un fichier à télécharger&nbsp;:</b> je configure Gmail et Google Sheets dans votre compte, j'écris avec vous les textes des relances, je vérifie qu'un premier envoi part bien, et je vous montre en 15&nbsp;minutes comment l'utiliser.</p>
+        <p class="dd-note"><b>L'installation est faite par moi</b>, dans votre compte Google&nbsp;: réglages, textes des relances, premier envoi vérifié, puis 15&nbsp;minutes pour vous montrer.</p>
       </div>
       <div class="pl-sum">
         <noscript><p class="plan-tot">Premier paiement&nbsp;: 113&nbsp;€, 138&nbsp;€ ou 153&nbsp;€ selon la formule.</p><style>.plan-tot[data-js]{display:none}</style></noscript>
         <p class="plan-tot" data-js>Premier paiement&nbsp;: <strong id="tot">113&nbsp;€</strong> <span id="totd">(99&nbsp;€ d'installation + 14&nbsp;€ du premier mois)</span></p>
         <p class="pl-g"><a href="cgv.html#a7">Garantie 7 jours</a> si l'outil ne fonctionne pas</p>
-        <p class="dd-note"><b>Sans engagement</b>&nbsp;: vous arrêtez à la fin du mois payé. Prix nets (TVA non applicable).</p>
+        <p class="dd-note"><b>Sans engagement</b>&nbsp;: vous arrêtez à la fin du mois payé. Prix nets, TVA non applicable (art. 293&nbsp;B du CGI).</p>
         <p class="dd-note">Aucun paiement avant le 1<sup>er</sup> janvier 2027.</p>
         <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander l'installation</a>
+        <p class="form-note">Formulaire Google, 2&nbsp;minutes · réponse sous 48&nbsp;h ouvrées</p>
       </div>
     </form>
   </div>
@@ -778,12 +780,14 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
     <div class="pilot">
       <div>
         <h3>Deux entreprises pilotes en janvier 2027</h3>
-        <p>Formule de base (relances de devis seules)&nbsp;: <b>49&nbsp;€ au départ, puis 64&nbsp;€ après le bilan si vous continuez</b> (113&nbsp;€ en tout, le prix normal). Après un mois, nous faisons un <b>appel de bilan de 20&nbsp;minutes</b>&nbsp;: si vous continuez, vous réglez les <b>64&nbsp;€</b> restants, puis <b>14&nbsp;€/mois</b>&nbsp;; sinon, rien de plus. En échange, quelques lignes d'avis honnêtes, publiées seulement avec votre accord.</p>
-        <p><b>Garantie 7&nbsp;jours</b> si l'outil ne fonctionne pas (<a href="cgv.html#a7">conditions</a>). <a href="cgv.html#a2">Conditions de l'offre pilote</a> (article&nbsp;2 des CGV).</p>
+        <p class="pilot-prix"><b>49&nbsp;€</b> au départ <span aria-hidden="true">→</span> <b>64&nbsp;€</b> après le bilan, si vous continuez</p>
+        <p>Formule de base. Les 49&nbsp;€ couvrent l'installation et le premier mois. Au bout d'un mois, <b>appel de bilan de 20&nbsp;minutes</b>&nbsp;: si vous continuez, vous réglez les 64&nbsp;€ (113&nbsp;€ en tout, le prix normal), puis 14&nbsp;€/mois&nbsp;; sinon, rien de plus. En échange, quelques lignes d'avis honnêtes, publiées seulement avec votre accord.</p>
+        <p><a href="cgv.html#a2">Conditions de l'offre pilote</a> (article&nbsp;2 des CGV).</p>
       </div>
       <a class="key key--main js-form" data-pilot="1" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
     </div>
-    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées. Vous préférez parler&nbsp;? Appelez le <a href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a>. L'accès à votre compte se retire à tout moment (<a href="#acces">ce que Google vous demande</a>).</p><div class="apres" style="max-width:46em;margin:28px 0 6px"><h3>Après le formulaire</h3><ol style="padding-left:1.3em;line-height:1.6"><li>Je vous réponds sous 48&nbsp;h ouvrées, par le moyen que vous choisissez.</li><li>Un premier appel de 10&nbsp;minutes&nbsp;: vous me dites comment vous gérez vos devis, je vous montre l'outil.</li><li>Si cela vous convient, vous signez le bon de commande à partir du 1<sup>er</sup> janvier 2027. Rien à payer avant.</li><li>Aucun paiement avant le 1<sup>er</sup> janvier 2027. Après la signature, vous réglez par Stripe (carte ou prélèvement)&nbsp;: 113&nbsp;€ pour la formule de base (installation + 1<sup>er</sup> mois), ou 49&nbsp;€ en offre pilote. Puis nous fixons la date d'installation, à partir de janvier 2027.</li><li>Ensuite, l'abonnement mensuel (14&nbsp;€ pour la base). Pilote&nbsp;: seulement si vous continuez après le premier mois, avec un solde de 64&nbsp;€.</li></ol><p style="font-size:15px">Cas particulier (5 salariés au plus, signature en ma présence, hors de mon établissement)&nbsp;: aucun paiement ni installation avant la fin du délai de rétractation, sauf demande expresse de votre part.</p></div><p class="guar"><b>Garantie&nbsp;:</b> si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation et que le problème n'est pas corrigé dans les 7&nbsp;jours après votre signalement écrit, je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>). Sinon, je corrige gratuitement ce qui ne fonctionne pas comme décrit.</p><p class="terms">Prix nets, TVA non applicable (article 293 B du CGI). Interventions à partir de janvier 2027. Règlement avant l'installation (installation + premier mois), puis abonnement mensuel.</p>
+    <p class="after-click">Le bouton ouvre un court formulaire Google (2&nbsp;minutes). Réponse sous 48&nbsp;h ouvrées.</p>
+    <div class="suite"><div class="apres"><h3>Après le formulaire</h3><ol><li>Je vous réponds par le moyen que vous choisissez, et nous fixons un premier appel de 10&nbsp;minutes.</li><li>Si cela vous convient, vous signez le bon de commande à partir du 1<sup>er</sup> janvier 2027, puis vous réglez par Stripe (carte ou prélèvement)&nbsp;: 113&nbsp;€ pour la formule de base (installation + 1<sup>er</sup> mois), ou 49&nbsp;€ en offre pilote. Rien à payer avant.</li><li>Nous fixons la date d'installation. Ensuite, l'abonnement mensuel (14&nbsp;€ pour la base). Pilote&nbsp;: seulement si vous continuez après le premier mois, avec un solde de 64&nbsp;€.</li></ol><p style="font-size:15px">Cas particulier (5 salariés au plus, signature en ma présence, hors de mon établissement)&nbsp;: aucun paiement ni installation avant la fin du délai de rétractation, sauf demande expresse de votre part.</p></div><p class="guar"><b>Garantie&nbsp;:</b> si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation et que le problème n'est pas corrigé dans les 7&nbsp;jours après votre signalement écrit, je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>). Sinon, je corrige gratuitement ce qui ne fonctionne pas comme décrit.</p></div>
   </div>
 </section>
 
@@ -806,28 +810,15 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
   <div class="wrap">
     <div>
       <h2>Questions</h2>
-      <aside>Une autre question&nbsp;? Voir la rubrique Contact ou écrivez à <a href="mailto:devissansoubli@gmail.com">devissansoubli@gmail.com</a>. Réponse sous 48&nbsp;h ouvrées.</aside>
     </div>
     <div class="faq-list">
-      <h3 class="fq-g">Prix et pilote</h3>
       <details><summary>Combien ça coûte, et comment marche le pilote&nbsp;?</summary><p>Formule de base&nbsp;: 99&nbsp;€ d'installation puis 14&nbsp;€ par mois (113&nbsp;€ au premier paiement), prix nets, sans TVA. Pour <b>deux entreprises pilotes en janvier 2027</b>&nbsp;: 49&nbsp;€ pour l'installation et le premier mois. Au bout d'un mois, nous faisons le point au téléphone. Si vous continuez, vous réglez <b>64&nbsp;€</b> de solde d'installation, puis 14&nbsp;€ par mois dès le deuxième mois. Sinon, rien de plus&nbsp;: le service s'arrête à la fin du premier mois. Les autres formules&nbsp;: <a href="#prix">tarifs</a>.</p></details>
-      <details><summary>Le prix peut-il changer&nbsp;?</summary><p>Pour les nouveaux clients, oui. Si vous êtes déjà abonné, toute hausse du prix mensuel vous est annoncée au moins 30&nbsp;jours avant, et vous pouvez arrêter avant qu'elle s'applique. Le prix de votre installation ne change pas après paiement.</p></details>
-      <details><summary>Puis-je arrêter l'abonnement&nbsp;?</summary><p>Oui, sans engagement. Un e-mail à devissansoubli@gmail.com suffit&nbsp;: l'abonnement s'arrête à la fin du mois payé. Le mois commencé n'est pas remboursé. J'arrête alors les envois automatiques&nbsp;; vos e-mails, votre tableau et vos textes restent dans votre compte Google.</p></details>
-      <details><summary>Que comprend l'abonnement&nbsp;?</summary><p>Les relances de la formule choisie, le suivi du bon fonctionnement dans la limite de ce que l'outil peut voir, les corrections et mises à jour quand Google change quelque chose, l'aide par e-mail aux heures ouvrées et une petite modification de texte par mois. Ne sont pas compris&nbsp;: la rédaction de vos devis, votre comptabilité, la facturation électronique, la prospection, la réparation de votre compte Google. Je ne peux pas garantir de réponses, de signatures ni de chantiers.</p></details>
+      <details><summary>Puis-je arrêter l'abonnement&nbsp;?</summary><p>Oui, sans engagement. Un e-mail suffit&nbsp;: l'abonnement s'arrête à la fin du mois payé. Le mois commencé n'est pas remboursé. Nous désactivons alors ensemble, en visio, les envois automatiques avec le bouton «&nbsp;Désinstaller&nbsp;»&nbsp;; vos e-mails, votre tableau et vos textes restent dans votre compte Google.</p></details>
       <details><summary>Et si ça ne fonctionne pas&nbsp;?</summary><p>Si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation, écrivez-moi dans ce délai&nbsp;: je corrige sous 7&nbsp;jours. Si ce n'est toujours pas réglé, je rembourse l'installation et le premier mois, et j'arrête le service. Cette garantie ne couvre pas une autorisation Google refusée de votre côté, une panne de Google, ni un tableau ou des textes modifiés au point de casser l'outil. Détail&nbsp;: <a href="cgv.html#a7">article 7 des CGV</a>.</p></details>
-<h3 class="fq-g">Installation et fonctionnement</h3>
-      <details><summary>Comment se passe l'installation&nbsp;?</summary><p>Sur place en Île-de-France ou en visio, à la date que nous fixons ensemble, à partir de janvier 2027. Je configure l'outil avec vous, nous adaptons les textes de relance à votre façon d'écrire, et nous vérifions ensemble le premier envoi (ou un envoi de test si vous n'avez pas de devis en cours). Hors Île-de-France, c'est en visio.</p></details>
       <details><summary>Dois-je changer de logiciel de devis&nbsp;?</summary><p>Non. Gardez votre logiciel actuel (Excel, Word ou autre)&nbsp;: l'outil se branche sur votre Gmail et sur un tableau Google Sheets. Il ne remplace ni votre logiciel de devis, ni votre comptabilité.</p></details>
-      <details><summary>Et si mon devis n'est pas en PDF&nbsp;?</summary><p>Si le devis part en PDF depuis votre Gmail, l'outil peut le repérer et noter l'envoi, ou vous demander de confirmer. Sans PDF (devis écrit dans le message, ou fait avec un autre logiciel), il ne le devine pas&nbsp;: vous passez la ligne sur «&nbsp;Devis envoyé&nbsp;» dans le tableau, et les relances à 3 et 7&nbsp;jours se programment à partir de là.</p></details>
       <details><summary>Et si mon client répond&nbsp;?</summary><p>L'outil regarde dans votre Gmail si le client a répondu depuis l'envoi du devis. S'il trouve une réponse, la ligne passe sur «&nbsp;Réponse client&nbsp;» et les relances de ce devis s'arrêtent. Une réponse d'une autre adresse dans le même fil compte aussi. Un nouvel email d'une autre adresse qui cite le nom complet du client est signalé au point du matin, et la relance est suspendue pour que vous décidiez. Sans ce nom, l'outil ne peut pas faire le lien&nbsp;: changez alors le statut de la ligne. Si vous avez parlé au client au téléphone, passez simplement la ligne sur «&nbsp;Gagné&nbsp;», «&nbsp;Perdu&nbsp;» ou «&nbsp;Sans suite&nbsp;»&nbsp;: plus rien ne part. Un bouton «&nbsp;Mettre en pause&nbsp;» coupe aussi tous les envois d'un coup.</p></details>
-      <details><summary>Les messages partent-ils à mon nom&nbsp;?</summary><p>Oui, depuis votre adresse Gmail, avec votre signature et des textes que nous écrivons ensemble. Vous les relisez et vous les validez avant la mise en service.</p></details>
-      <details><summary>Comment joindre le support, et sous quel délai&nbsp;?</summary><p>Écrivez à <a href="mailto:devissansoubli@gmail.com">devissansoubli@gmail.com</a> ou appelez le <a href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a>. C'est moi qui réponds, en général sous 48&nbsp;h ouvrées. Le support par e-mail est inclus dans l'abonnement, aux heures ouvrées&nbsp;; pas de permanence le week-end.</p></details>
-<h3 class="fq-g">Compte et données</h3>
       <details><summary>Faut-il un compte Gmail&nbsp;?</summary><p>Oui. L'outil vit dans Gmail et Google Sheets&nbsp;: c'est de là que partent les relances, en votre nom. Un Gmail gratuit suffit. Si votre adresse est chez Orange, Outlook ou ailleurs, il faut ouvrir une adresse Gmail pour l'outil, et les messages partiront de cette adresse. Je peux vous aider à l'ouvrir. Pour l'instant, aucune autre messagerie n'est prise en charge.</p></details>
-      <details><summary>À quoi avez-vous accès dans mon compte&nbsp;?</summary><p>À rien en continu. Pendant l'installation, vous ouvrez l'accès à votre compte Google et c'est <b>vous</b> qui validez les autorisations que Google demande. Ensuite, je n'y reviens que si vous me demandez de l'aide. Vous pouvez retirer l'accès à tout moment depuis votre compte Google (Sécurité, applications tierces)&nbsp;: l'outil s'arrête aussitôt, et vos e-mails et votre tableau restent chez vous. <a href="confidentialite.html">Détail sur la confidentialité</a>.</p></details>
-      <details><summary>Où sont mes données&nbsp;?</summary><p>Chez vous, dans votre compte Google. Je n'en garde pas de copie, ni de vos e-mails ni de vos devis, hormis le strict nécessaire le temps d'un dépannage. Je ne lis pas vos e-mails&nbsp;: seul le script, dans votre compte, repère les réponses de vos clients pour arrêter les relances.</p></details>
-      <details><summary>Mes e-mails sont-ils lus par une intelligence artificielle&nbsp;?</summary><p>Pour «&nbsp;Devis sans oubli&nbsp;», non&nbsp;: aucun contenu de vos e-mails n'est envoyé à un service d'IA. L'outil enregistre la demande et envoie l'accusé de réception et les relances prévues, avec vos textes. Pour «&nbsp;Factures → compta&nbsp;», seulement si vous activez la lecture automatique des montants&nbsp;: les PDF de factures sont alors lus par un service d'intelligence artificielle de Google, sur votre propre compte. Vous pouvez laisser cette option désactivée.</p></details>
-      <details><summary>Est-ce de la facturation électronique&nbsp;?</summary><p>Non, honnêtement. Devis sans oubli ne fait que relancer des devis&nbsp;: il n'émet aucune facture et n'est pas une plateforme agréée de facturation électronique. Si cette obligation vous concerne, il vous faudra une plateforme agréée à part. «&nbsp;Factures → compta&nbsp;» classe les factures fournisseurs reçues par e-mail&nbsp;; ce n'est pas non plus de la facturation électronique.</p></details>
+      <p class="faq-plus"><a href="faq.html">Toutes les questions (installation, données, support)</a></p>
     </div>
   </div>
 </section>
@@ -836,8 +827,9 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
   <div class="wrap">
     <div>
       <h2>Parlons de vos devis.</h2>
-      <p class="sub">Moi, c'est Roman. Je conçois ces outils et je les installe moi-même dans votre compte Google, en visio ou chez vous, en Île-de-France. Pas de standard, pas de sous-traitance&nbsp;: quand vous écrivez ou appelez, c'est moi qui réponds, sous 48&nbsp;h ouvrées. <a href="#tarifs">Conditions des entreprises pilotes</a>.</p>
+      <p class="sub">Moi, c'est Roman. Je conçois ces outils et je les installe moi-même dans votre compte Google, en visio ou chez vous, en Île-de-France. Pas de standard, pas de sous-traitance&nbsp;: quand vous écrivez ou appelez, c'est moi qui réponds. <a href="#tarifs">Conditions des entreprises pilotes</a>.</p>
       <p class="formlink"><a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Demander l'installation</a></p>
+      <p class="form-note">Formulaire Google, 2&nbsp;minutes · réponse sous 48&nbsp;h ouvrées</p>
     </div>
     <div>
       <dl class="facts">
@@ -849,17 +841,12 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
   </div>
 </section>
 </main>
+<script>if(matchMedia('(max-width:720px)').matches){var sd=document.querySelector('#devis details');if(sd)sd.open=false}</script>
 
 <footer>
   <div class="wrap">
-    <div class="cartouche">
-      <div><small>Entreprise</small><b>Devis Sans Oubli</b></div>
-      <div><small>Lieu</small><span>Champs-sur-Marne (77)</span></div>
-      <div><small>Début d'activité</small><span>1er janvier 2027</span></div>
-      <div><small>Contact</small><span><a href="mailto:devissansoubli@gmail.com">devissansoubli@gmail.com</a></span></div>
-    </div>
     <div class="legal">
-      <p>© 2026 Devis Sans Oubli. Roman Halkin EI, SIRET 132&nbsp;902&nbsp;982&nbsp;00017.</p>
+      <p>© 2026 Devis Sans Oubli. Roman Halkin EI, SIRET 132&nbsp;902&nbsp;982&nbsp;00017. Champs-sur-Marne (77). Activité à partir de janvier 2027.</p>
       <p><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="cgv.html">CGV</a> · <a href="faq.html">Questions</a></p>
     </div>
   </div>
@@ -963,7 +950,7 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
         [600, function () { rows[0].classList.remove('off'); focus(0); status(0, 'st-hot', 'Nouvelle demande'); }],
         [1500, function () { status(0, 'st-idle', 'Accusé envoyé'); message('Accusé envoyé', '18:42', 'à Julie Bernard', 'Bonjour Julie, votre demande est bien arrivée. Je vous réponds rapidement.'); }],
         [3600, function () { focus(1); status(1, 'st-hot', 'Relance à 3 jours'); message('Relance envoyée', '07:30', 'à Claire Rousseau', 'Bonjour Claire, je reviens vers vous au sujet du devis du 05/01. Avez-vous pu le consulter ?'); }],
-        [3800, function () { focus(2); status(2, 'st-ok', 'A répondu'); message('Relances arrêtées', '11:15', 'de Thomas Lefèvre', "Bonjour, c'est d'accord pour le devis. Quand pouvez-vous commencer ?"); }],
+        [3800, function () { focus(2); status(2, 'st-ok', 'Réponse client'); message('Relances arrêtées', '11:15', 'de Thomas Lefèvre', "Bonjour, c'est d'accord pour le devis. Quand pouvez-vous commencer ?"); }],
         [4200, function () { mail.classList.add('pending'); tbody.classList.add('reset'); }],
         [550, function () {
           focus(-1); rows[0].classList.add('off');
@@ -1024,7 +1011,7 @@ f.addEventListener('change',u);f.reset();u();window.addEventListener('pageshow',
   })();
 </script>
 
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[aria-disabled=true]');if(a){e.preventDefault();}},true);</script><script>var FORM_ENTRY='77102043';(function(){function pf(){if(!FORM_ENTRY)return;var u=new URLSearchParams();var pl=document.getElementById('plans');if(pl){var k=+pl.plan.value;u.append('entry.'+FORM_ENTRY,'Devis sans oubli');if(k===1){var c=pl.querySelector('input[name=sec]:checked');if(c)u.append('entry.'+FORM_ENTRY,c.value)}if(k===2){u.append('entry.'+FORM_ENTRY,'Factures → compta');u.append('entry.'+FORM_ENTRY,'Avis après chantier')}}document.querySelectorAll('a.js-form').forEach(function(a){var q=new URLSearchParams(u);if(a.hasAttribute('data-pilot')){q=new URLSearchParams();q.append('entry.'+FORM_ENTRY,'Devis sans oubli');q.append('entry.169949492','Je candidate comme entreprise pilote, outil Devis sans oubli seul : 49 € (installation + 1er mois), le prix reste 113 € : 64 € de plus si je continue. 2 places. En échange : un appel de 20 min après 1 mois et quelques lignes d\'avis.')}a.href='https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&'+q.toString()})}document.addEventListener('change',pf);pf()})();</script><style>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[aria-disabled=true]');if(a){e.preventDefault();}},true);</script><script>var FORM_ENTRY='77102043';(function(){function pf(){if(!FORM_ENTRY)return;var u=new URLSearchParams();var pl=document.getElementById('plans');if(pl){var k=+pl.plan.value;u.append('entry.'+FORM_ENTRY,'Devis sans oubli');if(k===1){var c=pl.querySelector('input[name=sec]:checked');if(c)u.append('entry.'+FORM_ENTRY,c.value)}if(k===2){u.append('entry.'+FORM_ENTRY,'Factures → compta');u.append('entry.'+FORM_ENTRY,'Avis après chantier')}}document.querySelectorAll('a.js-form').forEach(function(a){var q=new URLSearchParams(u);if(a.hasAttribute('data-pilot')){q=new URLSearchParams();q.append('entry.'+FORM_ENTRY,'Devis sans oubli');q.append('entry.169949492','Je candidate comme entreprise pilote, outil Devis sans oubli seul : 49 € (installation + 1er mois), le prix reste 113 € : 64 € de plus si je continue. 2 places. En échange : un appel de 20 min après 1 mois et quelques lignes d\'avis.')}a.href='https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&'+q.toString()})}document.addEventListener('change',pf);document.addEventListener('plan-change',pf);pf()})();</script><style>
 /* v4: hero tient dans un écran, scène centrée; cartes alignées; pilote; formules */
 h1{font-size:clamp(40px,4.5vw,60px)}
 .hero{padding:20px 0 72px!important}
@@ -1195,13 +1182,13 @@ var from=prev,t0=performance.now(),D=420;cancelAnimationFrame(raf);
 @media(max-width:420px){.stage .mail{margin-left:28px}.hero .who{font-size:13.5px}}
 /* prix */
 .sheet th{white-space:nowrap}
-@media(max-width:420px){.w-art{display:none}.stage .sheet-head{display:block}.stage .sheet-head b{display:block;margin-bottom:4px}}
+@media(max-width:420px){.stage .sheet-head{display:block}.stage .sheet-head b{display:block;margin-bottom:4px}}
 @media(min-width:961px){.offres .plans{grid-template-columns:minmax(0,1fr) 300px;gap:24px}}
 .plan--reco{position:relative;margin-top:10px}
 .plan--reco .pl-base{position:absolute;top:-12px;left:42px;margin:0}
 .plan .pu{text-wrap:balance}
 @media(min-width:721px) and (max-width:960px){.nav .wrap{flex-wrap:nowrap;gap:12px}.nav nav{gap:10px;flex-wrap:nowrap;font-size:14px}.nav nav a[href="#questions"]{display:none}.nav .key{padding:0 12px}.nav .mode{padding:0}.nav .word{font-size:17px;white-space:nowrap}}
-@media(min-width:961px) and (max-width:1199px){.stage .mail{width:260px}.w-art{display:none}.hero .who{font-size:13.5px}}
+@media(min-width:961px) and (max-width:1199px){.stage .mail{width:260px}.hero .who{font-size:13.5px}}
 @media(max-width:960px){.stage .sheet-foot{height:64px!important}}
 .plan{grid-template-columns:24px minmax(0,auto) minmax(0,1fr) auto}
 .pu{font-size:14.5px;line-height:1.4;color:var(--muted);text-align:center}
@@ -1268,6 +1255,22 @@ header a:hover,header button:hover{border-color:var(--accent)!important}
 @media(max-width:420px){.hero .who{font-size:14px}}
 @media(min-width:961px) and (max-width:1199px){.hero .who{font-size:14px}}
 @media(min-width:721px){.nav nav a:not(.key){min-width:44px;justify-content:center}}
-</style>
+/* 23.12 : fin de page sans doublons, pilote, mise en deux colonnes */
+.form-note{margin:8px 0 0;font-size:14px;color:var(--muted)}
+.pl-sum .form-note{margin:-4px 0 0}
+.pilot .pilot-prix{font-size:20px;color:var(--ink);margin:4px 0 10px}
+.pilot .pilot-prix b{font:600 30px/1.2 var(--font-display);white-space:nowrap}
+.pilot .pilot-prix span{color:var(--accent-text);padding:0 6px}
+.suite{margin-top:28px;display:grid;gap:24px;align-items:start}
+.suite .apres h3{margin:0 0 8px;color:var(--ink)}
+.suite .apres ol{margin:0;padding-left:1.3em;line-height:1.6}
+.suite .apres li{margin-bottom:6px;max-width:54ch}
+.suite .guar{margin:0}
+@media(min-width:961px){.suite{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px}.suite p.guar{margin-top:0;max-width:none!important}}
+.faq-plus{margin:18px 0 0}
+.faq-plus a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;color:var(--ink)}
+footer .legal{border-top:0}
+@media(max-width:960px){.contact .wrap{gap:8px}}
+.skip{position:absolute;left:-999px;top:8px;z-index:50;background:var(--paper-2);color:var(--ink);padding:10px 14px;border-radius:6px}.skip:focus{left:8px}</style>
 </body>
 </html>
