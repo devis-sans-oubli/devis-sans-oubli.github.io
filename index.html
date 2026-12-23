@@ -23,8 +23,8 @@
 <meta name="twitter:title" content="Devis sans oubli">
 <meta property="og:image:alt" content="Devis sans oubli : relances de devis automatiques dans Gmail">
 <meta name="twitter:image" content="https://devis-sans-oubli.github.io/img/og-dso.png">
-<link rel="stylesheet" href="page.css?v=2312w">
-<link rel="stylesheet" href="home.css?v=2312w">
+<link rel="stylesheet" href="page.css?v=2412d">
+<link rel="stylesheet" href="home.css?v=2412d">
 <noscript><style>.replay, .js-only { display: none !important; }</style></noscript>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Devis sans oubli","provider":{"@type":"Organization","name":"Devis sans oubli","url":"https://devis-sans-oubli.github.io/","telephone":"+33762232025"},"areaServed":"Île-de-France","serviceType":"Automatisation Gmail pour artisans du bâtiment","offers":{"@type":"Offer","price":"99","priceCurrency":"EUR","description":"Installation, puis abonnement de 14 € par mois, sans engagement"}}</script>
 </head>
@@ -56,13 +56,12 @@
       <h1>Vos devis relancés à&nbsp;votre&nbsp;place.</h1>
       <p class="lead">Pour les artisans&nbsp;: un outil dans votre Gmail relance à 3 et 7&nbsp;jours le client qui ne répond pas, et s'arrête s'il répond par e-⁠mail.</p>
       <p class="cost">99&nbsp;€ d'installation, puis&nbsp;14&nbsp;€/mois <span>Sans engagement. Gmail uniquement, dès janvier 2027. Vous gardez votre logiciel de devis.</span></p>
-      <p class="pilot-line"><b>2&nbsp;places pilotes en janvier&nbsp;: 49&nbsp;€ le premier mois</b>, puis 64&nbsp;€ seulement si vous continuez (113&nbsp;€ au total, comme le tarif normal), et 14&nbsp;€/mois dès le 2<sup>e</sup>&nbsp;mois. <a href="#tarifs">Conditions</a></p>
       <div class="actions">
         <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Être recontacté</a>
         <a class="link tel" href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a>
       </div>
-      <p class="fine">C'est moi, Roman, qui l'installe, en Île-de-France ou en visio. Réponse sous 48&nbsp;h ouvrées, rien à payer avant janvier.</p>
-      <a class="link" href="#demo">Voir la démo, 40&nbsp;s</a>
+      <p class="fine">C'est moi, Roman, qui l'installe, en Île-de-France ou en visio. Le bouton ouvre un formulaire Google&nbsp;: réponse sous 48&nbsp;h ouvrées, rien à payer avant janvier.</p>
+      <p class="pilot-line"><a href="#tarifs">2&nbsp;places pilotes en janvier&nbsp;: 49&nbsp;€ pour essayer un mois, puis 64&nbsp;€ si vous continuez, et 14&nbsp;€/mois ensuite.</a></p>
     </div>
     <div class="stage" id="scene">
       <div class="sheet">
@@ -89,7 +88,7 @@
   </div>
 </section>
 
-<section class="demo" id="demo">
+<section class="demo bande" id="demo">
   <div class="wrap">
     <div>
       <h2>Voyez-le en 40&nbsp;secondes.</h2>
@@ -107,27 +106,24 @@
   </div>
 </section>
 
-<section id="prix">
+<section id="devis">
+  <div class="wrap">
+    <h2>Après l'envoi, jour par jour.</h2>
+    <ol class="pas jours trait">
+          <li><b>Jour 0</b><span>Votre devis part, la ligne passe sur «&nbsp;Devis envoyé&nbsp;».</span></li>
+          <li><b>Jour 3</b><span>Première relance, depuis votre Gmail.</span></li>
+          <li><b>Jour 7</b><span>Deuxième et dernière relance.</span></li>
+          <li class="fin"><b>Il répond</b><span>Les relances s'arrêtent. S'il appelle ou répond ailleurs que dans le fil du devis, changez le statut.</span></li>
+        </ol>
+    <p class="pdf">Devis envoyé en PDF depuis votre Gmail&nbsp;? L'outil peut le repérer et noter l'envoi, ou vous demander de confirmer. Sinon, vous passez la ligne sur «&nbsp;Devis envoyé&nbsp;».</p>
+    <details class="cas-devis"><summary>Demandes reçues et point du matin</summary><p>Une demande par le formulaire s'inscrit seule dans le tableau et reçoit un accusé de réception en 1&nbsp;minute&nbsp;; pour une demande arrivée par e-⁠mail, mettez-lui un libellé Gmail. Chaque matin vers 07:30, un résumé vous dit qui a répondu.</p></details>
+  </div>
+</section>
+
+<section id="prix" class="bande">
   <div class="wrap">
     <h2>Un outil, deux&nbsp;ajouts.</h2>
     <form class="offre" id="offres" autocomplete="off">
-      <div class="base" id="devis">
-        <div class="base-head">
-          <div>
-            <h3>Devis sans oubli</h3>
-            <p>Chaque devis marqué «&nbsp;Devis envoyé&nbsp;» est relancé, sauf réponse par e-⁠mail.</p>
-          </div>
-          <p class="cost">99&nbsp;€ d'installation <span>puis 14&nbsp;€/mois, sans engagement</span></p>
-        </div>
-        <ol class="jours trait">
-          <li><i class="noeud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg></i><b>Jour 0</b><span>Votre devis part, la ligne passe sur «&nbsp;Devis envoyé&nbsp;».</span></li>
-          <li><i class="noeud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg></i><b>Jour 3</b><span>Première relance, depuis votre Gmail.</span></li>
-          <li><i class="noeud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg></i><b>Jour 7</b><span>Deuxième et dernière relance.</span></li>
-          <li><i class="noeud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><b>Il répond</b><span>Tout s'arrête. S'il appelle, vous changez le statut.</span></li>
-        </ol>
-        <p class="pdf">Devis envoyé en PDF depuis votre Gmail&nbsp;? L'outil peut le repérer et noter l'envoi, ou vous demander de confirmer. Sinon, vous passez la ligne sur «&nbsp;Devis envoyé&nbsp;».</p>
-        <details><summary>Demandes reçues et point du matin</summary><p>Une demande par le formulaire s'inscrit seule dans le tableau et reçoit un accusé de réception en 1&nbsp;minute&nbsp;; pour une demande arrivée par e-⁠mail, mettez-lui un libellé Gmail. Chaque matin vers 07:30, un résumé vous dit qui a répondu.</p></details>
-      </div>
       <div class="suite">
         <fieldset class="ajouts">
           <legend class="sr">Votre devis&nbsp;: l'outil et les ajouts (pas vendus seuls)</legend>
@@ -151,6 +147,7 @@
             </ol></details>
           </div>
           <p class="fine tarifs-lus">Lecture des montants par IA (facultative)&nbsp;: non comprise, facturée par Google.</p>
+          <p class="fine tarifs-lus">Avec les deux ajouts, le second n'ajoute que 10&nbsp;€ à l'installation (et 5&nbsp;€/mois).</p>
         </fieldset>
         <div class="total"><div class="total-in">
           <noscript><p>Premier paiement (installation + premier mois)&nbsp;: 113&nbsp;€ pour l'outil seul, 138&nbsp;€ avec un ajout, 153&nbsp;€ avec les deux.</p></noscript>
@@ -168,7 +165,7 @@
       <div class="garantie" id="garantie">
         <div class="gar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 2.8v5.4c0 4.6-3.1 8-7.5 9.8-4.4-1.800-7.500-5.200-7.500-9.800V5.800z"/><path d="m8.800 11.800 2.300 2.300 4.200-4.400"/></svg><div>
         <h3>Garantie 7&nbsp;jours</h3>
-        <p>Si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation, du fait de mon travail, et que vous me le signalez par écrit dans ces 7&nbsp;jours, puis que le problème n'est pas corrigé dans les 7&nbsp;jours après votre signalement écrit, je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>). Sinon, je corrige gratuitement ce qui ne fonctionne pas comme décrit.</p>
+        <p>Si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation, du fait de mon travail, et que vous me le signalez par écrit dans ces 7&nbsp;jours, puis que le problème n'est pas corrigé dans les 7&nbsp;jours après votre signalement écrit, je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>). En dehors de ce cas, les corrections sont comprises dans l'abonnement.</p>
         </div></div>
         <div class="inclus">
           <p>L'abonnement comprend les corrections quand Google change quelque chose, l'aide par e-⁠mail aux heures ouvrées et une petite modification de texte par mois.</p>
@@ -183,10 +180,10 @@
   <div class="wrap"><div class="panneau">
     <h2>Offre pilote&nbsp;: 2&nbsp;places en janvier 2027</h2>
     <p class="sub">Ce n'est pas un logiciel que vous installez seul&nbsp;: je le mets en place dans votre Gmail, avec vos textes, et je vérifie le premier envoi avec vous.</p>
-    <ol class="trois trait">
+    <ol class="pas trois trait">
       <li><b>49&nbsp;€</b><span>À l'installation, 1<sup>er</sup> mois compris.</span></li>
       <li><b>64&nbsp;€</b><span>Après un appel de bilan de 20&nbsp;min au bout d'un mois, si vous continuez. Sinon, rien de plus.</span></li>
-      <li><b>14&nbsp;€</b><span>Par mois dès le 2<sup>e</sup> mois. Si vous continuez, ce mois-là&nbsp;: 64&nbsp;€ + 14&nbsp;€, soit 78&nbsp;€.</span></li>
+      <li><b>14&nbsp;€</b><span>Par mois. Si vous continuez, le 2<sup>e</sup> mois coûte 78&nbsp;€ (64&nbsp;€ + 14&nbsp;€), puis 14&nbsp;€.</span></li>
     </ol>
     <div class="pilote-pied">
       <a class="key key--main js-form" data-pilot="1" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
@@ -195,34 +192,37 @@
   </div></div>
 </section>
 
-<div class="bande"><div class="wrap duo">
-  <section id="deroule">
+<section class="duo bande" id="deroule">
+  <div class="wrap">
     <h2>Comment ça se passe</h2>
-    <ol class="etapes">
+    <ol class="pas etapes">
       <li><b>Échange</b><span>Par téléphone, e-⁠mail, SMS ou WhatsApp, comme vous préférez&nbsp;: comment vous gérez vos devis, ce que fait l'outil.</span></li>
       <li><b>Accord</b><span>Bon de commande signé à partir du 1<sup>er</sup> janvier 2027, puis paiement par Stripe (carte ou prélèvement).</span></li>
       <li><b>1&nbsp;séance</b><span>J'installe l'outil avec vous, en visio ou sur place&nbsp;: vos textes, un premier envoi vérifié, et 15&nbsp;minutes pour vous montrer.</span></li>
       <li><b>2&nbsp;semaines</b><span>J'ajuste les textes et les délais.</span></li>
     </ol>
     <details class="cas"><summary>Cas particulier&nbsp;: rétractation</summary><p>Cas particulier (5 salariés au plus, signature en ma présence, hors de mon établissement)&nbsp;: aucun paiement ni installation avant la fin du délai de rétractation, sauf demande expresse de votre part lorsque la loi le permet.</p></details>
-  </section>
-  <section class="acces" id="acces">
+  </div>
+</section>
+
+<section class="duo acces" id="acces">
+  <div class="wrap">
     <h2>Ce que l'outil peut faire dans votre compte</h2>
     <dl class="droits">
-      <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="oui"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Il peut</dt><dd>Lire, rédiger et envoyer des e-⁠mails, modifier son tableau et son formulaire Google, travailler en votre absence (relances, résumé du matin).</dd></div>
+      <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Il peut</dt><dd>Lire, rédiger et envoyer des e-⁠mails, modifier son tableau et son formulaire Google (Google affiche ce droit pour tous vos formulaires), travailler en votre absence (relances, résumé du matin).</dd></div>
       <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h12"/></svg>Il ne fait pas</dt><dd>Supprimer vos e-⁠mails&nbsp;: le code ne contient aucune commande de suppression.</dd></div>
       <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg>Ce que je vois</dt><dd>Rien en continu, je ne lis pas vos e-⁠mails&nbsp;: seul le script, dans votre compte, repère les réponses. Je n'en garde pas de copie, hormis le strict nécessaire le temps d'un dépannage.</dd></div>
       <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v8M6.8 7a7.5 7.5 0 1 0 10.4 0"/></svg>Pour l'arrêter</dt><dd>Retirez l'accès dans votre compte Google, à tout moment. Vos e-⁠mails et tableaux restent à vous. Cela n'arrête pas le paiement&nbsp;: pour l'abonnement, écrivez-moi, il s'arrête à la fin du mois payé.</dd></div>
     </dl>
     <details><summary>L'avertissement «&nbsp;application non vérifiée&nbsp;»</summary>
-      <p>À l'installation, Google affiche «&nbsp;application non vérifiée&nbsp;»&nbsp;: l'outil n'est pas publié dans sa boutique, il est créé pour votre seul compte, donc Google ne l'a pas examiné. Je vous guide clic par clic.</p>
-      <p>Pas de serveur chez moi, pas d'accès demandé à votre tableau. L'installation et le dépannage se font sur place ou en visio (en visio, avec partage de votre écran). Détail&nbsp;: <a href="confidentialite.html">confidentialité</a>.</p>
+      <p>À l'installation, Google affiche «&nbsp;application non vérifiée&nbsp;»&nbsp;: l'outil est créé pour votre seul compte et n'a pas passé la vérification de Google. Je vous guide clic par clic.</p>
+      <p>Pas de serveur chez moi, et je ne demande pas d'accès à votre tableau. L'installation et le dépannage se font sur place ou en visio (en visio, avec partage de votre écran). Détail&nbsp;: <a href="confidentialite.html">confidentialité</a>.</p>
       <p>Pour retirer l'accès&nbsp;: Sécurité, applications et services tiers connectés. L'outil s'arrête aussitôt. Adresse pro gérée par Google&nbsp;? Précisez-le dans le formulaire.</p>
     </details>
-  </section>
-</div></div>
+  </div>
+</section>
 
-<section class="faq" id="questions">
+<section class="faq bande" id="questions">
   <div class="wrap">
     <div class="faq-tete">
       <h2>Questions</h2>
@@ -324,7 +324,8 @@
   var offre = false, avantTotal = false;
   if ('IntersectionObserver' in window) {
     var voir = function () { var la = offre && avantTotal; barre.classList.toggle('la', la); document.documentElement.classList.toggle('avec-barre', la); };
-    new IntersectionObserver(function (e) { offre = e[0].isIntersecting; voir(); }, { rootMargin: '0px 0px -45% 0px' }).observe(form);
+    var vus = new Map(), io = new IntersectionObserver(function (e) { e.forEach(function (x) { vus.set(x.target, x.isIntersecting); }); offre = Array.from(vus.values()).indexOf(true) > -1; voir(); }, { rootMargin: '0px 0px -45% 0px' });
+    io.observe(form); io.observe(document.getElementById('devis'));
     new IntersectionObserver(function (e) { avantTotal = !e[0].isIntersecting && e[0].boundingClientRect.top > 0; voir(); }, { rootMargin: '0px 0px -84px 0px', threshold: 1 }).observe(tot.parentNode);
   }
 })();
