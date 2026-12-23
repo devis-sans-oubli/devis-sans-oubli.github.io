@@ -23,8 +23,8 @@
 <meta name="twitter:title" content="Devis sans oubli">
 <meta property="og:image:alt" content="Devis sans oubli : relances de devis automatiques dans Gmail">
 <meta name="twitter:image" content="https://devis-sans-oubli.github.io/img/og-dso.png">
-<link rel="stylesheet" href="page.css?v=2312v">
-<link rel="stylesheet" href="home.css?v=2312v">
+<link rel="stylesheet" href="page.css?v=2312w">
+<link rel="stylesheet" href="home.css?v=2312w">
 <noscript><style>.replay, .js-only { display: none !important; }</style></noscript>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Devis sans oubli","provider":{"@type":"Organization","name":"Devis sans oubli","url":"https://devis-sans-oubli.github.io/","telephone":"+33762232025"},"areaServed":"Île-de-France","serviceType":"Automatisation Gmail pour artisans du bâtiment","offers":{"@type":"Offer","price":"99","priceCurrency":"EUR","description":"Installation, puis abonnement de 14 € par mois, sans engagement"}}</script>
 </head>
@@ -54,13 +54,15 @@
   <div class="wrap">
     <div class="pitch">
       <h1>Vos devis relancés à&nbsp;votre&nbsp;place.</h1>
-      <p class="lead">Pour les artisans&nbsp;: un outil dans votre Gmail relance le client qui ne répond pas, à 3 et 7&nbsp;jours. Il s'arrête s'il répond par e-⁠mail. Vous gardez votre logiciel de devis.</p>
-      <p class="cost">99&nbsp;€ d'installation, puis&nbsp;14&nbsp;€/mois <span>Sans engagement. Gmail uniquement, dès janvier 2027, en <span class="nb">Île-de-France</span> ou en visio.</span></p>
+      <p class="lead">Pour les artisans&nbsp;: un outil dans votre Gmail relance à 3 et 7&nbsp;jours le client qui ne répond pas, et s'arrête s'il répond par e-⁠mail.</p>
+      <p class="cost">99&nbsp;€ d'installation, puis&nbsp;14&nbsp;€/mois <span>Sans engagement. Gmail uniquement, dès janvier 2027. Vous gardez votre logiciel de devis.</span></p>
+      <p class="pilot-line"><b>2&nbsp;places pilotes en janvier&nbsp;: 49&nbsp;€ le premier mois</b>, puis 64&nbsp;€ seulement si vous continuez (113&nbsp;€ au total, comme le tarif normal), et 14&nbsp;€/mois dès le 2<sup>e</sup>&nbsp;mois. <a href="#tarifs">Conditions</a></p>
       <div class="actions">
         <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Être recontacté</a>
-        <a class="link" href="#demo">Voir la démo, 40&nbsp;s</a>
+        <a class="link tel" href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a>
       </div>
-      <p class="fine">Appel, e-⁠mail, SMS ou WhatsApp, au choix · réponse sous 48&nbsp;h ouvrées · formulaire Google</p>
+      <p class="fine">C'est moi, Roman, qui l'installe, en Île-de-France ou en visio. Réponse sous 48&nbsp;h ouvrées, rien à payer avant janvier.</p>
+      <a class="link" href="#demo">Voir la démo, 40&nbsp;s</a>
     </div>
     <div class="stage" id="scene">
       <div class="sheet">
@@ -85,7 +87,6 @@
       </div>
     </div>
   </div>
-  <div class="ruban"><div class="wrap"><a class="pilot-link" href="#tarifs">Offre pilote en janvier 2027&nbsp;: 2&nbsp;places. Voir les conditions</a></div></div>
 </section>
 
 <section class="demo" id="demo">
@@ -100,7 +101,7 @@
       </div>
     </div>
     <a class="film" id="film" href="https://youtu.be/Q6qPSpwcb4s" aria-label="Voir la démo Devis sans oubli">
-      <img src="img/poster-devis-clair.jpg" alt="" width="1280" height="720" decoding="async">
+      <img src="img/poster-devis-clair.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
       <span class="key"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M0 0l14 8-14 8z" fill="currentColor"/></svg><span>Voir la démo</span></span>
     </a>
   </div>
@@ -129,9 +130,12 @@
       </div>
       <div class="suite">
         <fieldset class="ajouts">
-          <legend>À ajouter si besoin <span>(pas vendus seuls)</span></legend>
+          <legend class="sr">Votre devis&nbsp;: l'outil et les ajouts (pas vendus seuls)</legend>
+          <div class="ligne ligne-tete" aria-hidden="true"><span>Votre devis</span><span><span class="long">à l'</span>installation</span><span>par mois</span></div>
+          <div class="ligne ligne-base"><span><strong>Devis sans oubli</strong></span><span>99&nbsp;€</span><span>14&nbsp;€</span></div>
+          <p class="ajouts-titre">À ajouter si besoin <span>(pas vendus seuls)</span></p>
           <div class="ajout" id="factures">
-            <label><input type="checkbox" name="ajout" value="Factures → compta"><span><strong>Factures → compta</strong><span>Vos factures fournisseurs partent chez votre comptable, déjà rangées.</span></span><span class="plus">+&nbsp;20&nbsp;€ à l'installation<br>+&nbsp;5&nbsp;€/mois</span></label>
+            <label><input type="checkbox" name="ajout" value="Factures → compta"><span><strong>Factures → compta</strong><span>Vos factures fournisseurs partent chez votre comptable, déjà rangées.</span></span><span class="plus">+&nbsp;20&nbsp;€<span class="sr"> à l'installation</span></span><span class="plus">+&nbsp;5&nbsp;€<span class="sr"> par mois</span></span></label>
             <details><summary>Comment ça marche</summary><ol>
               <li>Les factures PDF portant un libellé Gmail (posé à la main ou par un filtre) sont reprises dans un tableau et classées dans votre Drive, mois par mois. Un doublon ou une anomalie est signalé.</li>
               <li>Les montants, vous les saisissez, ou, en option, un service d'IA de Google les lit, sur votre propre compte. Google vous le facture à l'usage&nbsp;: ce n'est pas compris dans mon prix, estimation donnée avant l'installation.</li>
@@ -139,30 +143,32 @@
             </ol></details>
           </div>
           <div class="ajout" id="avis">
-            <label><input type="checkbox" name="ajout" value="Avis après chantier"><span><strong>Avis après chantier</strong><span>Une demande d'avis part au client le jour ouvré qui suit le chantier terminé et payé.</span></span><span class="plus">+&nbsp;20&nbsp;€ à l'installation<br>+&nbsp;5&nbsp;€/mois</span></label>
+            <label><input type="checkbox" name="ajout" value="Avis après chantier"><span><strong>Avis après chantier</strong><span>Une demande d'avis part au client le jour ouvré qui suit le chantier terminé et payé.</span></span><span class="plus">+&nbsp;20&nbsp;€<span class="sr"> à l'installation</span></span><span class="plus">+&nbsp;5&nbsp;€<span class="sr"> par mois</span></span></label>
             <details><summary>Comment ça marche</summary><ol>
               <li>Vous indiquez dans votre tableau qu'un chantier est terminé et payé.</li>
               <li>Le client reçoit, de votre adresse, un message court avec le lien direct vers votre fiche Google.</li>
               <li>Le message part à chaque client dont le chantier est terminé et payé. L'avis reste libre&nbsp;: aucun tri.</li>
             </ol></details>
           </div>
-          <p class="fine tarifs-lus">Avec un ajout&nbsp;: premier paiement 138&nbsp;€, puis 19&nbsp;€/mois. Avec les deux&nbsp;: 153&nbsp;€, puis 24&nbsp;€/mois. Lecture des montants par IA (facultative)&nbsp;: non comprise, facturée par Google.</p>
+          <p class="fine tarifs-lus">Lecture des montants par IA (facultative)&nbsp;: non comprise, facturée par Google.</p>
         </fieldset>
         <div class="total"><div class="total-in">
           <noscript><p>Premier paiement (installation + premier mois)&nbsp;: 113&nbsp;€ pour l'outil seul, 138&nbsp;€ avec un ajout, 153&nbsp;€ avec les deux.</p></noscript>
           <div class="js-only" role="status">
-            <p class="total-nom">Premier paiement</p>
+            <p class="total-nom">Premier paiement <span>(installation + premier mois)</span></p>
             <p class="somme"><span id="tot" aria-hidden="true">113&nbsp;€</span><span class="sr" id="tot-lu">113&nbsp;€</span></p>
             <p id="totd">99&nbsp;€ d'installation + 14&nbsp;€ du premier mois, puis 14&nbsp;€/mois</p>
           </div>
-          <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Être recontacté</a>
-          <p class="fine">Appel, e-⁠mail, SMS ou WhatsApp, au choix · réponse sous 48&nbsp;h ouvrées · formulaire Google</p>
+          <div class="total-agir">
+            <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Être recontacté</a>
+            <p class="fine">Réponse sous 48&nbsp;h ouvrées · <a href="#garantie">garantie 7&nbsp;jours</a>, conditions ci-dessous</p>
+          </div>
         </div></div>
       </div>
-      <div class="garantie">
+      <div class="garantie" id="garantie">
         <div class="gar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 2.8v5.4c0 4.6-3.1 8-7.5 9.8-4.4-1.800-7.500-5.200-7.500-9.800V5.800z"/><path d="m8.800 11.800 2.300 2.300 4.200-4.400"/></svg><div>
         <h3>Garantie 7&nbsp;jours</h3>
-        <p>Si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation, du fait de mon travail, et que le problème n'est pas corrigé dans les 7&nbsp;jours après votre signalement écrit, je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>). Sinon, je corrige gratuitement ce qui ne fonctionne pas comme décrit.</p>
+        <p>Si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation, du fait de mon travail, et que vous me le signalez par écrit dans ces 7&nbsp;jours, puis que le problème n'est pas corrigé dans les 7&nbsp;jours après votre signalement écrit, je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>). Sinon, je corrige gratuitement ce qui ne fonctionne pas comme décrit.</p>
         </div></div>
         <div class="inclus">
           <p>L'abonnement comprend les corrections quand Google change quelque chose, l'aide par e-⁠mail aux heures ouvrées et une petite modification de texte par mois.</p>
@@ -176,6 +182,7 @@
 <section class="pilote" id="tarifs">
   <div class="wrap"><div class="panneau">
     <h2>Offre pilote&nbsp;: 2&nbsp;places en janvier 2027</h2>
+    <p class="sub">Ce n'est pas un logiciel que vous installez seul&nbsp;: je le mets en place dans votre Gmail, avec vos textes, et je vérifie le premier envoi avec vous.</p>
     <ol class="trois trait">
       <li><b>49&nbsp;€</b><span>À l'installation, 1<sup>er</sup> mois compris.</span></li>
       <li><b>64&nbsp;€</b><span>Après un appel de bilan de 20&nbsp;min au bout d'un mois, si vous continuez. Sinon, rien de plus.</span></li>
@@ -183,7 +190,7 @@
     </ol>
     <div class="pilote-pied">
       <a class="key key--main js-form" data-pilot="1" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
-      <p class="fine">Outil de base seul. Même total qu'au tarif habituel (113&nbsp;€). La différence&nbsp;: vous essayez un mois pour 49&nbsp;€, et les 64&nbsp;€ ne sont dus que si vous continuez. En échange, quelques lignes d'avis honnêtes, publiées seulement avec votre accord. <a href="cgv.html#a2">Conditions&nbsp;: article&nbsp;2 des CGV</a>. Formulaire Google · réponse sous 48&nbsp;h ouvrées.</p>
+      <p class="fine">Outil de base seul. Même total qu'au tarif habituel (113&nbsp;€). La différence&nbsp;: vous essayez un mois pour 49&nbsp;€, et les 64&nbsp;€ ne sont dus que si vous continuez. En échange, quelques lignes d'avis honnêtes, publiées seulement avec votre accord. Pas encore d'avis clients&nbsp;: ces deux places sont les premières. <a href="cgv.html#a2">Conditions&nbsp;: article&nbsp;2 des CGV</a>. Formulaire Google · réponse sous 48&nbsp;h ouvrées.</p>
     </div>
   </div></div>
 </section>
@@ -197,7 +204,7 @@
       <li><b>1&nbsp;séance</b><span>J'installe l'outil avec vous, en visio ou sur place&nbsp;: vos textes, un premier envoi vérifié, et 15&nbsp;minutes pour vous montrer.</span></li>
       <li><b>2&nbsp;semaines</b><span>J'ajuste les textes et les délais.</span></li>
     </ol>
-    <p class="fine">Cas particulier (5 salariés au plus, signature en ma présence, hors de mon établissement)&nbsp;: aucun paiement ni installation avant la fin du délai de rétractation, sauf demande expresse de votre part lorsque la loi le permet.</p>
+    <details class="cas"><summary>Cas particulier&nbsp;: rétractation</summary><p>Cas particulier (5 salariés au plus, signature en ma présence, hors de mon établissement)&nbsp;: aucun paiement ni installation avant la fin du délai de rétractation, sauf demande expresse de votre part lorsque la loi le permet.</p></details>
   </section>
   <section class="acces" id="acces">
     <h2>Ce que l'outil peut faire dans votre compte</h2>
@@ -205,7 +212,7 @@
       <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="oui"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Il peut</dt><dd>Lire, rédiger et envoyer des e-⁠mails, modifier son tableau et son formulaire Google, travailler en votre absence (relances, résumé du matin).</dd></div>
       <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h12"/></svg>Il ne fait pas</dt><dd>Supprimer vos e-⁠mails&nbsp;: le code ne contient aucune commande de suppression.</dd></div>
       <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg>Ce que je vois</dt><dd>Rien en continu, je ne lis pas vos e-⁠mails&nbsp;: seul le script, dans votre compte, repère les réponses. Je n'en garde pas de copie, hormis le strict nécessaire le temps d'un dépannage.</dd></div>
-      <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v8M6.8 7a7.5 7.5 0 1 0 10.4 0"/></svg>Pour l'arrêter</dt><dd>Retirez l'accès dans votre compte Google, à tout moment. Vos e-⁠mails et tableaux restent à vous.</dd></div>
+      <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v8M6.8 7a7.5 7.5 0 1 0 10.4 0"/></svg>Pour l'arrêter</dt><dd>Retirez l'accès dans votre compte Google, à tout moment. Vos e-⁠mails et tableaux restent à vous. Cela n'arrête pas le paiement&nbsp;: pour l'abonnement, écrivez-moi, il s'arrête à la fin du mois payé.</dd></div>
     </dl>
     <details><summary>L'avertissement «&nbsp;application non vérifiée&nbsp;»</summary>
       <p>À l'installation, Google affiche «&nbsp;application non vérifiée&nbsp;»&nbsp;: l'outil n'est pas publié dans sa boutique, il est créé pour votre seul compte, donc Google ne l'a pas examiné. Je vous guide clic par clic.</p>
@@ -223,10 +230,8 @@
     </div>
     <div class="faq-list">
       <details><summary>Dois-je changer de logiciel de devis&nbsp;?</summary><p>Non. Gardez votre logiciel actuel (Excel, Word ou autre)&nbsp;: l'outil se branche sur votre Gmail et sur un tableau Google Sheets. Il ne remplace ni votre logiciel de devis, ni votre comptabilité.</p></details>
-      <details><summary>Faut-il un compte Gmail&nbsp;?</summary><p>Oui. L'outil vit dans Gmail et Google Sheets&nbsp;: c'est de là que partent les relances, en votre nom. Un Gmail gratuit suffit. Si votre adresse est chez Orange, Outlook ou ailleurs, il faut ouvrir une adresse Gmail pour l'outil, et les messages partiront de cette adresse. Je peux vous aider à l'ouvrir. Pour l'instant, aucune autre messagerie n'est prise en charge.</p></details>
+      <details><summary>Faut-il un compte Gmail&nbsp;?</summary><p>Oui. L'outil vit dans Gmail et Google Sheets&nbsp;: c'est de là que partent les relances, en votre nom. Un Gmail gratuit suffit. Si votre adresse est chez Orange, Outlook ou ailleurs, il faut ouvrir une adresse Gmail pour l'outil, et les messages partiront de cette adresse. Je peux vous aider à l'ouvrir. Pour l'instant, aucune autre messagerie n'est prise en charge. Si vos clients vous connaissent sur une autre adresse, un message venant d'une nouvelle adresse peut les surprendre&nbsp;: dites-le-moi, on regarde ensemble si ça vaut le coup.</p></details>
       <details><summary>Et si mon client répond&nbsp;?</summary><p>L'outil regarde dans votre Gmail si le client a répondu depuis l'envoi du devis. S'il trouve une réponse, la ligne passe sur «&nbsp;Réponse client&nbsp;» et les relances de ce devis s'arrêtent. Une réponse d'une autre adresse dans le même fil compte aussi. Un nouvel e-⁠mail d'une autre adresse qui cite le nom complet du client est signalé au «&nbsp;point du matin&nbsp;» (un e-⁠mail que vous recevez chaque jour), et la relance est suspendue pour que vous décidiez. Sans ce nom, l'outil ne peut pas faire le lien&nbsp;: changez alors le statut de la ligne. Si vous avez parlé au client au téléphone, passez simplement la ligne sur «&nbsp;Gagné&nbsp;», «&nbsp;Perdu&nbsp;» ou «&nbsp;Sans suite&nbsp;»&nbsp;: plus rien ne part. Un bouton «&nbsp;Mettre en pause&nbsp;» coupe aussi tous les envois d'un coup.</p></details>
-      <details><summary>Et si l'outil bute&nbsp;?</summary><p>Chaque matin, le point quotidien signale les lignes en erreur, les relances reportées (limite d'envois de Google) et les nouveaux e-⁠mails d'une autre adresse qui citent le nom complet du client&nbsp;: dans ce cas la relance est suspendue pour que vous décidiez.</p></details>
-      <details><summary>Et si ça ne fonctionne pas&nbsp;?</summary><p>Si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation, du fait de mon travail, écrivez-moi dans ce délai&nbsp;: je corrige sous 7&nbsp;jours. Si ce n'est toujours pas réglé, je rembourse l'installation et le premier mois, et j'arrête le service. Cette garantie ne couvre pas une autorisation Google refusée de votre côté, une panne de Google, ni un tableau ou des textes modifiés au point de casser l'outil. Détail&nbsp;: <a href="cgv.html#a7">article 7 des CGV</a>.</p></details>
     </div>
   </div>
 </section>
@@ -270,7 +275,7 @@
 (function () {
   var FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&', OUTILS = 'entry.77102043', MESSAGE = 'entry.169949492';
   var PRIX = [[99, 14], [119, 19], [129, 24]];
-  var PILOTE = "Je candidate comme entreprise pilote, outil Devis sans oubli seul : 49 € (installation + 1er mois), le prix reste 113 € : 64 € de plus si je continue. 2 places. En échange : un appel de 20 min après 1 mois et quelques lignes d'avis.";
+  var PILOTE = "Je candidate comme entreprise pilote, outil Devis sans oubli seul : 49 € (installation + 1er mois), le prix reste 113 € : 64 € de plus si je continue, puis 14 €/mois dès le 2e mois. 2 places. En échange : un appel de 20 min après 1 mois et quelques lignes d'avis.";
   var form = document.getElementById('offres'), nb = '\u00a0', dernier = 0;
   var tot = document.getElementById('tot'), totd = document.getElementById('totd'), barre = document.getElementById('barre'), barreTot = document.getElementById('barre-tot');
   var calme = matchMedia('(prefers-reduced-motion: reduce)');
