@@ -89,8 +89,6 @@ h1 { margin: 0 0 clamp(12px, 2.2vh, 24px); font-size: var(--t-3xl); line-height:
 .pas li { padding-top: 16px; border-top: 1px solid var(--ink-2); }
 .pas b { display: block; margin-bottom: 8px; color: var(--ink); font: 600 var(--t-xl)/1.2 var(--font-display); letter-spacing: -.02em; }
 .pas li > span { display: block; }
-.pas .fin { border-color: var(--ok); }
-.pas .fin b { color: var(--ok); }
 .trait li { transition: opacity .35s ease-out, transform .45s var(--ease); }
 .trait li:nth-child(2) { transition-delay: .15s; }
 .trait li:nth-child(3) { transition-delay: .3s; }
@@ -317,7 +315,7 @@ footer .wrap { border-top: 0; }
   .ligne-base { padding-left: 0; }
   .total-nom span { display: block; }
   .total-agir .key { order: 0; }
-  .pas li:not(.fin) { border-color: var(--rule); }
+  .pas li { border-color: var(--rule); }
 }
 @media (max-width: 400px) { .sheet .st { padding-inline: 8px; letter-spacing: -.01em; } .sheet td { padding-inline: 2px; } .sheet td:first-child { padding-left: 12px; } .sheet td:last-child { padding-right: 8px; } }
 @media (max-width: 374px) { .sheet .st { padding-inline: 4px; } .sheet td:first-child, .sheet-head { padding-left: 8px; } .sheet td:last-child { padding-right: 4px; } .sheet .num { letter-spacing: -.04em; } }
