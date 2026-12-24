@@ -135,7 +135,7 @@ h1 { margin: 0 0 clamp(12px, 2.2vh, 24px); font-size: var(--t-3xl); line-height:
 .roule { position: relative; display: inline-block; overflow: clip; vertical-align: bottom; }
 .roule span { display: block; }
 .roule .vieux { position: absolute; inset: 0; }
-.garantie { border-top: 1px solid var(--rule); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 24px 64px; padding: clamp(24px, 2.6vw, 32px) clamp(24px, 3.6vw, 48px); }
+.garantie { border-top: 1px solid var(--rule); background: var(--paper-3); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 24px 64px; padding: clamp(24px, 2.6vw, 32px) clamp(24px, 3.6vw, 48px); }
 .garantie p { margin: 0; }
 .gar { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 0 12px; align-content: start; color: var(--ink); }
 .gar svg { width: 32px; height: 32px; color: var(--ok); }
@@ -294,7 +294,6 @@ footer .wrap { border-top: 0; }
 .pitch > .fine { margin-bottom: 16px; }
 .sheet { box-shadow: 0 0 0 1px var(--rule), var(--ombre); }
 .sheet .now .st-wait { background: var(--paper-2); }
-.garantie .gar { padding: 24px; border-radius: var(--radius-m); background: var(--paper-3); }
 .tarifs .pas li b { font-size: var(--t-2xl); }
 .pilote-pied .fine { max-width: 72ch; }
 .droits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
