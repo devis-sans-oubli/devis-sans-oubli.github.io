@@ -322,11 +322,13 @@
   maj();
 
   /* barre du bas (petits écrans) : seulement tant que la somme est plus bas que l'écran */
-  var offre = false, avantTotal = false;
+  var offre = false, avantTotal = false, pilote = false;
   if ('IntersectionObserver' in window) {
-    var voir = function () { var la = offre && avantTotal; barre.classList.toggle('la', la); document.documentElement.classList.toggle('avec-barre', la); };
+    var voir = function () { var la = offre && avantTotal && !pilote; barre.classList.toggle('la', la); document.documentElement.classList.toggle('avec-barre', la); };
     var vus = new Map(), io = new IntersectionObserver(function (e) { e.forEach(function (x) { vus.set(x.target, x.isIntersecting); }); offre = Array.from(vus.values()).indexOf(true) > -1; voir(); }, { rootMargin: '0px 0px -45% 0px' });
     io.observe(form); io.observe(document.getElementById('devis'));
+    /* l'offre pilote a son propre prix : la barre du tarif habituel s'efface dès qu'elle arrive */
+    new IntersectionObserver(function (e) { pilote = e[0].isIntersecting; voir(); }, { rootMargin: '0px 0px -30% 0px' }).observe(document.getElementById('tarifs'));
     new IntersectionObserver(function (e) { avantTotal = !e[0].isIntersecting && e[0].boundingClientRect.top > 0; voir(); }, { rootMargin: '0px 0px -84px 0px', threshold: 1 }).observe(tot.parentNode);
   }
 })();
