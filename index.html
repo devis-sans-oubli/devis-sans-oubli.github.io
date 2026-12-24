@@ -304,6 +304,12 @@
   function maj() {
     var choix = Array.from(form.querySelectorAll('[name="ajout"]:checked'), function (c) { return c.value; });
     var p = PRIX[choix.length];
+    /* le second ajout ne coûte que 10 € à l'installation : la ligne concernée l'affiche */
+    var deja = 0;
+    form.querySelectorAll('[name="ajout"]').forEach(function (c) {
+      var autres = choix.length - (c.checked ? 1 : 0), second = c.checked ? deja++ > 0 : autres > 0;
+      c.closest('label').querySelector('.plus').firstChild.textContent = '+' + nb + (second ? 10 : 20) + nb + '€';
+    });
     var somme = p[0] + p[1], sens = dernier && Math.sign(somme - dernier), mois = 'puis ' + p[1] + nb + '€/mois'; dernier = somme;
     roule(tot, somme + nb + '€', sens); roule(barreTot, somme + nb + '€', sens);
     document.getElementById('tot-lu').textContent = somme + nb + '€'; document.getElementById('barre-mois').textContent = mois;
