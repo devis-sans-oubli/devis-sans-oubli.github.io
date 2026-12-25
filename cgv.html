@@ -6,7 +6,7 @@
 <title>Conditions générales de vente et de service — Devis sans oubli</title>
 <meta name="description" content="CGV de Devis sans oubli, version du 23 décembre 2026 : formules, prix, installation, abonnement sans engagement, paiement, remboursement.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#f6ebdd">
+<meta name="theme-color" content="#faf9f5">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -17,8 +17,10 @@
 <meta property="og:description" content="CGV de Devis sans oubli, version du 23 décembre 2026 : formules, prix, installation, abonnement sans engagement, paiement, remboursement.">
 <meta property="og:url" content="https://devis-sans-oubli.github.io/cgv.html">
 <meta property="og:image" content="https://devis-sans-oubli.github.io/img/og-dso.png">
-<script>(function(){var q=window.matchMedia('(prefers-color-scheme: light)'),r=document.documentElement;function a(){var s=null;try{s=localStorage.getItem('theme')}catch(e){}var t=s==='papier'||s==='ardoise'?s:'papier';r.setAttribute('data-theme',t);document.querySelector('meta[name="theme-color"]').setAttribute('content',t==='papier'?'#f6ebdd':'#130d0a')}a();if(q.addEventListener)q.addEventListener('change',a)})();</script>
-<link rel="stylesheet" href="page.css?v=2412d">
+<script>(function(){var q=window.matchMedia('(prefers-color-scheme: light)'),r=document.documentElement;function a(){var s=null;try{s=localStorage.getItem('theme')}catch(e){}var t=s==='papier'||s==='ardoise'?s:'papier';r.setAttribute('data-theme',t);document.querySelector('meta[name="theme-color"]').setAttribute('content',t==='papier'?'#faf9f5':'#141413')}a();if(q.addEventListener)q.addEventListener('change',a)})();</script>
+<link rel="preload" href="fonts/red-hat-text-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="page.css?v=2612a">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -53,6 +55,7 @@
 <h2 id="a2">2. Formules et prix</h2>
 <p>Prix nets, sans TVA facturée en franchise en base.</p>
 <table class="prix">
+<caption class="sr">Formules et prix</caption>
 <thead><tr><th scope="col">Formule</th><th scope="col">Installation</th><th scope="col">Abonnement mensuel</th><th scope="col">Premier paiement</th></tr></thead>
 <tbody>
 <tr><th scope="row">Devis sans oubli</th><td data-l="Installation">99&nbsp;€</td><td data-l="Abonnement mensuel">14&nbsp;€</td><td data-l="Premier paiement">113&nbsp;€</td></tr>
@@ -137,7 +140,7 @@
   btn.addEventListener('click', function () {
     var next = root.getAttribute('data-theme') === 'papier' ? 'ardoise' : 'papier';
     root.setAttribute('data-theme', next);
-    m.setAttribute('content', next === 'papier' ? '#f6ebdd' : '#130d0a');
+    m.setAttribute('content', next === 'papier' ? '#faf9f5' : '#141413');
     label();
     try { localStorage.setItem('theme', next); } catch (e) {}
   });

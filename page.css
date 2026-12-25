@@ -11,8 +11,8 @@
   --font-body: "Red Hat Text", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-num: "Red Hat Mono", ui-monospace, "Cascadia Mono", monospace;
   /* tailles : 14 note · 17 texte · 21 titre de bloc · 28 · 40 titre de section · 56 titre de page. Rien d'autre. Graisses : 400 et 600. */
-  --t-s: 15px; --t-m: 17px; --t-l: 21px; --t-xl: clamp(21px, 2.4vw, 28px);
-  --t-2xl: clamp(28px, 3.4vw, 40px); --t-3xl: clamp(40px, 4.6vw, 64px);
+  --t-s: .9375rem; --t-p: 1rem; --t-m: 1.0625rem; --t-l: 1.3125rem; --t-xl: clamp(1.3125rem, 2.4vw, 1.75rem);
+  --t-2xl: clamp(1.75rem, 3.4vw, 2.5rem); --t-3xl: clamp(min(2.5rem, 12.5vw), 4.6vw, 4rem);
   /* rayons : carte · élément dans une carte · pilule (ce qui se clique) */
   --radius: 24px; --radius-m: 12px; --pill: 999px;
   /* espaces : 4 8 12 16 24 32 48 64 96 */
@@ -24,27 +24,28 @@
 /* paper : page · paper-2 : surface claire posée dessus · paper-3 : sable, zones secondaires */
 [data-theme="papier"] {
   color-scheme: light;
-  --paper: oklch(94.5% .02 76); --paper-2: oklch(98.7% .009 82); --paper-3: oklch(91.5% .025 72);
-  --ink: oklch(20% .03 42); --ink-2: oklch(29% .032 44); --muted: oklch(36% .035 48);
-  --rule: oklch(24% .03 42 / .2);
-  --accent: oklch(47% .125 40); --accent-ink: oklch(98.5% .012 80);
-  --ok: oklch(37% .09 147); --ok-soft: oklch(90.5% .05 142);
+  /* 25.12 вариант A : fond chaux, une carte claire, un sable pour les zones, un seul accent (terre cuite du logo) */
+  --paper: #f7f1e8; --paper-2: #fefcf8; --paper-3: #ede5d9; --chip: #ede5d9; --soft: #f8e9e0;
+  --ink: #231d19; --ink-2: #3d3531; --muted: #6b625b;
+  --rule: rgb(35 29 25 / .11);
+  --accent: #a9400f; --accent-ink: #fff8f3;
+  --ok: #2c5e3a; --ok-soft: #e1eee0;
   --wait: oklch(37% .08 62); --wait-soft: oklch(89% .075 80);
   --nuit: oklch(27% .025 45);
-  --head: oklch(93% .022 72); --now: oklch(94% .04 80); --tag: oklch(93% .035 50); --tag-ink: oklch(40% .11 40); --panel: oklch(92.5% .03 55);
-  --ombre: 2px 4px 12px oklch(24% .03 42 / .08);
+  --head: var(--paper-2); --now: var(--soft); --tag: var(--soft); --tag-ink: var(--accent); --panel: oklch(92.5% .03 55);
+  --ombre: 0 1px 2px oklch(25% .02 60 / .05), 0 16px 40px -16px oklch(25% .02 60 / .14);
 }
 /* sombre : pas une inversion. Trois hauteurs (page 19 %, bande 23 %, carte 28 %), texte crème, accent réservé à l'action */
 [data-theme="ardoise"] {
   color-scheme: dark;
-  --paper: oklch(19% .012 50); --paper-2: oklch(28% .018 52); --paper-3: oklch(23% .014 50);
-  --ink: oklch(94% .022 82); --ink-2: oklch(87% .02 78); --muted: oklch(77% .022 72);
-  --rule: oklch(94% .022 82 / .2);
-  --accent: oklch(72% .125 50); --accent-ink: oklch(18% .025 45);
+  --paper: oklch(19% .012 50); --paper-2: oklch(27% .016 52); --paper-3: oklch(23% .014 50); --chip: oklch(33% .018 55); --soft: oklch(33% .04 45);
+  --ink: oklch(94% .016 80); --ink-2: oklch(84% .018 72); --muted: oklch(73% .018 65);
+  --rule: oklch(94% .016 80 / .13);
+  --accent: oklch(72% .13 45); --accent-ink: oklch(18% .025 45);
   --ok: oklch(82% .1 145); --ok-soft: oklch(34% .05 148);
   --wait: oklch(87% .085 82); --wait-soft: oklch(38% .045 72);
   --nuit: oklch(14% .01 48);
-  --head: oklch(33% .02 52); --now: oklch(34% .028 68); --tag: oklch(37% .035 55); --tag-ink: oklch(90% .05 70); --panel: oklch(25% .022 50);
+  --head: var(--paper-2); --now: var(--soft); --tag: var(--soft); --tag-ink: oklch(83% .09 50); --panel: oklch(25% .022 50);
   --ombre: 0 0 transparent; /* sombre : la hauteur vient de la surface, pas d'une ombre */
 }
 /* surface sombre dans les deux thèmes : démo, total, contact, pied de page */
@@ -75,11 +76,13 @@ a:hover { color: var(--accent); }
 .sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* ---------- boutons ---------- */
-.key { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border: 0; border-radius: var(--pill); background: var(--paper-3); color: var(--ink); font: 600 var(--t-m)/1.2 var(--font-body); text-align: center; text-decoration: none; cursor: pointer; transition: background-color .15s ease-out, transform .15s ease-out; }
+.key { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border: 0; border-radius: var(--pill); background: var(--paper-3); color: var(--ink); font: 600 var(--t-m)/1.2 var(--font-body); text-align: center; text-decoration: none; cursor: pointer; transition: background-color .15s ease-out, transform .15s ease-out, box-shadow .15s ease-out; }
 .key:active { transform: scale(.98); }
 .key:hover { color: var(--ink); background: color-mix(in oklab, var(--paper-3) 88%, var(--ink)); }
 .key--main { background: var(--accent); color: var(--accent-ink); }
-.key--main:hover { color: var(--accent-ink); background: color-mix(in oklab, var(--accent) 86%, var(--ink)); }
+.key--main:hover { color: var(--accent-ink); background: color-mix(in oklab, var(--accent) 72%, var(--ink)); }
+@media (hover: hover) { .key--main:hover { transform: translateY(-2px); box-shadow: 0 8px 18px -8px color-mix(in oklab, var(--ink) 55%, transparent); } }
+.key--main:active { transform: scale(.98); }
 
 /* ---------- en-tête ---------- */
 .nav { position: sticky; top: 0; z-index: 20; background: var(--paper); }
@@ -87,6 +90,7 @@ a:hover { color: var(--accent); }
 .word { display: flex; align-items: center; gap: 12px; min-height: 44px; color: var(--ink); font: 600 var(--t-l)/1.05 var(--font-display); letter-spacing: -.02em; text-decoration: none; }
 .word:hover { color: var(--ink); }
 .word svg { width: 36px; height: 36px; flex: none; }
+[data-theme="papier"] .word .tile { fill: #a9400f; }
 .nav nav { display: flex; align-items: center; gap: 24px; font-size: var(--t-s); }
 .nav nav a:not(.key) { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--ink-2); text-decoration: none; }
 .nav nav a:not(.key):hover { color: var(--ink); text-decoration: underline; }
@@ -127,13 +131,13 @@ details p { margin: 0 0 24px; max-width: 62ch; }
 footer { font-size: var(--t-s); }
 footer .legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding: 24px 0 32px; }
 footer p { display: flex; flex-wrap: wrap; align-items: center; column-gap: 16px; margin: 0; }
-footer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-2); }
+footer a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--ink-2); }
 footer a:hover { color: var(--ink); }
 
 /* ---------- pages de texte ---------- */
 .doc { padding-top: 64px; padding-bottom: 96px; }
 .doc .col { max-width: 760px; }
-.doc h1 { margin: 0 0 16px; font-size: var(--t-2xl); line-height: 1.04; letter-spacing: -.03em; text-wrap: balance; }
+.doc h1 { margin: 0 0 16px; font-size: var(--t-2xl); line-height: 1.15; letter-spacing: -.03em; text-wrap: balance; }
 .doc h2 { margin: 48px 0 12px; font-size: var(--t-l); line-height: 1.25; letter-spacing: -.01em; }
 .doc p, .doc li { max-width: 62ch; }
 .doc p { margin: 0 0 16px; }
@@ -169,3 +173,30 @@ footer a:hover { color: var(--ink); }
   html { scroll-behavior: auto; }
   *, ::before, ::after { transition: none !important; animation: none !important; }
 }
+/* 25.12 стандарт 04 */
+.wrap { padding-left: max(32px, env(safe-area-inset-left)); padding-right: max(32px, env(safe-area-inset-right)); }
+@media (max-width: 560px) { .wrap { padding-left: max(24px, env(safe-area-inset-left)); padding-right: max(24px, env(safe-area-inset-right)); } }
+.doc .after a, main.wrap > p > a { display: inline-flex; align-items: center; min-height: 44px; }
+summary:hover, .replay:hover { background-color: color-mix(in oklab, var(--ink) 8%, transparent); }
+:is(a:not(.key), summary, .replay):active { background-color: color-mix(in oklab, var(--ink) 10%, transparent); }
+@supports (corner-shape: squircle) {
+  .toc { corner-shape: squircle; border-radius: calc(var(--radius) * 1.6); }
+}
+/* texte à 200 % : rien de coupé */
+.nav .wrap, .nav nav { flex-wrap: wrap; }
+main :is(p, a, summary, li) { overflow-wrap: anywhere; }
+main.wrap > p { margin-block: 16px; }
+/* Couleurs : ivoire, graphite, sauge (палитра F3) */
+:root[data-theme="papier"]{--paper:#faf9f5;--paper-2:#fefefc;--paper-3:#efede6;--chip:#efede6;--soft:#fbeae0;--ink:#141413;--ink-2:#353431;--muted:#64625c;--nuit:#1d1c1a;--ok:#2c5e3a;--ok-soft:#e2efe2;--rule:rgb(20 20 19 / .11);}
+:root[data-theme="ardoise"]{--paper:#141413;--paper-2:#232321;--paper-3:#1b1b19;--chip:#31302d;--soft:#44291d;--ink:#f4f3ee;--ink-2:#d6d4cd;--muted:#a5a39a;--nuit:#0a0a09;--ok:#9ed4a4;--ok-soft:#27412b;--rule:rgb(244 243 238 / .13);}
+.nuit, footer{--ink:#f6f5f0;--ink-2:#dad8d0;--muted:#b5b3aa;--paper-3:#33322f;--rule:color-mix(in srgb, #f6f5f0 20%, transparent);}
+:root[data-theme="papier"] .hero .stage::before{background:#aebc8f;}
+:root[data-theme="papier"] .nuit, :root[data-theme="papier"] footer{--nuit:#232b19;background:#232b19;--paper-3:color-mix(in oklab,#232b19 86%,#fff);}
+:root[data-theme="papier"] .bande, :root[data-theme="papier"] .garantie, :root[data-theme="papier"] .schema .bloc, :root[data-theme="papier"] .droits dt svg{background-color:#ecefe0;}
+:root[data-theme="papier"] .garantie .sceau{box-shadow:inset 0 0 0 4px #ecefe0, inset 0 0 0 80px var(--paper-2);border-color:#4b5a30;}
+:root[data-theme="papier"] .noeud:not(.relance .noeud):not(li:last-child .noeud){color:#4b5a30;border-color:#4b5a30;}
+:root[data-theme="ardoise"] .hero .stage::before{background:#34422a;}
+:root[data-theme="ardoise"] .nuit, :root[data-theme="ardoise"] footer{--nuit:#151a0e;background:#151a0e;--paper-3:color-mix(in oklab,#151a0e 86%,#fff);}
+:root[data-theme="ardoise"] .bande, :root[data-theme="ardoise"] .garantie, :root[data-theme="ardoise"] .schema .bloc, :root[data-theme="ardoise"] .droits dt svg{background-color:#222719;}
+:root[data-theme="ardoise"] .garantie .sceau{box-shadow:inset 0 0 0 4px #222719, inset 0 0 0 80px var(--paper-2);border-color:#b4c79a;}
+:root[data-theme="ardoise"] .noeud:not(.relance .noeud):not(li:last-child .noeud){color:#b4c79a;border-color:#b4c79a;}

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Devis sans oubli — Relance de devis pour artisans</title>
 <meta name="description" content="Accusé de réception, relances des devis après 3 et 7 jours, résumé le matin. Installé dans votre Gmail et votre Google Sheets. À partir de 99 € d'installation + 14 €/mois, sans engagement. Île-de-France.">
-<meta name="theme-color" content="#f6ebdd">
+<meta name="theme-color" content="#faf9f5">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -17,14 +17,16 @@
 <meta property="og:description" content="Accusé de réception, relances après 3 et 7 jours, résumé le matin. Dans votre Gmail et votre Google Sheets.">
 <meta property="og:url" content="https://devis-sans-oubli.github.io/">
 <link rel="canonical" href="https://devis-sans-oubli.github.io/">
-<script>(function(){var q=window.matchMedia('(prefers-color-scheme: light)'),r=document.documentElement;function a(){var s=null;try{s=localStorage.getItem('theme')}catch(e){}var t=s==='papier'||s==='ardoise'?s:'papier';r.setAttribute('data-theme',t);document.querySelector('meta[name="theme-color"]').setAttribute('content',t==='papier'?'#f6ebdd':'#130d0a')}a();if(q.addEventListener)q.addEventListener('change',a)})();</script>
+<script>(function(){var q=window.matchMedia('(prefers-color-scheme: light)'),r=document.documentElement;function a(){var s=null;try{s=localStorage.getItem('theme')}catch(e){}var t=s==='papier'||s==='ardoise'?s:'papier';r.setAttribute('data-theme',t);document.querySelector('meta[name="theme-color"]').setAttribute('content',t==='papier'?'#faf9f5':'#141413')}a();if(q.addEventListener)q.addEventListener('change',a)})();</script>
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Devis sans oubli">
 <meta name="twitter:title" content="Devis sans oubli">
 <meta property="og:image:alt" content="Devis sans oubli : relances de devis automatiques dans Gmail">
 <meta name="twitter:image" content="https://devis-sans-oubli.github.io/img/og-dso.png">
-<link rel="stylesheet" href="page.css?v=2412d">
-<link rel="stylesheet" href="home.css?v=2412k">
+<link rel="preload" href="fonts/red-hat-text-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="page.css?v=2612a">
+<link rel="stylesheet" href="home.css?v=2612a">
 <noscript><style>.replay, .js-only { display: none !important; }</style></noscript>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Devis sans oubli","provider":{"@type":"Organization","name":"Devis sans oubli","url":"https://devis-sans-oubli.github.io/","telephone":"+33762232025"},"areaServed":"Île-de-France","serviceType":"Automatisation Gmail pour artisans du bâtiment","offers":{"@type":"Offer","price":"99","priceCurrency":"EUR","description":"Installation, puis abonnement de 14 € par mois, sans engagement"}}</script>
 </head>
@@ -53,26 +55,27 @@
 <section class="hero">
   <div class="wrap">
     <div class="pitch">
-      <h1>Vos devis relancés à&nbsp;votre&nbsp;place.</h1>
+      <h1>Vos devis relancés <span>à&nbsp;votre&nbsp;place.</span></h1>
       <p class="lead">Pour les artisans&nbsp;: un outil dans votre Gmail relance à 3 et 7&nbsp;jours le client qui ne répond pas, et s'arrête s'il répond par e-⁠mail.</p>
       <p class="cost">99&nbsp;€ d'installation, puis&nbsp;14&nbsp;€/mois <span>Sans engagement. Gmail uniquement, dès janvier 2027. Vous gardez votre logiciel de devis.</span></p>
+      <p class="pilot-line"><a href="#tarifs">2&nbsp;places pilotes en janvier&nbsp;: même prix, payé en deux fois (49&nbsp;€, puis 64&nbsp;€ si vous continuez).</a></p>
       <div class="actions">
         <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Être recontacté</a>
         <a class="link tel" href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a>
       </div>
       <p class="fine">C'est moi, Roman, qui l'installe, en Île-de-France ou en visio. Le bouton ouvre un formulaire Google&nbsp;: réponse sous 48&nbsp;h ouvrées, rien à payer avant janvier.</p>
-      <p class="pilot-line"><a href="#tarifs">2&nbsp;places pilotes en janvier&nbsp;: 49&nbsp;€ pour essayer un mois, puis 64&nbsp;€ si vous continuez, et 14&nbsp;€/mois ensuite.</a></p>
     </div>
     <div class="stage" id="scene">
       <div class="sheet">
         <div class="sheet-head"><b>Suivi des devis</b><span>Compte de démonstration</span></div>
-        <table>
-          <thead><tr><th>Client</th><th class="trav">Travaux</th><th>Envoyé le</th><th>Statut</th></tr></thead>
-          <tbody>
-            <tr><td>Julie Bernard</td><td class="trav">Mise aux normes</td><td>—</td><td><span class="st">Devis à préparer</span></td></tr>
-            <tr class="now"><td>Claire Rousseau</td><td class="trav">Rénovation</td><td class="num">05/01</td><td><span class="st st-wait">Relance à 3 jours</span></td></tr>
-            <tr><td>Thomas Lefèvre</td><td class="trav">Installation</td><td class="num">01/01</td><td><span class="st st-wait">Relance à 7 jours</span></td></tr>
-            <tr><td>Nadia Haddad</td><td class="trav">Dépannage</td><td class="num">27/12</td><td><span class="st st-ok">Gagné</span></td></tr>
+        <table role="table">
+          <caption class="sr">Exemple de suivi des devis, compte de démonstration</caption>
+          <thead role="rowgroup"><tr role="row"><th role="columnheader">Client</th><th class="trav" role="columnheader">Travaux</th><th role="columnheader"><span>Envoyé le</span></th><th role="columnheader">Statut</th></tr></thead>
+          <tbody role="rowgroup">
+            <tr role="row"><td role="cell">Julie Bernard</td><td role="cell" class="trav">Mise aux normes</td><td role="cell">—</td><td role="cell"><span class="st">Devis à préparer</span></td></tr>
+            <tr role="row" class="now"><td role="cell">Claire Rousseau</td><td role="cell" class="trav">Rénovation</td><td role="cell" class="num">05/01</td><td role="cell"><span class="st st-wait">Relance à 3 jours</span></td></tr>
+            <tr role="row"><td role="cell">Thomas Lefèvre</td><td role="cell" class="trav">Installation</td><td role="cell" class="num">01/01</td><td role="cell"><span class="st st-wait">Relance à 7 jours</span></td></tr>
+            <tr role="row"><td role="cell">Nadia Haddad</td><td role="cell" class="trav">Dépannage</td><td role="cell" class="num">27/12</td><td role="cell"><span class="st st-ok">Gagné</span></td></tr>
           </tbody>
         </table>
         <div class="sheet-foot"><button class="replay" id="pause" type="button" aria-label="Mettre l'animation en pause">Pause</button><span class="temps js-only" aria-hidden="true"><i></i><i class="on"></i><i></i></span></div>
@@ -109,12 +112,12 @@
 <section id="devis">
   <div class="wrap">
     <h2>Après l'envoi, jour par jour.</h2>
-    <ol class="pas jours trait">
-          <li><b>Jour 0</b><span>Votre devis part, la ligne passe sur «&nbsp;Devis envoyé&nbsp;».</span></li>
-          <li><b>Jour 3</b><span>Première relance, depuis votre Gmail.</span></li>
-          <li><b>Jour 7</b><span>Deuxième et dernière relance.</span></li>
-          <li class="fin"><b>Il répond</b><span>S'il répond par e-⁠mail, les relances s'arrêtent. S'il appelle ou envoie un SMS, changez le statut.</span></li>
-        </ol>
+    <ol class="pas jours trait jalons">
+      <li><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.500z"/></svg></i><b>Jour 0</b><span>Votre devis part, la ligne passe sur «&nbsp;Devis envoyé&nbsp;».</span></li>
+      <li class="relance"><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg></i><b>Jour 3</b><span>Première relance, depuis votre Gmail.</span></li>
+      <li class="relance"><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg></i><b>Jour 7</b><span>Deuxième et dernière relance.</span></li>
+      <li class="fin"><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><b>Il répond</b><span>S'il répond par e-⁠mail, les relances s'arrêtent. S'il appelle ou envoie un SMS, changez le statut.</span></li>
+    </ol>
     <p class="pdf">Devis envoyé en PDF depuis votre Gmail&nbsp;? L'outil peut le repérer et noter l'envoi, ou vous demander de confirmer. Sinon, vous passez la ligne sur «&nbsp;Devis envoyé&nbsp;».</p>
     <details class="cas-devis"><summary>Demandes reçues et point du matin</summary><p>Une demande par le formulaire s'inscrit seule dans le tableau et reçoit un accusé de réception en 1&nbsp;minute&nbsp;; pour une demande arrivée par e-⁠mail, mettez-lui un libellé Gmail. Chaque matin vers 07:30, un résumé vous dit qui a répondu.</p></details>
   </div>
@@ -163,9 +166,14 @@
         </div></div>
       </div>
       <div class="garantie" id="garantie">
-        <div class="gar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 2.8v5.4c0 4.6-3.1 8-7.5 9.8-4.4-1.800-7.500-5.200-7.500-9.800V5.800z"/><path d="m8.800 11.800 2.300 2.300 4.200-4.400"/></svg><div>
+        <div class="gar"><p class="sceau" aria-hidden="true"><b>7</b><span>jours</span></p><div>
         <h3>Garantie de bon fonctionnement · 7&nbsp;jours</h3>
-        <p>Si l'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation, du fait de mon travail, et que vous me le signalez par écrit dans ces 7&nbsp;jours, puis que le problème n'est pas corrigé dans les 7&nbsp;jours après votre signalement écrit, je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>).</p><p>En dehors de ce cas, les corrections sont comprises dans l'abonnement.</p>
+        <dl>
+          <div><dt>Couvert</dt><dd>L'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation, du fait de mon travail.</dd></div>
+          <div><dt>À faire</dt><dd>Me le signaler par écrit dans ces 7&nbsp;jours&nbsp;; j'ai ensuite 7&nbsp;jours pour corriger.</dd></div>
+          <div><dt>Sinon</dt><dd>Je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>).</dd></div>
+        </dl>
+        <p>En dehors de ce cas, les corrections sont comprises dans l'abonnement.</p>
         </div></div>
         <div class="inclus">
           <p>L'abonnement comprend les corrections quand Google change quelque chose, l'aide par e-⁠mail aux heures ouvrées et une petite modification de texte par mois.</p>
@@ -177,17 +185,19 @@
 </section>
 
 <section class="pilote" id="tarifs">
-  <div class="wrap"><div class="panneau">
+  <div class="wrap">
     <h2>Offre pilote&nbsp;: 2&nbsp;places en janvier 2027</h2>
+    <div class="panneau">
     <p class="sub">Ce n'est pas un logiciel que vous installez seul&nbsp;: je le mets en place dans votre Gmail, avec vos textes, et je vérifie le premier envoi avec vous.</p>
-    <ol class="pas trois trait">
-      <li><b>49&nbsp;€</b><span>À l'installation, 1<sup>er</sup> mois compris.</span></li>
-      <li><b>64&nbsp;€</b><span>Après un appel de bilan de 20&nbsp;min au bout d'un mois, si vous continuez. Sinon, rien de plus.</span></li>
-      <li><b>14&nbsp;€</b><span>Par mois. Si vous continuez, le 2<sup>e</sup> mois coûte 78&nbsp;€ (64&nbsp;€ + 14&nbsp;€), puis 14&nbsp;€.</span></li>
+    <p class="sub meme">Outil de base seul. Même total qu'au tarif habituel (113&nbsp;€, soit 99&nbsp;€ + 14&nbsp;€). La différence&nbsp;: vous essayez un mois pour 49&nbsp;€, et les 64&nbsp;€ ne sont dus que si vous continuez.</p>
+    <ol class="pas trois trait jalons">
+      <li class="relance"><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></i><em>Mois 1</em><b>49&nbsp;€</b><span>Installation comprise.</span></li>
+      <li class="relance"><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><em>Mois 2</em><b>78&nbsp;€</b><span>Soit 64&nbsp;€ + 14&nbsp;€, seulement si vous continuez, après un appel de bilan de 20&nbsp;min. Sinon, rien de plus.</span></li>
+      <li><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12a7 7 0 1 1-2.100-5M19 3v4.500h-4.500"/></svg></i><em>Ensuite</em><b>14&nbsp;€<small>/mois</small></b><span>Sans engagement.</span></li>
     </ol>
     <div class="pilote-pied">
       <a class="key key--main js-form" data-pilot="1" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
-      <div><p class="fine">Outil de base seul. Même total qu'au tarif habituel (113&nbsp;€, soit 99&nbsp;€ + 14&nbsp;€). La différence&nbsp;: vous essayez un mois pour 49&nbsp;€, et les 64&nbsp;€ ne sont dus que si vous continuez.</p><p class="fine">En échange, quelques lignes d'avis honnêtes, publiées seulement avec votre accord. Pas encore d'avis clients&nbsp;: ces deux places sont les premières. <a href="cgv.html#a2">Conditions&nbsp;: article&nbsp;2 des CGV</a>. Formulaire Google · réponse sous 48&nbsp;h ouvrées.</p></div>
+      <div><p class="fine">En échange, quelques lignes d'avis honnêtes, publiées seulement avec votre accord. Pas encore d'avis clients&nbsp;: ces deux places sont les premières. <a href="cgv.html#a2">Conditions&nbsp;: article&nbsp;2 des CGV</a>. Formulaire Google · réponse sous 48&nbsp;h ouvrées.</p></div>
     </div>
   </div></div>
 </section>
@@ -195,11 +205,11 @@
 <section class="duo bande" id="deroule">
   <div class="wrap">
     <h2>Comment ça se passe</h2>
-    <ol class="pas etapes">
-      <li><b>Échange</b><span>Par téléphone, e-⁠mail, SMS ou WhatsApp, comme vous préférez&nbsp;: comment vous gérez vos devis, ce que fait l'outil.</span></li>
-      <li><b>Accord</b><span>Bon de commande signé à partir du 1<sup>er</sup> janvier 2027, puis paiement par Stripe (carte ou prélèvement).</span></li>
-      <li><b>1&nbsp;séance</b><span>J'installe l'outil avec vous, en visio ou sur place&nbsp;: vos textes, un premier envoi vérifié, et 15&nbsp;minutes pour vous montrer.</span></li>
-      <li><b>2&nbsp;semaines</b><span>J'ajuste les textes et les délais.</span></li>
+    <ol class="pas etapes jalons">
+      <li><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg></i><b>Échange</b><span>Par téléphone, e-⁠mail, SMS ou WhatsApp, comme vous préférez&nbsp;: comment vous gérez vos devis, ce que fait l'outil.</span></li>
+      <li><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16zM13.500 6.500l4 4"/></svg></i><b>Accord</b><span>Bon de commande signé à partir du 1<sup>er</sup> janvier 2027, puis paiement par Stripe (carte ou prélèvement).</span></li>
+      <li><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></i><b>1&nbsp;séance</b><span>J'installe l'outil avec vous, en visio ou sur place&nbsp;: vos textes, un premier envoi vérifié, et 15&nbsp;minutes pour vous montrer.</span></li>
+      <li><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/></svg></i><b>2&nbsp;semaines</b><span>J'ajuste les textes et les délais.</span></li>
     </ol>
     <details class="cas"><summary>Cas particulier&nbsp;: rétractation</summary><p>Cas particulier (5 salariés au plus, signature en ma présence, hors de mon établissement)&nbsp;: aucun paiement ni installation avant la fin du délai de rétractation, sauf demande expresse de votre part lorsque la loi le permet.</p></details>
   </div>
@@ -208,6 +218,19 @@
 <section class="duo acces" id="acces">
   <div class="wrap">
     <h2>Ce que l'outil peut faire dans votre compte</h2>
+    <figure class="schema">
+      <figcaption>Vos données restent chez vous</figcaption>
+      <div class="flux">
+        <div class="chez"><span class="chez-nom">Votre compte Google</span>
+          <p class="bloc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg><b>Gmail et tableau</b><span>vos devis, vos clients</span></p>
+          <i class="fleche double" aria-hidden="true"></i>
+          <p class="bloc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.100-5M19 3v4.500h-4.500"/></svg><b>L'outil</b><span>un script dans votre compte</span></p>
+        </div>
+        <div class="lien"><span>relances</span><i class="fleche" aria-hidden="true"></i></div>
+        <p class="bloc client"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.500 4.500-6 8-6s7 1.500 8 6"/></svg><b>Votre client</b><span>reçoit un e-⁠mail de vous</span></p>
+      </div>
+      <p class="moi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span><b>Chez moi&nbsp;: rien.</b> Pas de serveur, et je ne lis pas vos e-⁠mails.</span></p>
+    </figure>
     <dl class="droits">
       <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Il peut</dt><dd>Lire, rédiger et envoyer des e-⁠mails, modifier son tableau et son formulaire Google (Google affiche ce droit pour tous vos formulaires), travailler en votre absence (relances, résumé du matin).</dd></div>
       <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h12"/></svg>Il ne fait pas</dt><dd>Supprimer vos e-⁠mails&nbsp;: le code ne contient aucune commande de suppression.</dd></div>
@@ -256,7 +279,7 @@
 </main>
 
 <div class="barre js-only" id="barre">
-  <p><span>Premier paiement</span><b id="barre-tot">113&nbsp;€</b><span id="barre-mois">puis 14&nbsp;€/mois</span></p>
+  <p><span>Installation + 1<sup>er</sup> mois</span><b id="barre-tot">113&nbsp;€</b><span id="barre-mois">puis 14&nbsp;€/mois</span></p>
   <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Être recontacté</a>
 </div>
 
@@ -288,7 +311,7 @@
     texte.split('').forEach(function (c, i) {
       var s = document.createElement('span'); s.textContent = c; el.appendChild(s);
       if (c === avant[i]) return;
-      var t = { duration: 420, delay: i * 50, easing: 'cubic-bezier(.22, 1, .36, 1)', fill: 'both' };
+      var t = { duration: 400, delay: i * 50, easing: 'cubic-bezier(.22, 1, .36, 1)', fill: 'both' };
       s.className = 'roule'; s.textContent = '';
       var neuf = document.createElement('span'), vieux = document.createElement('span');
       neuf.textContent = c; vieux.textContent = avant[i]; vieux.className = 'vieux'; s.append(neuf, vieux);
@@ -299,7 +322,7 @@
   }
   function eclat(el) {
     if (calme.matches || !el.animate) return;
-    el.animate([{ backgroundColor: 'color-mix(in oklab, var(--accent) 45%, transparent)' }, { backgroundColor: 'transparent' }], { duration: 900, easing: 'ease-out' });
+    el.animate([{ backgroundColor: 'color-mix(in oklab, var(--accent) 45%, transparent)' }, { backgroundColor: 'transparent' }], { duration: 400, easing: 'ease-out' });
   }
   function maj() {
     var choix = Array.from(form.querySelectorAll('[name="ajout"]:checked'), function (c) { return c.value; });
@@ -328,11 +351,14 @@
   maj();
 
   /* barre du bas (petits écrans) : seulement tant que la somme est plus bas que l'écran */
-  var offre = false, avantTotal = false, pilote = false;
+  var offre = false, avantTotal = false, pilote = false, boutons = new Set();
   if ('IntersectionObserver' in window) {
-    var voir = function () { var la = offre && avantTotal && !pilote; barre.classList.toggle('la', la); document.documentElement.classList.toggle('avec-barre', la); };
+    var voir = function () { var la = offre && avantTotal && !pilote && !boutons.size; barre.classList.toggle('la', la); document.documentElement.classList.toggle('avec-barre', la); };
     var vus = new Map(), io = new IntersectionObserver(function (e) { e.forEach(function (x) { vus.set(x.target, x.isIntersecting); }); offre = Array.from(vus.values()).indexOf(true) > -1; voir(); }, { rootMargin: '0px 0px -45% 0px' });
     io.observe(form); io.observe(document.getElementById('devis'));
+    /* une seule action principale à l'écran : la barre s'efface dès qu'un autre bouton principal est visible */
+    var bo = new IntersectionObserver(function (e) { e.forEach(function (x) { boutons[x.isIntersecting ? 'add' : 'delete'](x.target); }); voir(); });
+    document.querySelectorAll('main .key--main').forEach(function (b) { bo.observe(b); });
     /* l'offre pilote a son propre prix : la barre du tarif habituel s'efface dès qu'elle arrive */
     new IntersectionObserver(function (e) { pilote = e[0].isIntersecting; voir(); }, { rootMargin: '0px 0px -30% 0px' }).observe(document.getElementById('tarifs'));
     new IntersectionObserver(function (e) { avantTotal = !e[0].isIntersecting && e[0].boundingClientRect.top > 0; voir(); }, { rootMargin: '0px 0px -84px 0px', threshold: 1 }).observe(tot.parentNode);
@@ -371,6 +397,21 @@
   });
 })();
 
+/* Menu : la section à l'écran est marquée. */
+(function () {
+  var liens = document.querySelectorAll('.nav nav a[href^="#"]'), prevu = false;
+  var sections = document.querySelectorAll('main section[id]'), de = { tarifs: 'prix' };
+  function marque() {
+    prevu = false;
+    var id = '', seuil = innerHeight * .4;
+    sections.forEach(function (s) { if (s.getBoundingClientRect().top <= seuil) id = de[s.id] || s.id; });
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) id = 'contact';
+    liens.forEach(function (a) { if (a.hash === '#' + id) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+  }
+  addEventListener('scroll', function () { if (!prevu) { prevu = true; requestAnimationFrame(marque); } }, { passive: true });
+  marque();
+})();
+
 /* Thème clair ou sombre */
 (function () {
   var root = document.documentElement, btn = document.getElementById('mode'), m = document.querySelector('meta[name="theme-color"]');
@@ -380,7 +421,7 @@
   btn.addEventListener('click', function () {
     var next = clair() ? 'ardoise' : 'papier';
     root.setAttribute('data-theme', next);
-    m.setAttribute('content', next === 'papier' ? '#f6ebdd' : '#130d0a');
+    m.setAttribute('content', next === 'papier' ? '#faf9f5' : '#141413');
     label();
     try { localStorage.setItem('theme', next); } catch (e) {}
   });
@@ -393,7 +434,7 @@
   var calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
   function etat(i, classe, mot) {
     var s = lignes[i].querySelector('.st'); s.className = 'st ' + classe; s.textContent = mot;
-    if (!calme && s.animate) s.animate([{ transform: 'scale(.86)', opacity: .2 }, { transform: 'scale(1.05)', opacity: 1, offset: .6 }, { transform: 'none' }], { duration: 420, easing: 'ease-out' });
+    if (!calme && s.animate) s.animate([{ transform: 'scale(.86)', opacity: .2 }, { transform: 'scale(1.05)', opacity: 1, offset: .6 }, { transform: 'none' }], { duration: 400, easing: 'ease-out' });
   }
   function ligne(i) { Array.from(lignes).forEach(function (l, k) { l.classList.toggle('now', k === i); }); }
   function temoin(i) { temps.forEach(function (t, k) { t.classList.toggle('on', k === i); }); }
