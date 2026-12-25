@@ -68,7 +68,7 @@ p, li { text-wrap: pretty; }
 b { font-weight: 600; color: var(--ink); }
 sup { line-height: 0; }
 a { color: var(--ink); text-underline-offset: 4px; }
-a:hover { color: var(--accent); }
+@media (hover: hover) { a:hover { color: var(--accent); } }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .wrap { width: 100%; max-width: 1264px; margin: 0 auto; padding: 0 32px; }
 .skip { position: absolute; left: -999px; top: 8px; z-index: 50; padding: 12px 16px; border-radius: var(--radius-m); background: var(--paper-2); color: var(--ink); }
@@ -78,9 +78,9 @@ a:hover { color: var(--accent); }
 /* ---------- boutons ---------- */
 .key { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border: 0; border-radius: var(--pill); background: var(--paper-3); color: var(--ink); font: 600 var(--t-m)/1.2 var(--font-body); text-align: center; text-decoration: none; cursor: pointer; transition: background-color .15s ease-out, transform .15s ease-out, box-shadow .15s ease-out; }
 .key:active { transform: scale(.98); }
-.key:hover { color: var(--ink); background: color-mix(in oklab, var(--paper-3) 88%, var(--ink)); }
+@media (hover: hover) { .key:hover { color: var(--ink); background: color-mix(in oklab, var(--paper-3) 88%, var(--ink)); } }
 .key--main { background: var(--accent); color: var(--accent-ink); }
-.key--main:hover { color: var(--accent-ink); background: color-mix(in oklab, var(--accent) 72%, var(--ink)); }
+@media (hover: hover) { .key--main:hover { color: var(--accent-ink); background: color-mix(in oklab, var(--accent) 72%, var(--ink)); } }
 @media (hover: hover) { .key--main:hover { transform: translateY(-2px); box-shadow: 0 8px 18px -8px color-mix(in oklab, var(--ink) 55%, transparent); } }
 .key--main:active { transform: scale(.98); }
 
@@ -88,12 +88,12 @@ a:hover { color: var(--accent); }
 .nav { position: sticky; top: 0; z-index: 20; background: var(--paper); }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 68px; }
 .word { display: flex; align-items: center; gap: 12px; min-height: 44px; color: var(--ink); font: 600 var(--t-l)/1.05 var(--font-display); letter-spacing: -.02em; text-decoration: none; }
-.word:hover { color: var(--ink); }
+@media (hover: hover) { .word:hover { color: var(--ink); } }
 .word svg { width: 36px; height: 36px; flex: none; }
 [data-theme="papier"] .word .tile { fill: #a9400f; }
 .nav nav { display: flex; align-items: center; gap: 24px; font-size: var(--t-s); }
 .nav nav a:not(.key) { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--ink-2); text-decoration: none; }
-.nav nav a:not(.key):hover { color: var(--ink); text-decoration: underline; }
+@media (hover: hover) { .nav nav a:not(.key):hover { color: var(--ink); text-decoration: underline; } }
 .nav nav a[aria-current]:not(.key) { color: var(--ink); text-decoration: underline; text-decoration-thickness: 2px; }
 .nav .key { min-height: 44px; padding: 0 16px; font-size: var(--t-s); white-space: nowrap; }
 .nav .mode { width: 44px; padding: 0; flex: none; }
@@ -132,7 +132,7 @@ footer { font-size: var(--t-s); }
 footer .legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding: 24px 0 32px; }
 footer p { display: flex; flex-wrap: wrap; align-items: center; column-gap: 16px; margin: 0; }
 footer a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--ink-2); }
-footer a:hover { color: var(--ink); }
+@media (hover: hover) { footer a:hover { color: var(--ink); } }
 
 /* ---------- pages de texte ---------- */
 .doc { padding-top: 64px; padding-bottom: 96px; }
@@ -151,7 +151,7 @@ footer a:hover { color: var(--ink); }
 .toc ol { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 32px; counter-reset: t; }
 .toc li { break-inside: avoid; counter-increment: t; }
 .toc a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-2); font-size: var(--t-s); text-decoration: none; }
-.toc a:hover { color: var(--ink); text-decoration: underline; }
+@media (hover: hover) { .toc a:hover { color: var(--ink); text-decoration: underline; } }
 .toc a::before { content: counter(t) "."; flex: none; width: 2.2em; color: var(--muted); font-variant-numeric: tabular-nums; }
 .doc table.prix { width: 100%; margin: 8px 0 24px; border-collapse: collapse; font-size: var(--t-s); }
 .prix th, .prix td { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--rule); color: var(--ink-2); font-weight: 400; text-align: left; font-variant-numeric: tabular-nums; }
@@ -177,8 +177,8 @@ footer a:hover { color: var(--ink); }
 .wrap { padding-left: max(32px, env(safe-area-inset-left)); padding-right: max(32px, env(safe-area-inset-right)); }
 @media (max-width: 560px) { .wrap { padding-left: max(24px, env(safe-area-inset-left)); padding-right: max(24px, env(safe-area-inset-right)); } }
 .doc .after a, main.wrap > p > a { display: inline-flex; align-items: center; min-height: 44px; }
-summary:hover, .replay:hover { background-color: color-mix(in oklab, var(--ink) 8%, transparent); }
-:is(a:not(.key), summary, .replay):active { background-color: color-mix(in oklab, var(--ink) 10%, transparent); }
+@media (hover: hover) { summary:hover, .replay:hover { color: var(--accent); } }
+:is(a:not(.key), summary, .replay):active { opacity: .65; }
 @supports (corner-shape: squircle) {
   .toc { corner-shape: squircle; border-radius: calc(var(--radius) * 1.6); }
 }
@@ -200,3 +200,7 @@ main.wrap > p { margin-block: 16px; }
 :root[data-theme="ardoise"] .bande, :root[data-theme="ardoise"] .garantie, :root[data-theme="ardoise"] .schema .bloc, :root[data-theme="ardoise"] .droits dt svg{background-color:#222719;}
 :root[data-theme="ardoise"] .garantie .sceau{box-shadow:inset 0 0 0 4px #222719, inset 0 0 0 80px var(--paper-2);border-color:#b4c79a;}
 :root[data-theme="ardoise"] .noeud:not(.relance .noeud):not(li:last-child .noeud){color:#b4c79a;border-color:#b4c79a;}
+/* 26.12: без серых прямоугольников при нажатии; кольцо фокуса только с клавиатуры и со скруглением */
+html { -webkit-tap-highlight-color: transparent; }
+summary { border-radius: 6px; }
+@media (pointer: coarse) { p a:not(.key), li a:not(.key), dd a { padding-block: 11px; } }
