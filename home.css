@@ -496,3 +496,11 @@ main > section + section:not(.nuit) { border-top: 1px solid var(--rule); }
 .gar svg { stroke-width: 1.6; }
 .moi svg { stroke-width: 2.4; }
 .garantie .gar dt { color: var(--ink); }
+
+/* Prix : une seule offre, deux montants */
+.prix-nom { margin: 0; padding-bottom: 12px; border-bottom: 1px solid var(--ink-2); color: var(--ink); font: 600 var(--t-l)/1.3 var(--font-display); }
+.prix-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 32px 0 8px; }
+.prix-duo p { margin: 0; }
+.prix-duo b { display: block; color: var(--ink); font: 600 var(--t-3xl)/1 var(--font-display); letter-spacing: -.045em; white-space: nowrap; }
+.prix-duo span { display: block; margin-top: 8px; color: var(--ink-2); }
+#totd strong { color: var(--ink); white-space: nowrap; }
