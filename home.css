@@ -532,3 +532,8 @@ main > section + section:not(.nuit) { border-top: 1px solid var(--rule); }
   .barre b { font-size: 1.25rem; line-height: 1.1; }
   .barre .key { flex: none; min-height: 44px; padding: 0 16px; }
 }
+
+/* 26.12: карточка демо по центру с учётом подложки; в тёмной теме обводка тише */
+@media (min-width: 961px) { .hero .stage { top: 20px; } }
+:root[data-theme="ardoise"] .hero .sheet { box-shadow: 0 0 0 1px rgb(244 243 238 / .045); }
+:root[data-theme="ardoise"] .hero .mail { box-shadow: 0 0 0 1px rgb(244 243 238 / .08); }
