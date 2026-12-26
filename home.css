@@ -349,12 +349,9 @@ footer .wrap { border-top: 0; }
 .pas.jalons b { font-size: var(--t-2xl); }
 .jalons b small { font-size: var(--t-m); font-weight: 400; }
 
-.gar { grid-template-columns: 88px minmax(0, 1fr); gap: 0 24px; }
-.sceau { display: grid; place-content: center; justify-items: center; width: 88px; height: 88px; border-radius: 50%; border: 3px solid var(--ok); box-shadow: inset 0 0 0 4px var(--paper-3), inset 0 0 0 80px var(--ok-soft); color: var(--ok); }
-.sceau b { color: var(--ok); font: 600 var(--t-2xl)/1 var(--font-display); }
-.sceau span { font-size: var(--t-s); font-weight: 600; }
+.gar { grid-template-columns: minmax(0, 1fr); }
 .gar dl { margin: 0 0 12px; }
-.gar dl > div { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-top: 1px solid var(--rule); }
+.gar dl > div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 12px; padding: 10px 0; border-top: 1px solid var(--rule); }
 .gar dt { color: var(--ok); font-weight: 600; }
 .gar dd { margin: 0; }
 
@@ -421,14 +418,12 @@ footer .wrap { border-top: 0; }
 @media (max-width: 420px) { .sheet td:first-child { white-space: normal; } }
 @media (max-width: 374px) {
   .ajouts { --cols: minmax(0, 1fr) 64px 52px; }
-  .ligne-tete > span + span { font-size: .8125rem; letter-spacing: -.01em; }
+  .ligne-tete > span + span { font-size: .875rem; letter-spacing: -.01em; }
 }
 @media (hover: hover) { .ajout label:hover { border-radius: 6px; background: color-mix(in oklab, var(--ink) 5%, transparent); box-shadow: 0 0 0 8px color-mix(in oklab, var(--ink) 5%, transparent); } }
 .choix-demo button:active { background: color-mix(in oklab, var(--ink) 10%, transparent); }
 @media (hover: hover) { .pitch .tel:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; } }
 .film:active .key { transform: scale(.98); }
-.garantie .sceau { border-color: var(--ink-2); box-shadow: inset 0 0 0 4px var(--paper-3), inset 0 0 0 80px var(--paper-2); color: var(--ink); }
-.garantie .sceau b, .garantie .gar dt { color: var(--ink); }
 @supports (corner-shape: squircle) {
   .sheet, .offre, .panneau, .schema, .droits > div, .joindre, .film { corner-shape: squircle; border-radius: calc(var(--radius) * 1.6); }
 }
@@ -445,8 +440,7 @@ footer .wrap { border-top: 0; }
   .ligne-tete > span + span { font-size: var(--t-s); }
 }
 /* colonnes de la garantie en rem : suivent la taille du texte */
-.garantie .sceau { width: 5.5rem; height: 5.5rem; }
-@media (min-width: 961px) { .garantie .gar { grid-template-columns: 5.5rem minmax(0, 1fr); } .garantie .gar dl > div { grid-template-columns: minmax(0, 5rem) minmax(0, 1fr); } }
+
 
 .choix-demo button { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 .barre p { margin-block: 16px; }
@@ -544,3 +538,4 @@ main > section + section:not(.nuit) { border-top: 1px solid var(--rule); }
 .droits dt svg { stroke-width: 2; }
 .gar svg { stroke-width: 1.6; }
 .moi svg { stroke-width: 2.4; }
+.garantie .gar dt { color: var(--ink); }

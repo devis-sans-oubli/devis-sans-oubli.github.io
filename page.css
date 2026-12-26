@@ -202,14 +202,16 @@ main.wrap > p { margin-block: 16px; }
 :root[data-theme="papier"] .hero .stage::before{background:#aebc8f;}
 :root[data-theme="papier"] .nuit, :root[data-theme="papier"] footer{--nuit:#232b19;background:#232b19;--paper-3:color-mix(in oklab,#232b19 86%,#fff);}
 :root[data-theme="papier"] .bande, :root[data-theme="papier"] .garantie, :root[data-theme="papier"] .schema .bloc, :root[data-theme="papier"] .droits dt svg{background-color:#ecefe0;}
-:root[data-theme="papier"] .garantie .sceau{box-shadow:inset 0 0 0 4px #ecefe0, inset 0 0 0 80px var(--paper-2);border-color:#4b5a30;}
 :root[data-theme="papier"] .noeud:not(.relance .noeud):not(li:last-child .noeud){color:#4b5a30;border-color:#4b5a30;}
 :root[data-theme="ardoise"] .hero .stage::before{background:#34422a;}
 :root[data-theme="ardoise"] .nuit, :root[data-theme="ardoise"] footer{--nuit:#151a0e;background:#151a0e;--paper-3:color-mix(in oklab,#151a0e 86%,#fff);}
 :root[data-theme="ardoise"] .bande, :root[data-theme="ardoise"] .garantie, :root[data-theme="ardoise"] .schema .bloc, :root[data-theme="ardoise"] .droits dt svg{background-color:#222719;}
-:root[data-theme="ardoise"] .garantie .sceau{box-shadow:inset 0 0 0 4px #222719, inset 0 0 0 80px var(--paper-2);border-color:#b4c79a;}
 :root[data-theme="ardoise"] .noeud:not(.relance .noeud):not(li:last-child .noeud){color:#b4c79a;border-color:#b4c79a;}
 /* 26.12: без серых прямоугольников при нажатии; кольцо фокуса только с клавиатуры и со скруглением */
 html { -webkit-tap-highlight-color: transparent; }
 summary { border-radius: 6px; }
 @media (pointer: coarse) { p a:not(.key), li a:not(.key), dd a { padding-block: 11px; } }
+
+/* liens dans le texte : zone tactile d'au moins 40px sur téléphone, sans rien déplacer */
+@media (max-width: 720px) { :where(p, dd, li, td, figcaption, address) a:not(.key) { padding-block: 12px; padding-inline: 4px; margin-inline: -4px; }
+  a.word { min-height: 40px; min-width: 40px; } }
