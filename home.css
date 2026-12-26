@@ -521,3 +521,13 @@ main > section + section:not(.nuit) { border-top: 1px solid var(--rule); }
 :root[data-theme="ardoise"] .film .jour { display: none; }
 :root[data-theme="ardoise"] .film img.nuit { display: block; }
 :root[data-theme="ardoise"] .film picture.nuit { display: contents; }
+
+/* barre de prix : une pastille flottante, plus basse */
+@media (max-width: 600px) {
+  .barre { inset: auto 10px calc(10px + env(safe-area-inset-bottom)); flex-wrap: nowrap; gap: 8px; padding: 6px 6px 6px 18px; border: 1px solid var(--rule); border-radius: var(--pill); box-shadow: 0 8px 24px -10px oklch(10% .02 42 / .35); transform: translateY(calc(100% + 24px)); }
+  .barre.la { transform: none; }
+  .barre p { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 6px; margin: 0; padding: 0; font-size: .75rem; line-height: 1.25; }
+  .barre p span:first-child { flex-basis: 100%; color: var(--muted); }
+  .barre b { font-size: 1.25rem; line-height: 1.1; }
+  .barre .key { flex: none; min-height: 44px; padding: 0 16px; }
+}

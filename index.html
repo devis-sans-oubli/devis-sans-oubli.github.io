@@ -355,7 +355,7 @@
   if ('IntersectionObserver' in window) {
     var voir = function () { var la = offre && avantTotal && !pilote && !boutons.size; barre.classList.toggle('la', la); document.documentElement.classList.toggle('avec-barre', la); };
     var vus = new Map(), io = new IntersectionObserver(function (e) { e.forEach(function (x) { vus.set(x.target, x.isIntersecting); }); offre = Array.from(vus.values()).indexOf(true) > -1; voir(); }, { rootMargin: '0px 0px -45% 0px' });
-    io.observe(form); io.observe(document.getElementById('devis'));
+    io.observe(form);
     /* une seule action principale à l'écran : la barre s'efface dès qu'un autre bouton principal est visible */
     var bo = new IntersectionObserver(function (e) { e.forEach(function (x) { boutons[x.isIntersecting ? 'add' : 'delete'](x.target); }); voir(); });
     document.querySelectorAll('main .key--main').forEach(function (b) { bo.observe(b); });
