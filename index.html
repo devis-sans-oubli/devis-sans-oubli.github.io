@@ -124,14 +124,22 @@
 
 <section id="prix" class="bande">
   <div class="wrap">
-    <h2>Un outil, un&nbsp;ajout.</h2>
+    <h2>Un outil, deux&nbsp;ajouts.</h2>
     <form class="offre" id="offres" autocomplete="off">
       <div class="suite">
         <fieldset class="ajouts">
-          <legend class="sr">Votre devis&nbsp;: l'outil et l'ajout (pas vendu seul)</legend>
+          <legend class="sr">Votre devis&nbsp;: l'outil et les ajouts (pas vendus seuls)</legend>
           <div class="ligne ligne-tete" aria-hidden="true"><span>Votre devis</span><span><span class="long">à l'</span>installation</span><span>par mois</span></div>
           <div class="ligne ligne-base"><span><strong>Devis sans oubli</strong></span><span>99&nbsp;€</span><span>14&nbsp;€</span></div>
-          <p class="ajouts-titre">À ajouter si besoin <span>(pas vendu seul)</span></p>
+          <p class="ajouts-titre">À ajouter si besoin <span>(pas vendus seuls)</span></p>
+          <div class="ajout" id="entretien">
+            <label><input type="checkbox" name="ajout" value="Rappel d'entretien"><span><strong>Rappel d'entretien</strong><span>Votre client reçoit un rappel quand son prochain entretien approche.</span></span><span class="plus">+&nbsp;20&nbsp;€<span class="sr"> à l'installation</span></span><span class="plus">+&nbsp;5&nbsp;€<span class="sr"> par mois</span></span></label>
+            <details><summary>Comment ça marche</summary><ol>
+              <li>Dans votre tableau, vous notez le client, l'équipement et la date du dernier entretien.</li>
+              <li>Un mois avant l'échéance (12&nbsp;mois par défaut), il reçoit, de votre adresse, un message court pour reprendre rendez-vous, sans prix ni promotion.</li>
+              <li>Un seul rappel par échéance. Pour vos propres clients&nbsp;: s'ils répondent «&nbsp;stop&nbsp;», vous le notez dans le tableau et les rappels s'arrêtent.</li>
+            </ol></details>
+          </div>
           <div class="ajout" id="avis">
             <label><input type="checkbox" name="ajout" value="Avis après chantier"><span><strong>Avis après chantier</strong><span>Une demande d'avis part au client le jour ouvré qui suit le chantier terminé et payé.</span></span><span class="plus">+&nbsp;20&nbsp;€<span class="sr"> à l'installation</span></span><span class="plus">+&nbsp;5&nbsp;€<span class="sr"> par mois</span></span></label>
             <details><summary>Comment ça marche</summary><ol>
@@ -140,9 +148,10 @@
               <li>Le message part à chaque client dont le chantier est terminé et payé. L'avis reste libre&nbsp;: aucun tri.</li>
             </ol></details>
           </div>
+          <p class="fine tarifs-lus">Avec les deux ajouts, le second n'ajoute que 10&nbsp;€ à l'installation (et 5&nbsp;€/mois).</p>
         </fieldset>
         <div class="total"><div class="total-in">
-          <noscript><p>Premier paiement (installation + premier mois)&nbsp;: 113&nbsp;€ pour l'outil seul, 138&nbsp;€ avec l'ajout.</p></noscript>
+          <noscript><p>Premier paiement (installation + premier mois)&nbsp;: 113&nbsp;€ pour l'outil seul, 138&nbsp;€ avec un ajout, 153&nbsp;€ avec les deux.</p></noscript>
           <div class="js-only" role="status">
             <p class="total-nom">Premier paiement <span>(installation + premier mois)</span></p>
             <p class="somme"><span id="tot" aria-hidden="true">113&nbsp;€</span><span class="sr" id="tot-lu">113&nbsp;€</span></p>
@@ -284,7 +293,7 @@
 /* Prix et liens du formulaire : l'outil de base est toujours compris, les ajouts cochés passent dans le lien. */
 (function () {
   var FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&', OUTILS = 'entry.77102043', MESSAGE = 'entry.169949492';
-  var PRIX = [[99, 14], [119, 19]];
+  var PRIX = [[99, 14], [119, 19], [129, 24]];
   var PILOTE = "Je candidate comme entreprise pilote (49 €)";
   var form = document.getElementById('offres'), nb = '\u00a0', dernier = 0;
   var tot = document.getElementById('tot'), totd = document.getElementById('totd'), barre = document.getElementById('barre'), barreTot = document.getElementById('barre-tot');
@@ -315,6 +324,12 @@
   function maj() {
     var choix = Array.from(form.querySelectorAll('[name="ajout"]:checked'), function (c) { return c.value; });
     var p = PRIX[choix.length];
+    /* le second ajout ne coûte que 10 € à l'installation : la ligne concernée l'affiche */
+    var deja = 0;
+    form.querySelectorAll('[name="ajout"]').forEach(function (c) {
+      var autres = choix.length - (c.checked ? 1 : 0), second = c.checked ? deja++ > 0 : autres > 0;
+      c.closest('label').querySelector('.plus').firstChild.textContent = '+' + nb + (second ? 10 : 20) + nb + '€';
+    });
     var somme = p[0] + p[1], sens = dernier && Math.sign(somme - dernier), mois = 'puis ' + p[1] + nb + '€/mois'; dernier = somme;
     roule(tot, somme + nb + '€', sens); roule(barreTot, somme + nb + '€', sens);
     document.getElementById('tot-lu').textContent = somme + nb + '€'; document.getElementById('barre-mois').textContent = mois;
