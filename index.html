@@ -97,13 +97,13 @@
       <h2>Voyez comment ça marche.</h2>
       <p class="sub">Compte de démonstration, texte à l'écran.</p>
       <div class="choix-demo js-only" role="group" aria-label="Choisir la démonstration">
-        <button type="button" aria-pressed="true" data-video="ODiacbhCqlM" data-poster="img/poster-devis-clair.jpg">Devis sans oubli</button>
-        <button type="button" aria-pressed="false" data-video="_1ocDgl710Q" data-poster="img/poster-factures-clair.jpg">Factures → compta</button>
-        <button type="button" aria-pressed="false" data-video="1NikzcDa0S8" data-poster="img/poster-avis-clair.jpg">Avis après chantier</button>
+        <button type="button" aria-pressed="true" data-video="ODiacbhCqlM" data-video-v="dj6NDGkcELg" data-poster="img/poster-devis-clair.jpg">Devis sans oubli</button>
+        <button type="button" aria-pressed="false" data-video="_1ocDgl710Q" data-video-v="n2LkPyfv9oQ" data-poster="img/poster-factures-clair.jpg">Factures → compta</button>
+        <button type="button" aria-pressed="false" data-video="1NikzcDa0S8" data-video-v="E1ZkpQ5SQOA" data-poster="img/poster-avis-clair.jpg">Avis après chantier</button>
       </div>
     </div>
     <a class="film" id="film" href="https://youtu.be/ODiacbhCqlM" aria-label="Voir la démo Devis sans oubli">
-      <picture class="jour"><source media="(max-width: 600px)" srcset="img/poster-devis-clair-m.jpg" width="720" height="540"><img class="jour" src="img/poster-devis-clair.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture><picture class="nuit"><source media="(max-width: 600px)" srcset="img/poster-devis-nuit-m.jpg" width="720" height="540"><img class="nuit" src="img/poster-devis-nuit.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture>
+      <picture class="jour"><source media="(max-width: 600px)" srcset="img/poster-devis-clair-v.jpg" width="720" height="1280"><img class="jour" src="img/poster-devis-clair.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture><picture class="nuit"><source media="(max-width: 600px)" srcset="img/poster-devis-nuit-v.jpg" width="720" height="1280"><img class="nuit" src="img/poster-devis-nuit.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture>
       <span class="key"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M0 0l14 8-14 8z" fill="currentColor"/></svg><span>Voir la démo</span></span>
     </a>
   </div>
@@ -381,7 +381,7 @@
   var film = document.getElementById('film'), boutons = document.querySelectorAll('.choix-demo button');
   function lire(b) {
     var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.video + '?autoplay=1&rel=0&hl=fr';
+    f.src = 'https://www.youtube-nocookie.com/embed/' + (matchMedia('(max-width: 600px)').matches && b.dataset.videoV || b.dataset.video) + '?autoplay=1&rel=0&hl=fr';
     f.title = 'Démonstration ' + b.textContent;
     f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
     var boite = document.createElement('div'); boite.className = 'film'; boite.appendChild(f);
