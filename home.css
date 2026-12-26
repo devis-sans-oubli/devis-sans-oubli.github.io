@@ -537,3 +537,9 @@ main > section + section:not(.nuit) { border-top: 1px solid var(--rule); }
 @media (min-width: 961px) { .hero .stage { top: 20px; } }
 :root[data-theme="ardoise"] .hero .sheet { box-shadow: 0 0 0 1px rgb(244 243 238 / .045); }
 :root[data-theme="ardoise"] .hero .mail { box-shadow: 0 0 0 1px rgb(244 243 238 / .08); }
+
+/* Иконки: одна видимая толщина линии при разных размерах */
+.bloc svg { stroke-width: 1.5; }
+.droits dt svg { stroke-width: 2; }
+.gar svg { stroke-width: 1.6; }
+.moi svg { stroke-width: 2.4; }
