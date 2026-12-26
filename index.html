@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Devis sans oubli</title>
-<meta name="description" content="Accusé de réception, relances des devis après 3 et 7 jours, résumé le matin. Installé dans votre Gmail et votre Google Sheets. À partir de 99 € d'installation + 14 €/mois, sans engagement. Île-de-France.">
+<meta name="description" content="Accusé de réception, relances des devis après 3 et 7 jours, résumé le matin. Installé dans votre Gmail et votre Google Sheets. 99 € d'installation + 14 €/mois, sans engagement. Île-de-France.">
 <meta name="theme-color" content="#faf9f5">
 <link rel="icon" href="favicon.svg?v=4" type="image/svg+xml">
 <link rel="icon" href="favicon.ico?v=4" sizes="48x48">
@@ -60,7 +60,7 @@
       <p class="cost">99&nbsp;€ d'installation, puis&nbsp;14&nbsp;€/mois <span>Sans engagement. Gmail uniquement, dès janvier 2027. Vous gardez votre logiciel de devis.</span></p>
       <p class="pilot-line"><a href="#tarifs">2&nbsp;places pilotes en janvier&nbsp;: même prix, payé en deux fois (49&nbsp;€, puis 64&nbsp;€ si vous continuez).</a></p>
       <div class="actions">
-        <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Être recontacté</a>
+        <a class="key key--main" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&amp;entry.77102043=Devis+sans+oubli" target="_blank" rel="noopener">Être recontacté</a>
         <a class="link tel" href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a>
       </div>
       <p class="fine">C'est moi, Roman, qui l'installe, en Île-de-France ou en visio. Le bouton ouvre un formulaire Google&nbsp;: réponse sous 48&nbsp;h ouvrées, rien à payer avant janvier.</p>
@@ -96,12 +96,9 @@
     <div>
       <h2>Voyez comment ça marche.</h2>
       <p class="sub">Compte de démonstration, texte à l'écran.</p>
-      <div class="choix-demo js-only" role="group" aria-label="Choisir la démonstration">
-        <button type="button" aria-pressed="true" data-video="fkGksguD_lo" data-video-v="WW3S7zufjFY" data-poster="img/poster-devis-clair.jpg">Devis sans oubli</button>
-        <button type="button" aria-pressed="false" data-video="1NikzcDa0S8" data-video-v="E1ZkpQ5SQOA" data-poster="img/poster-avis-clair.jpg">Avis après chantier</button>
-      </div>
     </div>
-    <a class="film" id="film" href="https://youtu.be/fkGksguD_lo" aria-label="Voir la démo Devis sans oubli">
+    </div>
+    <a class="film" id="film" data-video="fkGksguD_lo" data-video-v="WW3S7zufjFY" href="https://youtu.be/fkGksguD_lo" aria-label="Voir la démo Devis sans oubli">
       <picture class="jour"><source media="(max-width: 600px)" srcset="img/poster-devis-clair-v.jpg" width="720" height="1280"><img class="jour" src="img/poster-devis-clair.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture><picture class="nuit"><source media="(max-width: 600px)" srcset="img/poster-devis-nuit-v.jpg?v=2612n" width="720" height="1280"><img class="nuit" src="img/poster-devis-nuit.jpg?v=2612n" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture>
       <span class="key"><svg viewBox="0 0 14 16" aria-hidden="true"><path d="M2 2.2 12 8 2 13.8z" fill="currentColor" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg><span>Voir la démo</span></span>
     </a>
@@ -124,41 +121,21 @@
 
 <section id="prix" class="bande">
   <div class="wrap">
-    <h2>Un outil, deux&nbsp;ajouts.</h2>
-    <form class="offre" id="offres" autocomplete="off">
+    <h2>Un outil, un prix.</h2>
+    <div class="offre" id="offres">
       <div class="suite">
-        <fieldset class="ajouts">
-          <legend class="sr">Votre devis&nbsp;: l'outil et les ajouts (pas vendus seuls)</legend>
+        <div class="lignes">
           <div class="ligne ligne-tete" aria-hidden="true"><span>Votre devis</span><span><span class="long">à l'</span>installation</span><span>par mois</span></div>
-          <div class="ligne ligne-base"><span><strong>Devis sans oubli</strong></span><span>99&nbsp;€</span><span>14&nbsp;€</span></div>
-          <p class="ajouts-titre">À ajouter si besoin <span>(pas vendus seuls)</span></p>
-          <div class="ajout" id="entretien">
-            <label><input type="checkbox" name="ajout" value="Rappel d'entretien"><span><strong>Rappel d'entretien</strong><span>Votre client reçoit un rappel quand son prochain entretien approche.</span></span><span class="plus">+&nbsp;20&nbsp;€<span class="sr"> à l'installation</span></span><span class="plus">+&nbsp;5&nbsp;€<span class="sr"> par mois</span></span></label>
-            <details><summary>Comment ça marche</summary><ol>
-              <li>Dans votre tableau, vous notez le client, l'équipement et la date du dernier entretien.</li>
-              <li>Un mois avant l'échéance (12&nbsp;mois par défaut), il reçoit, de votre adresse, un message court pour reprendre rendez-vous, sans prix ni promotion.</li>
-              <li>Un seul rappel par échéance. Pour vos propres clients&nbsp;: s'ils répondent «&nbsp;stop&nbsp;», vous le notez dans le tableau et les rappels s'arrêtent.</li>
-            </ol></details>
-          </div>
-          <div class="ajout" id="avis">
-            <label><input type="checkbox" name="ajout" value="Avis après chantier"><span><strong>Avis après chantier</strong><span>Une demande d'avis part au client le jour ouvré qui suit le chantier terminé et payé.</span></span><span class="plus">+&nbsp;20&nbsp;€<span class="sr"> à l'installation</span></span><span class="plus">+&nbsp;5&nbsp;€<span class="sr"> par mois</span></span></label>
-            <details><summary>Comment ça marche</summary><ol>
-              <li>Vous indiquez dans votre tableau qu'un chantier est terminé et payé.</li>
-              <li>Le client reçoit, de votre adresse, un message court avec le lien direct vers votre fiche Google.</li>
-              <li>Le message part à chaque client dont le chantier est terminé et payé. L'avis reste libre&nbsp;: aucun tri.</li>
-            </ol></details>
-          </div>
-          <p class="fine tarifs-lus">Avec les deux ajouts, le second n'ajoute que 10&nbsp;€ à l'installation (et 5&nbsp;€/mois).</p>
-        </fieldset>
+          <div class="ligne ligne-base"><span><strong>Devis sans oubli</strong></span><span>99&nbsp;€<span class="sr"> à l'installation</span></span><span>14&nbsp;€<span class="sr"> par mois</span></span></div>
+        </div>
         <div class="total"><div class="total-in">
-          <noscript><p>Premier paiement (installation + premier mois)&nbsp;: 113&nbsp;€ pour l'outil seul, 138&nbsp;€ avec un ajout, 153&nbsp;€ avec les deux.</p></noscript>
-          <div class="js-only" role="status">
+          <div class="total-lu">
             <p class="total-nom">Premier paiement <span>(installation + premier mois)</span></p>
-            <p class="somme"><span id="tot" aria-hidden="true">113&nbsp;€</span><span class="sr" id="tot-lu">113&nbsp;€</span></p>
+            <p class="somme"><span id="tot">113&nbsp;€</span></p>
             <p id="totd">99&nbsp;€ d'installation + 14&nbsp;€ du premier mois, puis 14&nbsp;€/mois</p>
           </div>
           <div class="total-agir">
-            <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Être recontacté</a>
+            <a class="key key--main" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&amp;entry.77102043=Devis+sans+oubli" target="_blank" rel="noopener">Être recontacté</a>
             <p class="fine">Réponse sous 48&nbsp;h ouvrées · <a href="#garantie">pannes réparées tant que vous êtes abonné</a>, conditions ci-dessous</p>
           </div>
         </div></div>
@@ -177,7 +154,7 @@
           <p>Aucun paiement avant le 1<sup>er</sup> janvier 2027. Vous arrêtez à la fin du mois payé. Prix nets, TVA non applicable (art. 293&nbsp;B du CGI).</p>
         </div>
       </div>
-    </form>
+    </div>
   </div>
 </section>
 
@@ -186,14 +163,14 @@
     <h2>Offre pilote&nbsp;: 2&nbsp;places en janvier 2027</h2>
     <div class="panneau">
     <p class="sub">Ce n'est pas un logiciel que vous installez seul&nbsp;: je le mets en place dans votre Gmail, avec vos textes, et je vérifie le premier envoi avec vous.</p>
-    <p class="sub meme">Outil de base seul. Même total qu'au tarif habituel (113&nbsp;€, soit 99&nbsp;€ + 14&nbsp;€). La différence&nbsp;: vous essayez un mois pour 49&nbsp;€, et les 64&nbsp;€ ne sont dus que si vous continuez.</p>
+    <p class="sub meme">Même total qu'au tarif habituel (113&nbsp;€, soit 99&nbsp;€ + 14&nbsp;€). La différence&nbsp;: vous essayez un mois pour 49&nbsp;€, et les 64&nbsp;€ ne sont dus que si vous continuez.</p>
     <ol class="pas trois trait jalons">
       <li class="relance"><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></i><em>Mois 1</em><b>49&nbsp;€</b><span>Installation comprise.</span></li>
       <li class="relance"><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></i><em>Mois 2</em><b>78&nbsp;€</b><span>Soit 64&nbsp;€ + 14&nbsp;€, seulement si vous continuez, après un appel de bilan de 20&nbsp;min. Sinon, rien de plus.</span></li>
       <li><i class="noeud" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></i><em>Ensuite</em><b>14&nbsp;€<small>/mois</small></b><span>Sans engagement.</span></li>
     </ol>
     <div class="pilote-pied">
-      <a class="key key--main js-form" data-pilot="1" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Devenir entreprise pilote</a>
+      <a class="key key--main" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&amp;entry.77102043=Devis+sans+oubli&amp;entry.169949492=Je+candidate+comme+entreprise+pilote+%2849+%E2%82%AC%29" target="_blank" rel="noopener">Devenir entreprise pilote</a>
       <div><p class="fine">En échange, quelques lignes d'avis honnêtes, publiées seulement avec votre accord. Pas encore d'avis clients&nbsp;: ces deux places sont les premières. <a href="cgv.html#a2">Conditions&nbsp;: article&nbsp;2 des CGV</a>. Formulaire Google · réponse sous 48&nbsp;h ouvrées.</p></div>
     </div>
   </div></div>
@@ -259,11 +236,11 @@
   <div class="wrap">
     <div>
       <h2>Parlons de vos devis.</h2>
-      <p class="sub">Moi, c'est Roman. Je conçois ces outils et je les installe moi-même, en visio ou chez vous en Île-de-France. Pas de standard, pas de sous-traitance&nbsp;: quand vous écrivez ou appelez, c'est moi qui réponds.</p>
+      <p class="sub">Moi, c'est Roman. Je conçois cet outil et je l'installe moi-même, en visio ou chez vous en Île-de-France. Pas de standard, pas de sous-traitance&nbsp;: quand vous écrivez ou appelez, c'est moi qui réponds.</p>
     </div>
     <div class="joindre">
       <div class="appel">
-        <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Être recontacté</a>
+        <a class="key key--main" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&amp;entry.77102043=Devis+sans+oubli" target="_blank" rel="noopener">Être recontacté</a>
         <p class="fine">Appel, e-⁠mail, SMS ou WhatsApp, au choix · réponse sous 48&nbsp;h ouvrées · formulaire Google</p>
       </div>
       <div class="direct">
@@ -277,7 +254,7 @@
 
 <div class="barre js-only" id="barre">
   <p><span>Installation + 1<sup>er</sup> mois</span><b id="barre-tot">113&nbsp;€</b><span id="barre-mois">puis 14&nbsp;€/mois</span></p>
-  <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Être recontacté</a>
+  <a class="key key--main" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&amp;entry.77102043=Devis+sans+oubli" target="_blank" rel="noopener">Être recontacté</a>
 </div>
 
 <footer>
@@ -290,62 +267,9 @@
 </footer>
 
 <script>
-/* Prix et liens du formulaire : l'outil de base est toujours compris, les ajouts cochés passent dans le lien. */
+/* Barre du bas. */
 (function () {
-  var FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&', OUTILS = 'entry.77102043', MESSAGE = 'entry.169949492';
-  var PRIX = [[99, 14], [119, 19], [129, 24]];
-  var PILOTE = "Je candidate comme entreprise pilote (49 €)";
-  var form = document.getElementById('offres'), nb = '\u00a0', dernier = 0;
-  var tot = document.getElementById('tot'), totd = document.getElementById('totd'), barre = document.getElementById('barre'), barreTot = document.getElementById('barre-tot');
-  var calme = matchMedia('(prefers-reduced-motion: reduce)');
-  /* les chiffres qui changent roulent, vers le haut si le prix monte */
-  function roule(el, texte, sens) {
-    /* clics rapprochés : annuler l'ancien retour et comparer à la dernière valeur, pas au texte en cours d'animation */
-    clearTimeout(el.fin);
-    var avant = el.dataset.v || el.textContent; el.dataset.v = texte; el.textContent = texte;
-    if (!sens || calme.matches || !el.animate || avant.length !== texte.length) return;
-    el.textContent = '';
-    texte.split('').forEach(function (c, i) {
-      var s = document.createElement('span'); s.textContent = c; el.appendChild(s);
-      if (c === avant[i]) return;
-      var t = { duration: 400, delay: i * 50, easing: 'cubic-bezier(.22, 1, .36, 1)', fill: 'both' };
-      s.className = 'roule'; s.textContent = '';
-      var neuf = document.createElement('span'), vieux = document.createElement('span');
-      neuf.textContent = c; vieux.textContent = avant[i]; vieux.className = 'vieux'; s.append(neuf, vieux);
-      neuf.animate([{ transform: 'translateY(' + sens * 100 + '%)' }, { transform: 'none' }], t);
-      vieux.animate([{ transform: 'none' }, { transform: 'translateY(' + -sens * 100 + '%)' }], t);
-    });
-    el.fin = setTimeout(function () { el.textContent = texte; }, 700);
-  }
-  function eclat(el) {
-    if (calme.matches || !el.animate) return;
-    el.animate([{ backgroundColor: 'color-mix(in oklab, var(--accent) 45%, transparent)' }, { backgroundColor: 'transparent' }], { duration: 400, easing: 'ease-out' });
-  }
-  function maj() {
-    var choix = Array.from(form.querySelectorAll('[name="ajout"]:checked'), function (c) { return c.value; });
-    var p = PRIX[choix.length];
-    /* le second ajout ne coûte que 10 € à l'installation : la ligne concernée l'affiche */
-    var deja = 0;
-    form.querySelectorAll('[name="ajout"]').forEach(function (c) {
-      var autres = choix.length - (c.checked ? 1 : 0), second = c.checked ? deja++ > 0 : autres > 0;
-      c.closest('label').querySelector('.plus').firstChild.textContent = '+' + nb + (second ? 10 : 20) + nb + '€';
-    });
-    var somme = p[0] + p[1], sens = dernier && Math.sign(somme - dernier), mois = 'puis ' + p[1] + nb + '€/mois'; dernier = somme;
-    roule(tot, somme + nb + '€', sens); roule(barreTot, somme + nb + '€', sens);
-    document.getElementById('tot-lu').textContent = somme + nb + '€'; document.getElementById('barre-mois').textContent = mois;
-    if (sens) { eclat(totd); eclat(barre.querySelector('p')); }
-    totd.textContent = p[0] + nb + "€ d'installation + " + p[1] + nb + '€ du premier mois, ' + mois;
-    document.querySelectorAll('a.js-form').forEach(function (a) {
-      var pilote = a.hasAttribute('data-pilot'), q = new URLSearchParams();
-      ['Devis sans oubli'].concat(pilote ? [] : choix).forEach(function (v) { q.append(OUTILS, v); });
-      if (pilote) q.append(MESSAGE, PILOTE);
-      a.href = FORM + q; a.target = '_blank'; a.rel = 'noopener';
-    });
-  }
-  form.addEventListener('change', maj);
-  form.addEventListener('submit', function (e) { e.preventDefault(); });
-  window.addEventListener('pageshow', function () { form.reset(); maj(); });
-  maj();
+  var form = document.getElementById('offres'), tot = document.getElementById('tot'), barre = document.getElementById('barre');
 
   /* barre du bas (petits écrans) : seulement tant que la somme est plus bas que l'écran */
   var offre = false, avantTotal = false, pilote = false, boutons = new Set();
@@ -375,35 +299,15 @@
 
 /* Démo : la vidéo YouTube ne se charge qu'au clic. */
 (function () {
-  var film = document.getElementById('film'), boutons = document.querySelectorAll('.choix-demo button');
-  function lire(b) {
+  var film = document.getElementById('film');
+  film.addEventListener('click', function (e) {
+    e.preventDefault();
     var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + (matchMedia('(max-width: 600px)').matches && b.dataset.videoV || b.dataset.video) + '?autoplay=1&rel=0&hl=fr';
-    f.title = 'Démonstration ' + b.textContent;
+    f.src = 'https://www.youtube-nocookie.com/embed/' + (matchMedia('(max-width: 600px)').matches && film.dataset.videoV || film.dataset.video) + '?autoplay=1&rel=0&hl=fr';
+    f.title = 'Démonstration Devis sans oubli';
     f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
     var boite = document.createElement('div'); boite.className = 'film'; boite.appendChild(f);
-    film.replaceWith(boite); film = boite; f.focus();
-  }
-  var lien = film;
-  /* changer de démonstration montre son aperçu (clair ou sombre) ; la vidéo ne part qu'au clic */
-  function apercu(b) {
-    var base = b.dataset.poster.replace('-clair.jpg', '');
-    ['jour', 'nuit'].forEach(function (m) {
-      var nom = base + (m === 'jour' ? '-clair' : '-nuit'), v = m === 'jour' ? '' : '?v=2612p';
-      lien.querySelector('picture.' + m + ' source').srcset = nom + '-v.jpg' + v;
-      lien.querySelector('picture.' + m + ' img').src = nom + '.jpg' + v;
-    });
-    lien.href = 'https://youtu.be/' + b.dataset.video;
-    lien.setAttribute('aria-label', 'Voir la démo ' + b.textContent);
-    if (film !== lien) { film.replaceWith(lien); film = lien; }
-  }
-  lien.addEventListener('click', function (e) { e.preventDefault(); lire(document.querySelector('.choix-demo [aria-pressed="true"]')); });
-  boutons.forEach(function (b) {
-    b.addEventListener('click', function () {
-      if (b.getAttribute('aria-pressed') === 'true') return;
-      boutons.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
-      apercu(b);
-    });
+    film.replaceWith(boite); f.focus();
   });
 })();
 
