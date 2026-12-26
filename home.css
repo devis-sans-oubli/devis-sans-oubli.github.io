@@ -89,11 +89,12 @@ h1 { margin: 0 0 16px; font-size: var(--t-3xl); line-height: 1.12; letter-spacin
 .pas li { padding-top: 16px; border-top: 1px solid var(--ink-2); }
 .pas b { display: block; margin-bottom: 8px; color: var(--ink); font: 600 var(--t-xl)/1.2 var(--font-display); letter-spacing: -.02em; }
 .pas li > span { display: block; }
-.trait li { transition: opacity .25s ease-out, transform .4s var(--ease); }
+.trait li { transition: opacity .4s ease-out, transform .5s var(--ease); }
 .trait li:nth-child(2) { transition-delay: .15s; }
 .trait li:nth-child(3) { transition-delay: .3s; }
 .trait li:nth-child(4) { transition-delay: .45s; }
-.attend li { opacity: 0; transform: translateY(8px); transition: none; }
+.trait li.attend { opacity: 0; transform: translateY(16px); transition: none; }
+@media (max-width: 720px) { .trait li:nth-child(n) { transition-delay: 0s; } }
 .cas-devis { border-top: 1px solid var(--rule); }
 .cas-devis summary { min-height: 56px; padding: 0; }
 /* le devis : deux colonnes de montants, la même grille pour chaque ligne, le total en dessous */

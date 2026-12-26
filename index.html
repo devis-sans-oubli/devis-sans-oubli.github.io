@@ -25,8 +25,8 @@
 <meta name="twitter:image" content="https://devis-sans-oubli.github.io/img/og-dso.png">
 <link rel="preload" href="fonts/red-hat-text-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="page.css?v=2612c">
-<link rel="stylesheet" href="home.css?v=2612f">
+<link rel="stylesheet" href="page.css?v=2612d">
+<link rel="stylesheet" href="home.css?v=2612g">
 <noscript><style>.replay, .js-only { display: none !important; }</style></noscript>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Devis sans oubli","provider":{"@type":"Organization","name":"Devis sans oubli","url":"https://devis-sans-oubli.github.io/","telephone":"+33762232025"},"areaServed":"Île-de-France","serviceType":"Automatisation Gmail pour artisans du bâtiment","offers":{"@type":"Offer","price":"99","priceCurrency":"EUR","description":"Installation, puis abonnement de 14 € par mois, sans engagement"}}</script>
 </head>
@@ -161,19 +161,19 @@
           </div>
           <div class="total-agir">
             <a class="key key--main js-form" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform">Être recontacté</a>
-            <p class="fine">Réponse sous 48&nbsp;h ouvrées · <a href="#garantie">garantie 7&nbsp;jours</a>, conditions ci-dessous</p>
+            <p class="fine">Réponse sous 48&nbsp;h ouvrées · <a href="#garantie">remboursé si l'outil ne marche pas</a>, conditions ci-dessous</p>
           </div>
         </div></div>
       </div>
       <div class="garantie" id="garantie">
         <div class="gar"><p class="sceau" aria-hidden="true"><b>7</b><span>jours</span></p><div>
-        <h3>Garantie de bon fonctionnement · 7&nbsp;jours</h3>
+        <h3>Si l'outil ne marche pas, vous êtes remboursé</h3>
         <dl>
-          <div><dt>Couvert</dt><dd>L'outil ne fonctionne pas dans les 7&nbsp;jours qui suivent l'installation, du fait de mon travail.</dd></div>
-          <div><dt>À faire</dt><dd>Me le signaler par écrit dans ces 7&nbsp;jours&nbsp;; j'ai ensuite 7&nbsp;jours pour corriger.</dd></div>
+          <div><dt>7&nbsp;jours</dt><dd>Après l'installation, une panne due à mon travail&nbsp;? Écrivez-le-moi dans ces 7&nbsp;jours&nbsp;: j'en ai 7 pour la réparer.</dd></div>
           <div><dt>Sinon</dt><dd>Je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>).</dd></div>
+          <div><dt>Ensuite</dt><dd>Tant que vous êtes abonné, je répare les pannes de l'outil sans supplément.</dd></div>
         </dl>
-        <p>Après ces 7&nbsp;jours aussi&nbsp;: tant que vous êtes abonné, je répare les pannes de l'outil sans supplément. Pas convaincu&nbsp;? Arrêtez l'abonnement quand vous voulez&nbsp;: il s'arrête à la fin du mois payé. L'installation (99&nbsp;€) n'est pas remboursée.</p>
+        <p>Ce n'est pas un essai gratuit&nbsp;: si l'outil marche mais ne vous convient pas, l'installation (99&nbsp;€) n'est pas remboursée. Vous arrêtez l'abonnement quand vous voulez, à la fin du mois payé.</p>
         </div></div>
         <div class="inclus">
           <p>L'abonnement comprend les corrections quand Google change quelque chose, l'aide par e-⁠mail aux heures ouvrées et une petite modification de texte par mois.</p>
@@ -368,11 +368,11 @@
 /* Fils des étapes : ils se tracent une fois, à l'arrivée à l'écran. Sans JS ou en mouvement réduit, tout est déjà tracé. */
 (function () {
   if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  document.querySelectorAll('.trait').forEach(function (t) {
-    if (t.getBoundingClientRect().top < innerHeight) return;
-    t.classList.add('attend');
-    var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); t.classList.remove('attend'); t.classList.add('vu'); } }, { threshold: .3 });
-    io.observe(t);
+  var io = new IntersectionObserver(function (e) { e.forEach(function (x) { if (x.isIntersecting) { io.unobserve(x.target); x.target.classList.remove('attend'); } }); }, { threshold: .4 });
+  document.querySelectorAll('.trait li').forEach(function (li) {
+    if (li.getBoundingClientRect().top < innerHeight) return;
+    li.classList.add('attend');
+    io.observe(li);
   });
 })();
 
@@ -387,12 +387,25 @@
     var boite = document.createElement('div'); boite.className = 'film'; boite.appendChild(f);
     film.replaceWith(boite); film = boite; f.focus();
   }
-  film.addEventListener('click', function (e) { e.preventDefault(); lire(document.querySelector('.choix-demo [aria-pressed="true"]')); });
+  var lien = film;
+  /* changer de démonstration montre son aperçu (clair ou sombre) ; la vidéo ne part qu'au clic */
+  function apercu(b) {
+    var base = b.dataset.poster.replace('-clair.jpg', '');
+    ['jour', 'nuit'].forEach(function (m) {
+      var nom = base + (m === 'jour' ? '-clair' : '-nuit'), v = m === 'jour' ? '' : '?v=2612p';
+      lien.querySelector('picture.' + m + ' source').srcset = nom + '-v.jpg' + v;
+      lien.querySelector('picture.' + m + ' img').src = nom + '.jpg' + v;
+    });
+    lien.href = 'https://youtu.be/' + b.dataset.video;
+    lien.setAttribute('aria-label', 'Voir la démo ' + b.textContent);
+    if (film !== lien) { film.replaceWith(lien); film = lien; }
+  }
+  lien.addEventListener('click', function (e) { e.preventDefault(); lire(document.querySelector('.choix-demo [aria-pressed="true"]')); });
   boutons.forEach(function (b) {
     b.addEventListener('click', function () {
-      if (b.getAttribute('aria-pressed') === 'true' && film.querySelector('iframe')) return;
+      if (b.getAttribute('aria-pressed') === 'true') return;
       boutons.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
-      lire(b);
+      apercu(b);
     });
   });
 })();
@@ -472,5 +485,6 @@
   if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; suite(); }).observe(scene);
 })();
 </script>
+<script src="theme.js?v=2612"></script>
 </body>
 </html>
