@@ -460,6 +460,7 @@ footer .wrap { border-top: 0; }
 .hero .stage::before { content: ""; position: absolute; z-index: -1; inset: -40px -32px 40px 40px; border-radius: 40px; background: #a9400f; }
 [data-theme="ardoise"] .hero .stage::before { background: #7c3414; }
 @media (min-width: 961px) { .hero > .wrap { padding-block: 56px 32px; } .hero .stage { top: 0; } }
+@media (min-width: 961px) and (max-height: 820px) { .hero > .wrap { padding-block: 16px; } }
 @media (max-width: 960px) { .hero .stage::before { inset: 0 0 8px; border-radius: 0; } .hero .stage { padding-block: 32px 56px; margin-top: 8px; } }
 /* телефон: заголовок на поле терракоты, иначе разницы на первом экране не видно */
 @media (max-width: 960px) {
