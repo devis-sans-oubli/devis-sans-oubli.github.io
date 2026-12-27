@@ -125,7 +125,7 @@
 <footer>
   <div class="wrap">
     <div class="legal">
-      <p>© 2026 Devis sans oubli. Roman Halkin EI, SIRET 132&nbsp;902&nbsp;982&nbsp;00017. Champs-sur-Marne (77). Activité à partir de janvier 2027.</p>
+      <p>© 2026 Devis sans oubli. Roman Halkin EI, SIRET 132&nbsp;902&nbsp;982&nbsp;00017. Champs-sur-Marne (77).<span data-fin="2027-01-01"> Activité à partir de janvier 2027.</span></p>
       <p><a href="tel:+33762232025">07&nbsp;62&nbsp;23&nbsp;20&nbsp;25</a> <a href="mentions-legales.html">Mentions légales</a> <a href="confidentialite.html">Confidentialité</a> <a href="cgv.html">CGV</a> <a href="faq.html">Questions</a></p>
     </div>
   </div>
@@ -145,5 +145,6 @@
 })();
 </script>
 <script src="theme.js?v=2612"></script>
+<script>document.querySelectorAll("[data-fin]").forEach(function (e) { if (new Date() >= new Date(e.dataset.fin + "T00:00:00")) e.remove(); });</script>
 </body>
 </html>
