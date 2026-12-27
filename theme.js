@@ -1,13 +1,6 @@
-/* Ouverture des blocs repliables, bascule de thème en fondu, icône d'onglet selon le thème. */
+/* Ouverture des blocs repliables, bascule de thème en fondu. */
 (function () {
   var root = document.documentElement, calme = matchMedia('(prefers-reduced-motion: reduce)');
-
-  var icone = document.querySelector('link[rel="icon"][type="image/svg+xml"]');
-  function onglet() {
-    if (icone) icone.setAttribute('href', icone.getAttribute('href').replace(/favicon(-nuit)?\.svg/, root.getAttribute('data-theme') === 'ardoise' ? 'favicon-nuit.svg' : 'favicon.svg'));
-  }
-  new MutationObserver(onglet).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
-  onglet();
 
   /* le clic est rejoué à l'intérieur d'une transition de vue : toute la page change ensemble */
   var rejoue = false;
