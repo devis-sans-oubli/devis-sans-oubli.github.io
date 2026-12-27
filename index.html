@@ -26,7 +26,7 @@
 <link rel="preload" href="fonts/red-hat-text-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="page.css?v=2612f">
-<link rel="stylesheet" href="home.css?v=2612j">
+<link rel="stylesheet" href="home.css?v=2612k">
 <noscript><style>.replay, .js-only { display: none !important; }</style></noscript>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Devis sans oubli","provider":{"@type":"Organization","name":"Devis sans oubli","url":"https://devis-sans-oubli.github.io/","telephone":"+33762232025"},"areaServed":"Île-de-France","serviceType":"Automatisation Gmail pour artisans du bâtiment","offers":{"@type":"Offer","price":"99","priceCurrency":"EUR","description":"Installation, puis abonnement de 14 € par mois, sans engagement"}}</script>
 </head>
@@ -120,21 +120,24 @@
 
 <section id="prix" class="bande">
   <div class="wrap">
-    <h2>Un outil, un prix.</h2>
-    <div class="offre" id="offres">
-      <div class="suite">
-        <p class="prix-nom">Devis sans oubli</p>
-        <div class="prix-duo">
-          <p><b>99&nbsp;€</b><span>une fois, à l'installation</span></p>
-          <p><b>14&nbsp;€</b><span>par mois, sans engagement</span></p>
+    <h2>Votre devis, en clair.</h2>
+    <div class="devis-grille" id="offres">
+      <div class="devis">
+        <p class="devis-tete"><span>Devis</span><span>Devis sans oubli</span></p>
+        <div class="poste">
+          <p class="poste-tete"><b>Installation, une fois</b><span>99&nbsp;€</span></p>
+          <ul><li>Mise en place dans votre Gmail</li><li>Avec vos textes</li><li>Premier envoi vérifié avec vous</li></ul>
         </div>
-        <div class="total"><div class="total-in">
-          <p id="totd">Premier paiement, installation et premier mois&nbsp;: <strong id="tot">113&nbsp;€</strong></p>
-          <div class="total-agir">
-            <a class="key key--main" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&amp;entry.77102043=Devis+sans+oubli" target="_blank" rel="noopener">Être recontacté</a>
-            <p class="fine">Réponse sous 48&nbsp;h ouvrées · <a href="#garantie">pannes réparées tant que vous êtes abonné</a>, conditions ci-dessous</p>
-          </div>
-        </div></div>
+        <div class="poste">
+          <p class="poste-tete"><b>Abonnement, premier mois</b><span>14&nbsp;€</span></p>
+          <ul><li>Pannes réparées sans supplément</li><li>Corrections quand Google change quelque chose</li><li>Aide par e-⁠mail aux heures ouvrées</li><li>Une petite modification de texte par mois</li></ul>
+        </div>
+        <p class="devis-total" id="totd"><span>Premier paiement</span><strong id="tot">113&nbsp;€</strong></p>
+        <p class="devis-suite">Ensuite&nbsp;: 14&nbsp;€ par mois, sans engagement.</p>
+        <div class="devis-agir">
+          <p class="fine">Réponse sous 48&nbsp;h ouvrées · aucun paiement avant le 1er janvier 2027<br>Prix nets, TVA non applicable (art. 293&nbsp;B du CGI)</p>
+          <a class="key key--main" href="https://docs.google.com/forms/d/e/1FAIpQLSdO6B8LOkrp7Uwsw_ujrKDULnUkRBtzhkN2hBrAyPunTPyyfA/viewform?usp=pp_url&amp;entry.77102043=Devis+sans+oubli" target="_blank" rel="noopener">Être recontacté</a>
+        </div>
       </div>
       <div class="garantie" id="garantie">
         <div class="gar"><div>
@@ -144,10 +147,6 @@
           <div><dt>7&nbsp;premiers jours</dt><dd>En plus&nbsp;: si une panne due à mon travail, signalée par écrit dans les 7&nbsp;jours après l'installation, n'est pas réparée 7&nbsp;jours plus tard, je rembourse l'installation et le premier mois, et j'arrête le service (<a href="cgv.html#a7">article&nbsp;7 des CGV</a>).</dd></div>
         </dl>
         <p>Ce n'est pas un essai gratuit&nbsp;: si l'outil marche mais ne vous convient pas, l'installation (99&nbsp;€) n'est pas remboursée. Vous arrêtez l'abonnement quand vous voulez, à la fin du mois payé.</p>
-        </div></div>
-        <div class="inclus">
-          <p>L'abonnement comprend les corrections quand Google change quelque chose, l'aide par e-⁠mail aux heures ouvrées et une petite modification de texte par mois.</p>
-          <p>Aucun paiement avant le 1<sup>er</sup> janvier 2027. Vous arrêtez à la fin du mois payé. Prix nets, TVA non applicable (art. 293&nbsp;B du CGI).</p>
         </div>
       </div>
     </div>
