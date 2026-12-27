@@ -1,5 +1,5 @@
 /* Accueil : mise en page des sections. Jetons et composants communs dans page.css.
-   Couleurs à fonction fixe : terre cuite = ce qui se clique ou se coche · vert = réponse du client · sombre = me joindre seulement. */
+   Couleurs à fonction fixe : terre cuite = ce qui se clique ou se coche · vert = réponse du client, ce qui est inclus et la garantie (Roman, 27.12) · sombre = me joindre seulement. */
 
 section { padding: var(--gap-section) 0; }
 .bande { background: var(--paper-3); }
@@ -475,26 +475,39 @@ main > section + section:not(.nuit) { border-top: 1px solid var(--rule); }
 .garantie .gar dt { color: var(--ink); }
 
 
-/* Prix : la feuille de devis (choix de Roman, 27.12), garantie à côté */
-.devis-grille { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 48px 64px; align-items: start; }
-.devis { padding: 32px 40px; background: var(--paper-2); color: var(--ink); box-shadow: 0 0 0 1px var(--rule), var(--ombre); rotate: -.5deg; overflow-wrap: break-word; }
-.devis p { margin: 0; }
-.devis-tete, .poste-tete, .devis-total { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; }
-.devis-tete { padding-bottom: 16px; border-bottom: 3px solid var(--accent); font: 600 var(--t-2xl)/1.2 var(--font-display); }
-.devis-tete span + span { color: var(--accent); font-size: var(--t-m); }
-.poste { padding: 20px 0; border-bottom: 1px solid var(--rule); }
-.poste-tete b { font: 600 var(--t-l)/1.3 var(--font-display); }
-.poste-tete span { font: 600 var(--t-xl)/1.2 var(--font-display); white-space: nowrap; }
-.poste ul { display: grid; gap: 4px; margin: 12px 0 0; padding: 0; list-style: none; }
-.poste li { position: relative; padding-left: 24px; color: var(--ink-2); font-size: var(--t-s); line-height: 1.5; }
-.poste li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
-.devis-total { padding-top: 20px; font-size: var(--t-l); }
-.poste-tete { flex-wrap: nowrap; }
-.poste-tete b { min-width: 0; }
-.devis-total strong { font: 600 var(--t-3xl)/1 var(--font-display); letter-spacing: -.045em; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.devis .devis-suite { margin-top: 8px; text-align: right; }
-.devis-agir { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 24px; margin-top: 24px; }
-.devis-agir .fine { flex: 1 1 16rem; }
-.devis-agir .key { min-width: min(240px, 100%); }
-@media (max-width: 900px) { .devis-grille { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 720px) { .devis { padding: 24px 16px; rotate: none; } .devis-agir .key { width: 100%; } }
+/* Prix : un panneau, prix à gauche, contenu à droite (choix de Roman, 27.12) */
+#prix h2 { margin-bottom: 32px; }
+.prix-duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; padding-bottom: 32px; }
+.prix-duo > div + div { padding-left: 48px; border-left: 1px solid var(--rule); }
+.prix-duo h3 { margin-top: 24px; }
+.prix-duo h3:first-child { margin-top: 0; }
+.prix-duo ul { display: grid; gap: 4px; margin: 12px 0 0; padding: 0; list-style: none; color: var(--ink-2); font-size: var(--t-s); line-height: 1.5; }
+.prix-gros { margin: 0 0 8px; color: var(--ink); font: 600 var(--t-3xl)/1.1 var(--font-display); letter-spacing: -.04em; }
+.prix-gros small { color: var(--ink-2); font: 400 var(--t-m)/1 var(--font-body); letter-spacing: 0; }
+.prix-total { margin: 24px 0 16px; color: var(--ink); }
+.prix-bas { padding-top: 24px; border-top: 1px solid var(--rule); }
+.prix-gar { margin-top: 24px; }
+@media (max-width: 720px) {
+  .prix-duo { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .prix-duo > div + div { padding: 24px 0 0; border-left: 0; border-top: 1px solid var(--rule); }
+  .prix-duo .key { width: 100%; }
+  #prix .panneau { padding: 24px 16px; }
+}
+
+/* Prix : icônes, total en encart, garantie en carte (choix de Roman, 27.12) */
+.prix-duo h3, .prix-gar h3 { display: flex; align-items: center; gap: 12px; }
+.pi { flex: none; width: 36px; height: 36px; padding: 8px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); }
+.prix-duo li { position: relative; padding-left: 48px; }
+.prix-duo li::before { content: "✓"; position: absolute; left: 12px; color: var(--ok); font-weight: 700; }
+.prix-total { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 20px; border-radius: var(--radius-m); background: var(--paper-3); }
+.prix-total small { display: block; color: var(--ink-2); font-size: var(--t-s); }
+.prix-total strong { font: 600 var(--t-2xl)/1 var(--font-display); letter-spacing: -.03em; white-space: nowrap; }
+.prix-duo > div:first-child .key { width: 100%; }
+#prix .prix-gar .garantie, #prix .prix-gar .garantie :not(.pi) { background: transparent; box-shadow: none; }
+#prix .prix-gar svg.pi { width: 36px; height: 36px; background: var(--ok); color: var(--paper-2); }
+#prix .prix-gar dd, #prix .prix-gar .gar p { max-width: 72ch; }
+
+/* Pilote : les deux phrases d'introduction côte à côte, plus de moitié vide */
+.pilote-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 48px; margin-bottom: 32px; }
+.pilote-intro > p { margin: 0; max-width: 52ch; }
+@media (max-width: 900px) { .pilote-intro { grid-template-columns: minmax(0, 1fr); } }
