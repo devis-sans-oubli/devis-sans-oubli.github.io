@@ -2,6 +2,18 @@
 (function () {
   var root = document.documentElement, calme = matchMedia('(prefers-reduced-motion: reduce)');
 
+  /* icône d'onglet : accent du thème en cours */
+  var icones = document.querySelectorAll('link[rel="icon"]'), base = icones[0] && icones[0].getAttribute('href').split('favicon')[0];
+  var origine = Array.prototype.map.call(icones, function (l) { return [l.getAttribute('href'), l.getAttribute('type')]; });
+  function onglet() {
+    var sombre = root.getAttribute('data-theme') === 'ardoise';
+    icones.forEach(function (l, i) {
+      l.setAttribute('href', sombre ? base + 'favicon-nuit.svg?v=2812' : origine[i][0]);
+      if (sombre) l.setAttribute('type', 'image/svg+xml'); else if (origine[i][1]) l.setAttribute('type', origine[i][1]); else l.removeAttribute('type');
+    });
+  }
+  onglet(); new MutationObserver(onglet).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+
   /* le clic est rejoué à l'intérieur d'une transition de vue : toute la page change ensemble */
   var rejoue = false;
   document.addEventListener('click', function (e) {
