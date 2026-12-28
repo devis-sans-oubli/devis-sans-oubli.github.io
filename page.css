@@ -194,15 +194,16 @@ main :is(p, a, summary, li) { overflow-wrap: anywhere; }
 main.wrap > p { margin-block: 16px; }
 /* Couleurs : ivoire, graphite, sauge (палитра F3) */
 :root[data-theme="papier"]{--paper:#faf9f5;--paper-2:#fefefc;--paper-3:#efede6;--chip:#efede6;--soft:#fbeae0;--ink:#141413;--ink-2:#353431;--muted:#64625c;--nuit:#1d1c1a;--ok:#2c5e3a;--ok-soft:#e2efe2;--rule:rgb(20 20 19 / .11);}
-:root[data-theme="ardoise"]{--paper:#141413;--paper-2:#232321;--paper-3:#1b1b19;--chip:#31302d;--soft:#44291d;--ink:#f4f3ee;--ink-2:#d6d4cd;--muted:#a5a39a;--nuit:#0a0a09;--ok:#9ed4a4;--ok-soft:#27412b;--rule:rgb(244 243 238 / .13);}
+:root[data-theme="ardoise"]{--paper:#0d120f;--paper-2:#212c26;--paper-3:#141c17;--chip:#2c3931;--soft:#44291d;--ink:#f4f3ee;--ink-2:#d6d4cd;--muted:#a5a39a;--nuit:#0a0a09;--ok:#9ed4a4;--ok-soft:#27412b;--rule:rgb(226 246 232 / .14);--panel:#101d16;}
 .nuit, footer{--ink:#f6f5f0;--ink-2:#dad8d0;--muted:#b5b3aa;--paper-3:#33322f;--rule:color-mix(in srgb, #f6f5f0 20%, transparent);}
 :root[data-theme="papier"] .hero .stage::before{background:#aebc8f;}
 :root[data-theme="papier"] .nuit, :root[data-theme="papier"] footer{--nuit:#232b19;background:#232b19;--paper-3:color-mix(in oklab,#232b19 86%,#fff);}
 :root[data-theme="papier"] .bande, :root[data-theme="papier"] .garantie, :root[data-theme="papier"] .schema .bloc, :root[data-theme="papier"] .droits dt svg{background-color:#ecefe0;}
 :root[data-theme="papier"] .noeud:not(.relance .noeud):not(li:last-child .noeud){color:#4b5a30;border-color:#4b5a30;}
-:root[data-theme="ardoise"] .hero .stage::before{background:#34422a;}
-:root[data-theme="ardoise"] .nuit, :root[data-theme="ardoise"] footer{--nuit:#151a0e;background:#151a0e;--paper-3:color-mix(in oklab,#151a0e 86%,#fff);}
-:root[data-theme="ardoise"] .bande, :root[data-theme="ardoise"] .garantie, :root[data-theme="ardoise"] .schema .bloc, :root[data-theme="ardoise"] .droits dt svg{background-color:#222719;}
+:root[data-theme="ardoise"] .hero .stage::before{background:#254533;}
+:root[data-theme="ardoise"] .nuit, :root[data-theme="ardoise"] footer{--nuit:#14291e;background:#14291e;--paper-3:color-mix(in oklab,#14291e 86%,#fff);}
+:root[data-theme="ardoise"] .bande, :root[data-theme="ardoise"] .schema .bloc, :root[data-theme="ardoise"] .droits dt svg{background-color:#101d16;}
+:root[data-theme="ardoise"] .garantie{background-color:transparent;}
 :root[data-theme="ardoise"] .noeud:not(.relance .noeud):not(li:last-child .noeud){color:#b4c79a;border-color:#b4c79a;}
 /* 26.12: без серых прямоугольников при нажатии; кольцо фокуса только с клавиатуры и со скруглением */
 html { -webkit-tap-highlight-color: transparent; }
